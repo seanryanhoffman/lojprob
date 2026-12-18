@@ -1,0 +1,36 @@
+{
+ "checked": "2026-12-18",
+ "api": "https://lensisku.lojban.org/api/jbovlaste/valsi/{}/definitions",
+ "results": [
+  {
+   "word": "la'a'o",
+   "slot": "MAI",
+   "live": "free",
+   "clashes": [],
+   "warnings": []
+  },
+  {
+   "word": "cu'o'o",
+   "slot": "MOI",
+   "live": "free",
+   "clashes": [],
+   "warnings": [
+    "sounds like su'o'o (c/s, PA)"
+   ]
+  },
+  {
+   "word": "ja'o'o",
+   "slot": "MOI",
+   "live": "free",
+   "clashes": [],
+   "warnings": []
+  },
+  {
+   "word": "ku'a'o",
+   "slot": "MOI",
+   "live": "free",
+   "clashes": [],
+   "warnings": []
+  }
+ ]
+}

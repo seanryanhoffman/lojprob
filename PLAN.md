@@ -15,6 +15,7 @@ Lojprob v1, built one milestone per Claude Code session. A separate fresh sessio
 | Path | Holds |
 | --- | --- |
 | grammar/lojprob.peg | camxes.peg plus Lojprob's additions; the only grammar source |
+| tools/ | check_words.py (word availability and sound-alikes), new_words.json (the four words until the lexicon exists), data/ (dictionary snapshot, last live check) |
 | build/ | built parser (git-ignored; scripts/build-parser.sh makes it) |
 | lexicon/lexicon.json | every new or changed word (schema in lexicon/schema.json) |
 | SPEC.md | the plain-language specification |
@@ -30,10 +31,10 @@ Course-import shape: every word, sentence and lesson has a stable `id` (kebab-ca
 
 ### M1 Grammar
 Deliver: final word forms (after Sean's OK), grammar/lojprob.peg, a word-availability check (tools/check_words.py: live lensisku lookup via the API in docs/research-notes.md, plus a sound-alike check against existing cmavo), and a grammar test file tests/grammar/cases.json of grammatical and ungrammatical sentences with expected trees. Keep the CLL regression (tests/regression.js) at 1,370 identical trees.
-Needs Sean: the final forms of the four words (placeholders `lei'a`, `cu'o'e`, `jei'e`, `nu'ei`). Give him 2 or 3 checked candidates per word with a one-line reason each.
+Needs Sean: the final forms of the four words (placeholders `lei'a`, `cu'o'e`, `jei'e`, `nu'ei`). Give him 2 or 3 checked candidates per word with a one-line reason each. Done 18 Dec 2026: `la'a'o`, `cu'o'o`, `ja'o'o`, `ku'a'o`.
 
 ### M2 Lexicon
-Deliver: lexicon/schema.json and lexicon/lexicon.json: for each word its form, selma'o, place structure, plain definition, formal meaning, examples (ids), and notes. Include the soft anchors for the `la'a` scale as entries of kind "convention". check.sh validates the schema and that every example id exists.
+Deliver: lexicon/schema.json and lexicon/lexicon.json: for each word its form, selma'o, place structure, plain definition, formal meaning, examples (ids), and notes. Make the lexicon the single source of the word list: point tools/check_words.py and tests/grammar/cases.test.js at it and retire tools/new_words.json. Include the soft anchors for the `la'a` scale as entries of kind "convention". check.sh validates the schema and that every example id exists.
 Needs Sean: approve the definitions.
 
 ### M3 Spec

@@ -26,15 +26,26 @@ Findings behind PROPOSAL.md, written so a fresh session can build on them withou
 
 ## Word-form availability
 
-The experimental space fills fast. First picks `cu'oi`, `lau'a`, `ki'ei` (and `la'ei`, `sa'ei`, `dei'i`, `rau'e`) were all taken on the live dictionary on 18 Dec 2026, though several were free in the May 2024 sutysisku snapshot. The placeholders `lei'a`, `cu'o'e`, `jei'e`, `nu'ei` were free on the live dictionary that day.
+The experimental space fills fast. First picks `cu'oi`, `lau'a`, `ki'ei` (and `la'ei`, `sa'ei`, `dei'i`, `rau'e`) were all taken on the live dictionary on 18 Dec 2026, though several were free in the May 2024 sutysisku snapshot.
 
-How to check a word: the lensisku API `https://lensisku.lojban.org/api/jbovlaste/valsi/<word>/definitions` returns the entries; a word that doesn't exist returns a client error (a nonsense control word returned the same error). In cloud sessions lensisku is not reachable from the shell (the proxy refuses the host); use WebFetch on that URL. An offline snapshot (May 2024, English, 23,705 words) is in the sutysisku repo: `data/parsed-en-0.json` … `parsed-en-4.json` (dexie export; rows have `w` word, `d` definition, `n` notes, `t` type).
+*Final forms (M1, approved by Sean 18 Dec 2026):* `la'a'o` (MAI), `cu'o'o`, `ja'o'o`, `ku'a'o` (MOI), replacing the placeholders `lei'a`, `cu'o'e`, `jei'e`, `nu'ei`. Pattern: an existing word plus `'o` (`la'a` probably, `cu'o` probability, `ja'o` I conclude, `ku'a` set intersection). All four were free on the live dictionary on 18 Dec 2026 (tools/data/live-check.json).
+
+*Why the placeholders were dropped:* free, but each was one letter from an existing word in the same word class or about probability, so a mishearing would still parse and change the meaning: `lei'a`/`lai'a` (MAI, old probability suffix), `cu'o'e`/`cu'oi'e` (MOI, odds), `jei'e`/`jei'o` (MOI), `nu'ei`/`mu'ei` (possible worlds; also m/n). Almost every two-syllable experimental cmavo (CVV'V, CV'VV) fails the same test, because their CV'V and CVV neighbours are nearly all assigned; three-syllable CV'V'V forms are sparse and clean.
+
+*Sound-alike rules* (tools/check_words.py, tested in tests/tools/): clash = taken, equal apart from apostrophes, or one letter from a cmavo in the same word class, a probability word or another Lojprob word; warning = one CLL "too similar" consonant from any other cmavo (CLL ch. 4, gismu creation: b/p/v, c/j/s/z, d/t, f/p/v, g/k/x, l/r, m/n). Remaining warning: `cu'o'o` ~ `su'o'o` (a rare experimental PA).
+
+*Known weak spot of the 'o pattern:* dropping the final `'o` can leave valid Lojban. `ci la'a ba carvi` parses as a sumti ("three of the probably-will-rain things") and `ci cu'o` as "probability 3" (impossible, so detectable). `ja'o` and `ku'a` slips fail to parse. Both live slips are trap cases in tests/grammar/cases.json.
+
+How to check a word: the lensisku API `https://lensisku.lojban.org/api/jbovlaste/valsi/<word>/definitions` returns the entries; a word that doesn't exist returns HTTP 404 with the body `Valsi not found`. Since 18 Dec 2026 (M1) lensisku is reachable from the cloud shell, but it refuses Python's default user agent (403): send any other User-Agent, as tools/check_words.py does. If the proxy refuses the host again, use WebFetch on that URL. Bulk data: `https://lensisku.lojban.org/api/export/cached/en/xml?positive_scores_only=false` is the full English export (34,655 entries on 18 Dec 2026, including low-scored words); without the parameter it leaves out low-scored words. tools/data/cmavo-snapshot.json keeps its single-word cmavo (1,717 words); words defined only in other languages are missing from it, which is why `--live` exists. An older offline snapshot (May 2024) is in the sutysisku repo: `data/parsed-en-0.json` … `parsed-en-4.json`.
 
 ## Parser facts
 
 - ilmentufa has no test corpus. tests/cll/cll_examples.json holds all 2,155 `<jbo>` examples from the CLL source (lojban/cll commit c685400, extracted by tests/cll/extract_cll.py). Standard camxes parses 1,370 of them; the rest are mostly fragments ("…"), bracket notes or deliberately bad examples.
 - The Lojprob grammar is camxes.peg plus two changed lines (grammar/lojprob-vs-camxes.diff). On those 1,370, its trees are byte-identical to standard camxes, and nothing new parses.
 - camxes_postproc.js needs glosser/gismu-data.js, so that file is vendored too.
+- camxes_postproc.js modifies the parse tree it is given. Compare raw trees (standard vs Lojprob) before postprocessing, never after.
+- `node vendor/ilmentufa/run_camxes.js -p PATH` resolves PATH from vendor/ilmentufa/, so pass an absolute path: `-p "$PWD/build/lojprob.js"`.
+- `PA MAI` (`ci la'a'o`) is a free modifier: it can stand after any word, and takes no `nai` (`ci la'a'o nai` fails). Opposite odds are a negative number (`ni'u ci la'a'o`).
 
 ## Traps found (a sentence can parse and mean the wrong thing)
 
@@ -44,6 +55,9 @@ How to check a word: the lensisku API `https://lensisku.lojban.org/api/jbovlaste
 4. A tense tag directly before a sumti attaches to that sumti (`pu do klama` tags `do`), which is why a tense-like credence word was rejected.
 5. `la .tuitis.` fails morphology; simple names like `la .robin.` work.
 6. Claude Docs (and other rich-text editors) turn `'` into a curly `’` in plain text. Keep Lojban in code formatting.
+7. Trap 3 also hits the new predicates' later places: in `... cu ze ja'o'o lo nu ... bilma lo nu ... na bilma` the rival becomes bilma's x2, and `fo ...` or `fi do` after an unclosed abstraction attaches inside it. Close the abstraction with `kei` before the next place.
+8. An indicator covers the word before it: `mi klama lo zarci ci la'a'o` puts the +3 dB on `zarci` only. To cover the sentence, put `la'a'o` at the start.
+9. Dropped final `'o` (see Word-form availability): `ci la'a ...` and `ci cu'o` are valid Lojban with other meanings.
 
 ## Probability, cognition, other languages
 

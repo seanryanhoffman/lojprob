@@ -6,9 +6,14 @@ A probabilistic branch of Lojban: degrees of belief, evidence and updating, prec
 - PROPOSAL.md: the approved design (approach, new words, examples, risks).
 - PLAN.md / PROGRESS.md: the milestones and where they stand.
 - docs/research-notes.md: verified facts, sources and known traps.
+- grammar/lojprob.peg: the grammar (camxes.peg plus two changed lines); tests/grammar/cases.json: grammatical, ungrammatical and trap sentences.
 
 Check everything: `bash scripts/check.sh` (needs Node.js).
 
-Parse a sentence: `bash scripts/build-parser.sh && node vendor/ilmentufa/run_camxes.js -p build/lojprob.js -m CN "ci lei'a ba carvi"`.
+Parse a sentence: `bash scripts/build-parser.sh && node vendor/ilmentufa/run_camxes.js -p "$PWD/build/lojprob.js" -m CN "ci la'a'o ba carvi"` (the parser path must be absolute).
+
+Check a word: `python3 tools/check_words.py` checks the four Lojprob words against a dictionary snapshot; add `--live` to ask the live dictionary, or pass candidates with `--slot MOI`.
+
+The four new words: `la'a'o` (I give this n decibans), `cu'o'o` (has log-odds n dB), `ja'o'o` (is n dB of evidence), `ku'a'o` (two clues overlap by n dB). Each is an existing Lojban word plus `'o`.
 
 Third-party material: vendor/ilmentufa (MIT, see its LICENSE and SOURCE.md); tests/cll/cll_examples.json (The Complete Lojban Language, CC-BY-SA-equivalent licence, see tests/cll/NOTICE.md).

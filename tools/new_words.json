@@ -1,0 +1,9 @@
+{
+ "_note": "The four Lojprob words, approved by Sean on 18 Dec 2026 (milestone M1). Source of truth for tools/check_words.py and tests/grammar until lexicon/lexicon.json (M2) takes over. Pattern: an existing Lojban word plus 'o = its deciban version.",
+ "words": [
+  {"form": "la'a'o", "selmaho": "MAI", "placeholder": "lei'a", "base": "la'a", "base_meaning": "probably", "role": "indicator: I give this n decibans"},
+  {"form": "cu'o'o", "selmaho": "MOI", "placeholder": "cu'o'e", "base": "cu'o", "base_meaning": "has probability n", "role": "predicate: x1 has log-odds n decibans under conditions x2, for holder x3"},
+  {"form": "ja'o'o", "selmaho": "MOI", "placeholder": "jei'e", "base": "ja'o", "base_meaning": "I conclude", "role": "predicate: x1 is n decibans of evidence for x2 over x3, given x4"},
+  {"form": "ku'a'o", "selmaho": "MOI", "placeholder": "nu'ei", "base": "ku'a", "base_meaning": "set intersection", "role": "predicate: x1 and x2 overlap by n decibans as evidence for x3 over x4"}
+ ]
+}

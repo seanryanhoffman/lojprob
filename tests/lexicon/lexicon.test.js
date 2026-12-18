@@ -5,8 +5,8 @@
 // - every example id names a good sentence that uses the entry's form, every pitfall id names a
 //   trap or bad sentence, in the files listed in sentence_sources (ids unique across them);
 // - places run x1, x2, ... in order; an indicator (MAI) has none, a predicate (MOI) has some;
-// - each anchor's odds and percent match its decibans, and its la'a'o equivalent parses under
-//   Lojprob (not standard camxes) with a number equal to its decibans.
+// - each anchor's odds and percent match its decibans, its la'a'o equivalent parses under Lojprob
+//   (not standard camxes) with a number equal to its decibans, and the bands tile the scale.
 // Usage: node tests/lexicon/lexicon.test.js [-v]
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..', '..');
@@ -141,10 +141,15 @@ function checkAnchor(e, where) {
   const a = e.anchor;
   if (!a) return;
   if (!e.form.startsWith(e.scale)) fail(`${where}: form doesn't start with its scale word ${e.scale}`);
+  const b = a.band || {};
   if (a.comparison !== 'about') {
     if (a.odds !== null || a.probability_percent !== null || a.equivalent !== null) fail(`${where}: odds, percent and equivalent must be null unless comparison is about`);
+    const want = a.comparison === 'above' ? { min: a.db, max: null } : { min: null, max: a.db };
+    if (b.min !== want.min || b.max !== want.max) fail(`${where}: band of "${a.comparison} ${a.db}" should be ${JSON.stringify(want)}`);
     return;
   }
+  if (!((b.min === null || b.min < a.db) && (b.max === null || a.db < b.max))) fail(`${where}: ${a.db} dB is outside its band`);
+  for (const edge of [b.min, b.max]) if (edge !== null && Number.isInteger(edge)) fail(`${where}: band edge ${edge} is a whole number`);
   const odds = 10 ** (a.db / 10), pct = Math.round(100 * odds / (1 + odds));
   if (a.probability_percent !== pct) fail(`${where}: ${a.db} dB is ${pct}%, not ${a.probability_percent}%`);
   const m = /^(\d+) : (\d+)$/.exec(a.odds || '');
@@ -158,6 +163,21 @@ function checkAnchor(e, where) {
   if (lp === null) fail(`${where}: "${sentence}" doesn't parse under Lojprob`);
   else if (!/^\(\[\{PA:ji'i .*\} MAI:la'a'o\] \[BRIDI: /.test(lp)) fail(`${where}: "${sentence}" groups oddly: ${lp}`);
   if (std !== null) fail(`${where}: "${sentence}" parses under standard camxes`);
+}
+
+// The about-anchors of each scale must tile the line: sorted by decibans, each band ends where
+// the next begins, and only the outermost bands are open-ended.
+const scales = new Map();
+for (const e of lex.entries || []) if (e.kind === 'convention' && e.anchor && e.anchor.comparison === 'about')
+  scales.set(e.scale, [...(scales.get(e.scale) || []), e]);
+for (const [scale, es] of scales) {
+  es.sort((x, y) => x.anchor.db - y.anchor.db);
+  es.forEach((e, i) => {
+    const b = e.anchor.band || {};
+    if ((i === 0) !== (b.min === null)) fail(`${scale} scale: ${e.form} band min should be ${i === 0 ? 'open' : 'closed'}`);
+    if ((i === es.length - 1) !== (b.max === null)) fail(`${scale} scale: ${e.form} band max should be ${i === es.length - 1 ? 'open' : 'closed'}`);
+    if (i > 0 && es[i - 1].anchor.band && es[i - 1].anchor.band.max !== b.min) fail(`${scale} scale: bands of ${es[i - 1].form} and ${e.form} don't meet`);
+  });
 }
 
 function decodeNumber(pa) {

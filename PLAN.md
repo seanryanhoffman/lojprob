@@ -43,6 +43,7 @@ Deliver: SPEC.md in plain language: every addition, its formal meaning, how it m
 Needs Sean: review.
 
 ### M4 Semantics
+Done 18 Dec 2026.
 Deliver: semantics/RULES.md (translation from Lojprob into Halpern's combined first-order probability logic; dB claims with comparison prefixes as linear inequalities in the Fagin–Halpern–Megiddo fragment) and a Python translator for the core subset: the four new words, `la'a` + scale, `cu'o`, quantified sumti (`so'e lo`, `ci lo pano`), `roi`, `ja'o`/`za'a` sequences. It reads camxes parse trees and outputs formulas; a small finite-model checker evaluates them. Tests compare each corpus sentence's translation with its stated formal meaning.
 Needs Sean: nothing unless a rule changes a decision.
 

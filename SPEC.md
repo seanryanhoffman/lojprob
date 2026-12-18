@@ -99,9 +99,9 @@ Two different exact numbers on one scope contradict each other: `pa la'a'o re la
 
 `lo nu ba carvi cu su'o ci cu'o'o gi'e su'e pano cu'o'o` [cuhoho-range]
 
-*Rough and exact together (decided M3).* When `la'a` with a scale word and `la'a'o` cover the same thing, the exact number is the meaning and the rough word only adds emphasis. A rough word whose band doesn't contain the number (as in `la'anaisai ci la'a'o`) is a slip: the translator reports it.
+*Rough and exact together (decided M3).* When `la'a` with a scale word and `la'a'o` cover the same thing, the exact number is the meaning and the rough word only adds emphasis. A rough word whose band doesn't contain the number is a slip, which the translator reports: `la'asai ci la'a'o ba carvi` [trap-laha-mismatch] says "very likely" but gives only 2 to 1.
 
-`la'asai ci la'a'o ba carvi` [lahaho-with-laha]
+`la'asai pano la'a'o ba carvi` [lahaho-with-laha]
 
 *Negation.* `na` before `cu'o'o` denies the claim; `na` inside the abstraction negates the event.
 

@@ -62,9 +62,22 @@
 
 *Decided by Claude (delegated):* ranges (stacked `la'a'o` with `su'o`/`su'e`; `gi'e` for `cu'o'o`); text-initial `la'a'o`/`la'a` covers the first sentence only; with rough and exact together the exact number wins and a mismatch is a slip; band edges; `so'a`/`so'i`/`so'u` stay vague; no `mu'ei` in v1. Reasons are in SPEC.md.
 
+## M4 Semantics: done (18 Dec 2026, Claude Code, same session)
+
+*Delivered:*
+- semantics/RULES.md: the foundation (Halpern's combined logic; dB claims as Fagin–Halpern–Megiddo linear inequalities), the output format (ASSERT / ATT / EVID / ASK lines), the formula language, ten sentence rules, worked examples, the model checker's semantics and what is outside the core.
+- semantics/parse_tree.js: runs the Lojprob parser and prints JCN trees, the same trees recorded as `expect_tree`, as JSON.
+- semantics/translate.py (standard library): translates the core subset: the four new words with comparison prefixes, `xo` and holders; `la'a` with its scale (bands read from the lexicon); `cu'o`; `ju'o`, `xu`, evidentials; tense on events and on beliefs; `na`; `gi'e`; `.i`/`.ije`; quantified sumti (`so'e lo`, `ci lo pano`); `roi`; indicators on a word ({focus}). It reports slips (two exact numbers on one claim, a rough word whose band misses the number, `n cu'o` above 1) and names anything outside the core. `--linear` prints the linear-inequality form.
+- semantics/model.py: finite-model checker (worlds with facts and extensions, one measure per holder).
+- tests/semantics/test_translate.py: RULES.md's examples must equal the translator's output; 31 chosen grammar cases have pinned translations; slips are reported; 55 of 57 good grammar cases translate (the other two are outside the core); the Alice update chain checks true on a model built from its numbers and the exact posterior is −2.0 dB; a wrong overlap checks false; quantifiers, bands, holders, belief time and questions. It also checks corpus/corpus.json once M5 creates it.
+
+*Found and fixed:* M1's case `lahaho-with-laha` (`la'asai ci la'a'o`) combined "very likely" with +3 dB, which the M3 rule makes a slip. The case is now `la'asai pano la'a'o ba carvi`, and the old text is trap `trap-laha-mismatch`. SPEC.md was updated to match.
+
+*Decided by Claude:* Python standard library; the translator reads JCN trees, so it works on exactly the grouping a person checked; facts in models are the translator's own atom strings; "= n" for whole decibans is true within 0.5 dB (rounding), "≈ n" within max(1, 0.2·|n|) dB.
+
 ## Next
 
-M4 Semantics (see PLAN.md): semantics/RULES.md and the Python translator.
+M5 Corpus (see PLAN.md): corpus/corpus.json with 100+ sentences; add it to the lexicon's sentence_sources.
 
 ## Waiting on Sean
 

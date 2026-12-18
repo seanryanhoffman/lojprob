@@ -1,6 +1,8 @@
 # Lojprob proposal
 
-Approved by Sean on 18 Dec 2026 (exported from the Claude Doc [Lojprob proposal](https://claude.ai/artifact/8mQiyBP9mMt9eWfHFoxBis)). Word forms are still placeholders; they need his OK in milestone M1.
+Approved by Sean on 18 Dec 2026 (exported from the Claude Doc [Lojprob proposal](https://claude.ai/artifact/8mQiyBP9mMt9eWfHFoxBis)).
+
+> **Final word forms (M1, approved by Sean on 18 Dec 2026).** This record keeps the placeholders as approved; read them as the final forms: `lei'a` → `la'a'o`, `cu'o'e` → `cu'o'o`, `jei'e` → `ja'o'o`, `nu'ei` → `ku'a'o`. Each placeholder turned out to be one letter from an existing word in its class or about probability (docs/research-notes.md, Word-form availability). Every example below parses with the final forms (tests/prototype/proposal_examples.json).
 
 Lojprob adds four words to Lojban and no grammar rules. With them you can give an exact degree of belief, say how strong a piece of evidence is, say how much two clues overlap, and update a belief by adding whole numbers. Everything else builds on words Lojban already has. Settled with you on 18 Dec: strict superset, credence and frequency kept apart, decibans as the exact number, `la'a` as the rough scale, an indicator word plus a predicate word, and a new repo built by Claude Code. The four word forms are placeholders until you approve them.
 

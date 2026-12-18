@@ -1,0 +1,8887 @@
+{
+"source": "https://lensisku.lojban.org/api/export/cached/en/xml?positive_scores_only=false",
+"fetched": "2026-12-18",
+"note": "Single-word cmavo (official, experimental, obsolete) from the full English export, including low-scored entries. Words defined only in other languages are missing: the --live check covers those.",
+"entries": [
+{
+"selmaho": "I",
+"type": "experimental cmavo",
+"w": ".i"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": ".iu'a"
+},
+{
+"selmaho": "A",
+"type": "cmavo",
+"w": "a"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "a'a"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "a'a'e"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "a'au"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "a'e"
+},
+{
+"selmaho": "UI7",
+"type": "experimental cmavo",
+"w": "a'e'i'o'u"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "a'ei"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "a'i"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "a'o"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "a'oi"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "a'u"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "a'u'u"
+},
+{
+"selmaho": "BY2",
+"type": "experimental cmavo",
+"w": "a'y"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "ai"
+},
+{
+"selmaho": "UI3b",
+"type": "experimental cmavo",
+"w": "ai'ai"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "ai'ei"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ai'i"
+},
+{
+"selmaho": "BY2",
+"type": "experimental cmavo",
+"w": "ai'y"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "au"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "au'a"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "au'e"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "au'i"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "au'o"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "au'u"
+},
+{
+"selmaho": "BY2",
+"type": "experimental cmavo",
+"w": "au'y"
+},
+{
+"selmaho": "PU",
+"type": "cmavo",
+"w": "ba"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "ba'a"
+},
+{
+"selmaho": "MAI",
+"type": "experimental cmavo",
+"w": "ba'ai"
+},
+{
+"selmaho": "CUhE",
+"type": "experimental cmavo",
+"w": "ba'au"
+},
+{
+"selmaho": "BAhE",
+"type": "cmavo",
+"w": "ba'e"
+},
+{
+"selmaho": "BAhEI",
+"type": "experimental cmavo",
+"w": "ba'ei"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ba'i"
+},
+{
+"selmaho": "COI2",
+"type": "experimental cmavo",
+"w": "ba'i'o"
+},
+{
+"selmaho": "ZAhO",
+"type": "cmavo",
+"w": "ba'o"
+},
+{
+"selmaho": "ROI",
+"type": "experimental cmavo",
+"w": "ba'oi"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "ba'u"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "bai"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "bai'ei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "bai'i"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "bai'i'i"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "bau"
+},
+{
+"selmaho": "BAUhO",
+"type": "experimental cmavo",
+"w": "bau'o"
+},
+{
+"selmaho": "UI8",
+"type": "experimental cmavo",
+"w": "bau'o"
+},
+{
+"selmaho": "FAhA",
+"type": "experimental cmavo",
+"w": "bau'u"
+},
+{
+"selmaho": "BE",
+"type": "cmavo",
+"w": "be"
+},
+{
+"selmaho": "FAhA1",
+"type": "cmavo",
+"w": "be'a"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "be'e"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "be'ei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "be'ei'oi"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "be'i"
+},
+{
+"selmaho": "BEhO",
+"type": "cmavo",
+"w": "be'o"
+},
+{
+"selmaho": "BEhOI",
+"type": "experimental cmavo",
+"w": "be'oi"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "be'u"
+},
+{
+"selmaho": "BEI",
+"type": "cmavo",
+"w": "bei"
+},
+{
+"selmaho": "BEIhA",
+"type": "experimental cmavo",
+"w": "bei'a"
+},
+{
+"selmaho": "BEIhAU",
+"type": "experimental cmavo",
+"w": "bei'au"
+},
+{
+"selmaho": "BEIhE",
+"type": "experimental cmavo",
+"w": "bei'e"
+},
+{
+"selmaho": "BEIhI",
+"type": "experimental cmavo",
+"w": "bei'i"
+},
+{
+"selmaho": "BEIhOI",
+"type": "experimental cmavo",
+"w": "bei'oi"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "bei'u'i"
+},
+{
+"selmaho": "PA1",
+"type": "cmavo",
+"w": "bi"
+},
+{
+"selmaho": "UI3a",
+"type": "experimental cmavo",
+"w": "bi'a"
+},
+{
+"selmaho": "CAhA",
+"type": "experimental cmavo",
+"w": "bi'ai"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "bi'au"
+},
+{
+"selmaho": "BIhE",
+"type": "cmavo",
+"w": "bi'e"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "bi'ei"
+},
+{
+"selmaho": "BIhI",
+"type": "cmavo",
+"w": "bi'i"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "bi'i'u"
+},
+{
+"selmaho": "BIhI",
+"type": "cmavo",
+"w": "bi'o"
+},
+{
+"selmaho": "BIhI",
+"type": "experimental cmavo",
+"w": "bi'oi"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "bi'oi'au"
+},
+{
+"selmaho": "UI3a",
+"type": "cmavo",
+"w": "bi'u"
+},
+{
+"selmaho": "BO",
+"type": "cmavo",
+"w": "bo"
+},
+{
+"selmaho": "KOhA8",
+"type": "experimental cmavo",
+"w": "bo'a"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "bo'a'oi"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "bo'ai"
+},
+{
+"selmaho": "LI2",
+"type": "experimental cmavo",
+"w": "bo'ai"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "bo'au"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "bo'e"
+},
+{
+"selmaho": "KOhA8",
+"type": "experimental cmavo",
+"w": "bo'e"
+},
+{
+"selmaho": "GOhOI",
+"type": "experimental cmavo",
+"w": "bo'ei"
+},
+{
+"selmaho": "KOhA8",
+"type": "experimental cmavo",
+"w": "bo'i"
+},
+{
+"selmaho": "KOhA8",
+"type": "experimental cmavo",
+"w": "bo'o"
+},
+{
+"selmaho": "UI5",
+"type": "experimental cmavo",
+"w": "bo'oi"
+},
+{
+"selmaho": "KOhA8",
+"type": "experimental cmavo",
+"w": "bo'u"
+},
+{
+"selmaho": "BOI",
+"type": "cmavo",
+"w": "boi"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "boi'ai"
+},
+{
+"selmaho": "JOIhI",
+"type": "experimental cmavo",
+"w": "boi'au"
+},
+{
+"selmaho": "BOI*",
+"type": "experimental cmavo",
+"w": "boi'e'u"
+},
+{
+"selmaho": "BOIhOhU",
+"type": "experimental cmavo",
+"w": "boi'o'u"
+},
+{
+"selmaho": "BOIhOI",
+"type": "experimental cmavo",
+"w": "boi'oi"
+},
+{
+"selmaho": "BU",
+"type": "cmavo",
+"w": "bu"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "bu'a"
+},
+{
+"selmaho": "UI1b",
+"type": "experimental cmavo",
+"w": "bu'a'a"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "bu'ai"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "bu'e"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "bu'i"
+},
+{
+"selmaho": "UI7",
+"type": "cmavo",
+"w": "bu'o"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "bu'o'e"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "bu'oi"
+},
+{
+"selmaho": "FAhA3",
+"type": "cmavo",
+"w": "bu'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "by"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "by'ai"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "by'au"
+},
+{
+"selmaho": "PU",
+"type": "cmavo",
+"w": "ca"
+},
+{
+"selmaho": "CAhA",
+"type": "cmavo",
+"w": "ca'a"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "ca'au"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "ca'e"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "ca'e'ei"
+},
+{
+"selmaho": "CAhEI",
+"type": "experimental cmavo",
+"w": "ca'ei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ca'ei'a"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ca'i"
+},
+{
+"selmaho": "ZAhO",
+"type": "cmavo",
+"w": "ca'o"
+},
+{
+"selmaho": "ZAhO",
+"type": "experimental cmavo",
+"w": "ca'o'a"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ca'o'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ca'oi"
+},
+{
+"selmaho": "FAhA2",
+"type": "cmavo",
+"w": "ca'u"
+},
+{
+"selmaho": "CAhUhE",
+"type": "experimental cmavo",
+"w": "ca'u'e"
+},
+{
+"selmaho": "CAhUhO",
+"type": "experimental cmavo",
+"w": "ca'u'o"
+},
+{
+"selmaho": "CAI",
+"type": "cmavo",
+"w": "cai"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "cai'e"
+},
+{
+"selmaho": "ZAhO",
+"type": "experimental cmavo",
+"w": "cai'i"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "cau"
+},
+{
+"selmaho": "NA",
+"type": "experimental cmavo",
+"w": "cau'a"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "cau'e"
+},
+{
+"selmaho": "CAI",
+"type": "experimental cmavo",
+"w": "cau'i"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "cau'o'e"
+},
+{
+"selmaho": "JOI",
+"type": "cmavo",
+"w": "ce"
+},
+{
+"selmaho": "KOhA8",
+"type": "cmavo",
+"w": "ce"
+},
+{
+"selmaho": "LAU",
+"type": "cmavo",
+"w": "ce'a"
+},
+{
+"selmaho": "ZOhU",
+"type": "experimental cmavo",
+"w": "ce'ai"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "ce'au"
+},
+{
+"selmaho": "CEhE",
+"type": "cmavo",
+"w": "ce'e"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "ce'ei"
+},
+{
+"selmaho": "CEhEIhOI",
+"type": "experimental cmavo",
+"w": "ce'ei'oi"
+},
+{
+"selmaho": "PA3",
+"type": "cmavo",
+"w": "ce'i"
+},
+{
+"selmaho": "JOI",
+"type": "cmavo",
+"w": "ce'o"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "ce'oi"
+},
+{
+"selmaho": "KOhA8",
+"type": "cmavo",
+"w": "ce'u"
+},
+{
+"selmaho": "CEI",
+"type": "cmavo",
+"w": "cei"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "cei'a"
+},
+{
+"selmaho": "SEI",
+"type": "experimental cmavo",
+"w": "cei'e"
+},
+{
+"selmaho": "GOhA",
+"type": "experimental cmavo",
+"w": "cei'i"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "cei'o"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "cei'u"
+},
+{
+"selmaho": "PA1",
+"type": "cmavo",
+"w": "ci"
+},
+{
+"selmaho": "BAhE",
+"type": "experimental cmavo",
+"w": "ci'a"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "ci'ai"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ci'ai'u"
+},
+{
+"selmaho": "CIhAU",
+"type": "experimental cmavo",
+"w": "ci'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ci'au'i"
+},
+{
+"selmaho": "CIhAUhU",
+"type": "experimental cmavo",
+"w": "ci'au'u"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ci'au'u'au'i"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ci'e"
+},
+{
+"selmaho": "ZOhOI",
+"type": "experimental cmavo",
+"w": "ci'e'u"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "ci'ei"
+},
+{
+"selmaho": "PA5",
+"type": "cmavo",
+"w": "ci'i"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "ci'i'e"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "ci'i'o"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "ci'i'oi"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ci'o"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ci'o'au"
+},
+{
+"selmaho": "SEI",
+"type": "experimental cmavo",
+"w": "ci'o'ei"
+},
+{
+"selmaho": "COI2",
+"type": "experimental cmavo",
+"w": "ci'oi"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ci'u"
+},
+{
+"selmaho": "VUhU",
+"type": "obsolete cmavo",
+"w": "cia'o'e"
+},
+{
+"selmaho": "CO",
+"type": "cmavo",
+"w": "co"
+},
+{
+"selmaho": "ZAhO",
+"type": "cmavo",
+"w": "co'a"
+},
+{
+"selmaho": "ZAhO",
+"type": "experimental cmavo",
+"w": "co'a'a"
+},
+{
+"selmaho": "COhAI",
+"type": "experimental cmavo",
+"w": "co'ai"
+},
+{
+"selmaho": "CO",
+"type": "experimental cmavo",
+"w": "co'ai'e"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "co'au"
+},
+{
+"selmaho": "ZAhO",
+"type": "experimental cmavo",
+"w": "co'au'a"
+},
+{
+"selmaho": "CO",
+"type": "experimental cmavo",
+"w": "co'au'e"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "co'e"
+},
+{
+"selmaho": "UI3f",
+"type": "experimental cmavo",
+"w": "co'e'i"
+},
+{
+"selmaho": "UI3f",
+"type": "experimental cmavo",
+"w": "co'e'i'au'i"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "co'e'o"
+},
+{
+"selmaho": "COhEhOhE",
+"type": "experimental cmavo",
+"w": "co'e'o'e"
+},
+{
+"selmaho": "COhEI",
+"type": "experimental cmavo",
+"w": "co'ei"
+},
+{
+"selmaho": "COhEIhAU",
+"type": "experimental cmavo",
+"w": "co'ei'au"
+},
+{
+"selmaho": "ZAhO",
+"type": "cmavo",
+"w": "co'i"
+},
+{
+"selmaho": "UI3f",
+"type": "experimental cmavo",
+"w": "co'i'e"
+},
+{
+"selmaho": "UI3f",
+"type": "experimental cmavo",
+"w": "co'i'e'au'i"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "co'i'o"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "co'o"
+},
+{
+"selmaho": "CO",
+"type": "experimental cmavo",
+"w": "co'o'e"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "co'oi"
+},
+{
+"selmaho": "ZAhO",
+"type": "cmavo",
+"w": "co'u"
+},
+{
+"selmaho": "ZAhO",
+"type": "experimental cmavo",
+"w": "co'u'a"
+},
+{
+"selmaho": "COhUhO",
+"type": "experimental cmavo",
+"w": "co'u'o"
+},
+{
+"selmaho": "COhY",
+"type": "experimental cmavo",
+"w": "co'y"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "coi"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "coi'e"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "coi'o'e"
+},
+{
+"selmaho": "CU",
+"type": "cmavo",
+"w": "cu"
+},
+{
+"selmaho": "VUhU3",
+"type": "cmavo",
+"w": "cu'a"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "cu'ai"
+},
+{
+"selmaho": "CUhAU",
+"type": "experimental cmavo",
+"w": "cu'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "cu'au'ei"
+},
+{
+"selmaho": "CUhE",
+"type": "cmavo",
+"w": "cu'e"
+},
+{
+"selmaho": "CUhEhO",
+"type": "experimental cmavo",
+"w": "cu'e'o"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'ei"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'ei'a"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'ei'ai"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'ei'e"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'ei'ei"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'ei'i"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'ei'o"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'ei'oi"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'ei'u"
+},
+{
+"selmaho": "CAI",
+"type": "cmavo",
+"w": "cu'i"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'i'a"
+},
+{
+"selmaho": "MOI",
+"type": "cmavo",
+"w": "cu'o"
+},
+{
+"selmaho": "CAhA",
+"type": "experimental cmavo",
+"w": "cu'oi"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'oi"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "cu'oi'e"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "cu'u"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "cu'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "cy"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "cy'ai"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "cy'ei"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "cy'o"
+},
+{
+"selmaho": "KOhA1",
+"type": "cmavo",
+"w": "da"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "da'a"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "da'a'au"
+},
+{
+"selmaho": "KOhA3",
+"type": "experimental cmavo",
+"w": "da'ai"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "da'ai'a"
+},
+{
+"selmaho": "KOhA1",
+"type": "experimental cmavo",
+"w": "da'au"
+},
+{
+"selmaho": "KOhA2",
+"type": "cmavo",
+"w": "da'e"
+},
+{
+"selmaho": "DOI",
+"type": "experimental cmavo",
+"w": "da'ei"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "da'i"
+},
+{
+"selmaho": "DAhO",
+"type": "cmavo",
+"w": "da'o"
+},
+{
+"selmaho": "DOI",
+"type": "experimental cmavo",
+"w": "da'oi"
+},
+{
+"selmaho": "KOhA2",
+"type": "cmavo",
+"w": "da'u"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "dai"
+},
+{
+"selmaho": "UI5",
+"type": "experimental cmavo",
+"w": "dai'a"
+},
+{
+"selmaho": "CAI",
+"type": "experimental cmavo",
+"w": "dai'i"
+},
+{
+"selmaho": "DAhO",
+"type": "experimental cmavo",
+"w": "dai'o"
+},
+{
+"selmaho": "PA2",
+"type": "cmavo",
+"w": "dau"
+},
+{
+"selmaho": "DEhAU",
+"type": "experimental cmavo",
+"w": "dau'a"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "dau'e"
+},
+{
+"selmaho": "CAI2",
+"type": "experimental cmavo",
+"w": "dau'i"
+},
+{
+"selmaho": "DAUhO",
+"type": "experimental cmavo",
+"w": "dau'o"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "dau'u"
+},
+{
+"selmaho": "KOhA1",
+"type": "cmavo",
+"w": "de"
+},
+{
+"selmaho": "ZAhO",
+"type": "cmavo",
+"w": "de'a"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "de'a'ai"
+},
+{
+"selmaho": "DEhAI",
+"type": "experimental cmavo",
+"w": "de'ai"
+},
+{
+"selmaho": "DEhAU",
+"type": "experimental cmavo",
+"w": "de'au"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "de'au'u"
+},
+{
+"selmaho": "KOhA2",
+"type": "cmavo",
+"w": "de'e"
+},
+{
+"selmaho": "ROI",
+"type": "experimental cmavo",
+"w": "de'ei"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "de'i"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "de'i'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "de'i'e"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "de'i'i"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "de'i'o"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "de'i'u"
+},
+{
+"selmaho": "VUhU3",
+"type": "cmavo",
+"w": "de'o"
+},
+{
+"selmaho": "DEhAU",
+"type": "experimental cmavo",
+"w": "de'oi"
+},
+{
+"selmaho": "KOhA2",
+"type": "cmavo",
+"w": "de'u"
+},
+{
+"selmaho": "KOhA2",
+"type": "cmavo",
+"w": "dei"
+},
+{
+"selmaho": "TAhE",
+"type": "experimental cmavo",
+"w": "dei'a"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "dei'au'o"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "dei'e"
+},
+{
+"selmaho": "KOhA2",
+"type": "experimental cmavo",
+"w": "dei'ei"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "dei'i"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "dei'i'u"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "dei'o"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "dei'u"
+},
+{
+"selmaho": "KOhA1",
+"type": "cmavo",
+"w": "di"
+},
+{
+"selmaho": "ZAhO",
+"type": "cmavo",
+"w": "di'a"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "di'a'ai"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "di'ai"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "di'au"
+},
+{
+"selmaho": "KOhA2",
+"type": "cmavo",
+"w": "di'e"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "di'ei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "di'ei'o'au"
+},
+{
+"selmaho": "TAhE",
+"type": "cmavo",
+"w": "di'i"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "di'o"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "di'oi"
+},
+{
+"selmaho": "KOhA2",
+"type": "cmavo",
+"w": "di'u"
+},
+{
+"selmaho": "KOhA3",
+"type": "cmavo",
+"w": "do"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "do'a"
+},
+{
+"selmaho": "DAhO",
+"type": "experimental cmavo",
+"w": "do'ai"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "do'au"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "do'e"
+},
+{
+"selmaho": "UI3f",
+"type": "experimental cmavo",
+"w": "do'e'e"
+},
+{
+"selmaho": "UI3f",
+"type": "experimental cmavo",
+"w": "do'e'e'au'i"
+},
+{
+"selmaho": "UI3f",
+"type": "experimental cmavo",
+"w": "do'e'o"
+},
+{
+"selmaho": "UI3f",
+"type": "experimental cmavo",
+"w": "do'e'o'au'i"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "do'ei"
+},
+{
+"selmaho": "KOhA2",
+"type": "cmavo",
+"w": "do'i"
+},
+{
+"selmaho": "KOhA3",
+"type": "cmavo",
+"w": "do'o"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "do'o'e"
+},
+{
+"selmaho": "KOhA3",
+"type": "experimental cmavo",
+"w": "do'o'o"
+},
+{
+"selmaho": "DOhOI",
+"type": "experimental cmavo",
+"w": "do'oi"
+},
+{
+"selmaho": "DOhU",
+"type": "cmavo",
+"w": "do'u"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "do'u'o"
+},
+{
+"selmaho": "DOI",
+"type": "cmavo",
+"w": "doi"
+},
+{
+"selmaho": "DEhAU",
+"type": "experimental cmavo",
+"w": "doi'a"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "doi'au"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "doi'e"
+},
+{
+"selmaho": "COI1",
+"type": "experimental cmavo",
+"w": "doi'o'e"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "doi'oi"
+},
+{
+"selmaho": "ZO",
+"type": "experimental cmavo",
+"w": "doi'u"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "du"
+},
+{
+"selmaho": "NU",
+"type": "cmavo",
+"w": "du"
+},
+{
+"selmaho": "FAhA1",
+"type": "cmavo",
+"w": "du'a"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "du'a'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "du'a'o"
+},
+{
+"selmaho": "ME",
+"type": "experimental cmavo",
+"w": "du'ai"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "du'au"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "du'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "du'ei"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "du'i"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "du'o"
+},
+{
+"selmaho": "FAhA2",
+"type": "experimental cmavo",
+"w": "du'oi"
+},
+{
+"selmaho": "NU",
+"type": "cmavo",
+"w": "du'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "dy"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "dy'ei"
+},
+{
+"selmaho": "A",
+"type": "cmavo",
+"w": "e"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "e'a"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "e'ai"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "e'au"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "e'e"
+},
+{
+"selmaho": "UI1b",
+"type": "experimental cmavo",
+"w": "e'e'e"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "e'ei"
+},
+{
+"selmaho": "UI",
+"type": "cmavo",
+"w": "e'i"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "e'i"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "e'i'a"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "e'o"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "e'u"
+},
+{
+"selmaho": "A",
+"type": "experimental cmavo",
+"w": "e'u'a"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "e'u'e"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "e'y"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "ei"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ei'au"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ei'e"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ei'i"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "ei'u"
+},
+{
+"selmaho": "FA",
+"type": "cmavo",
+"w": "fa"
+},
+{
+"selmaho": "FAhA4",
+"type": "cmavo",
+"w": "fa'a"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "fa'ai"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "fa'ai'ai"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "fa'au"
+},
+{
+"selmaho": "FA",
+"type": "experimental cmavo",
+"w": "fa'au'u"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "fa'e"
+},
+{
+"selmaho": "JOIhI",
+"type": "experimental cmavo",
+"w": "fa'ei"
+},
+{
+"selmaho": "VUhU2",
+"type": "cmavo",
+"w": "fa'i"
+},
+{
+"selmaho": "FAhO",
+"type": "cmavo",
+"w": "fa'o"
+},
+{
+"selmaho": "FAhOhO",
+"type": "experimental cmavo",
+"w": "fa'o'o"
+},
+{
+"selmaho": "I",
+"type": "experimental cmavo",
+"w": "fa'oi"
+},
+{
+"selmaho": "JOI",
+"type": "cmavo",
+"w": "fa'u"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "fa'u'ai"
+},
+{
+"selmaho": "FA",
+"type": "experimental cmavo",
+"w": "fa'u'i"
+},
+{
+"selmaho": "FAhO",
+"type": "experimental cmavo",
+"w": "fa'u'u'u'u'u'u'u'u"
+},
+{
+"selmaho": "FA",
+"type": "cmavo",
+"w": "fai"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "fai'a"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "fai'e'ai"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "fai'e'au"
+},
+{
+"selmaho": "FA",
+"type": "experimental cmavo",
+"w": "fai'i"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "fai'o"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "fai'u"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "fai'u'a"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "fau"
+},
+{
+"selmaho": "FAUhA",
+"type": "experimental cmavo",
+"w": "fau'a"
+},
+{
+"selmaho": "FAUhA",
+"type": "experimental cmavo",
+"w": "fau'ai"
+},
+{
+"selmaho": "JAhOI",
+"type": "experimental cmavo",
+"w": "fau'au"
+},
+{
+"selmaho": "XI",
+"type": "experimental cmavo",
+"w": "fau'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "fau'i"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "fau'o"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "fau'u"
+},
+{
+"selmaho": "FA",
+"type": "cmavo",
+"w": "fe"
+},
+{
+"selmaho": "VUhU3",
+"type": "cmavo",
+"w": "fe'a"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "fe'au'u"
+},
+{
+"selmaho": "FEhE",
+"type": "cmavo",
+"w": "fe'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "fe'ei"
+},
+{
+"selmaho": "VUhU1",
+"type": "cmavo",
+"w": "fe'i"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "fe'o"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "fe'oi"
+},
+{
+"selmaho": "FEhU",
+"type": "cmavo",
+"w": "fe'u"
+},
+{
+"selmaho": "PA2",
+"type": "cmavo",
+"w": "fei"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "fei'i"
+},
+{
+"selmaho": "KE",
+"type": "experimental cmavo",
+"w": "fei'u"
+},
+{
+"selmaho": "FA",
+"type": "cmavo",
+"w": "fi"
+},
+{
+"selmaho": "FA",
+"type": "cmavo",
+"w": "fi'a"
+},
+{
+"selmaho": "ZOhU",
+"type": "experimental cmavo",
+"w": "fi'ai"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "fi'au"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "fi'e"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "fi'ei"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "fi'i"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "fi'i'e"
+},
+{
+"selmaho": "FIhO",
+"type": "cmavo",
+"w": "fi'o"
+},
+{
+"selmaho": "DOI",
+"type": "experimental cmavo",
+"w": "fi'oi"
+},
+{
+"selmaho": "FIhOI",
+"type": "experimental cmavo",
+"w": "fi'oi"
+},
+{
+"selmaho": "PA3",
+"type": "cmavo",
+"w": "fi'u"
+},
+{
+"selmaho": "FA",
+"type": "cmavo",
+"w": "fo"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "fo'a"
+},
+{
+"selmaho": "LOhOI",
+"type": "experimental cmavo",
+"w": "fo'ai"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "fo'e"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "fo'i"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "fo'o"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "fo'u"
+},
+{
+"selmaho": "FOI",
+"type": "cmavo",
+"w": "foi"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "foi'a"
+},
+{
+"selmaho": "FOIhE",
+"type": "experimental cmavo",
+"w": "foi'e"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "foi'i"
+},
+{
+"selmaho": "FA",
+"type": "cmavo",
+"w": "fu"
+},
+{
+"selmaho": "FUhA",
+"type": "cmavo",
+"w": "fu'a"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "fu'a'ai"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "fu'a'au"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "fu'au"
+},
+{
+"selmaho": "FUhE",
+"type": "cmavo",
+"w": "fu'e"
+},
+{
+"selmaho": "FUhE",
+"type": "experimental cmavo",
+"w": "fu'ei"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "fu'ei'a"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "fu'ei'e"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "fu'ei'i"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "fu'ei'o"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "fu'ei'u"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "fu'i"
+},
+{
+"selmaho": "FUhO",
+"type": "cmavo",
+"w": "fu'o"
+},
+{
+"selmaho": "FUhO",
+"type": "experimental cmavo",
+"w": "fu'oi"
+},
+{
+"selmaho": "UI9",
+"type": "experimental cmavo",
+"w": "fu'oi"
+},
+{
+"selmaho": "VUhU0",
+"type": "cmavo",
+"w": "fu'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "fy"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "fy'ai"
+},
+{
+"selmaho": "KY'AU",
+"type": "experimental cmavo",
+"w": "fy'au"
+},
+{
+"selmaho": "KYhOI",
+"type": "experimental cmavo",
+"w": "fy'oi"
+},
+{
+"selmaho": "GA",
+"type": "cmavo",
+"w": "ga"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ga'a"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ga'ai"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "ga'au"
+},
+{
+"selmaho": "BY1",
+"type": "cmavo",
+"w": "ga'e"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "ga'ei"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "ga'i"
+},
+{
+"selmaho": "GAhO",
+"type": "cmavo",
+"w": "ga'o"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "ga'oi"
+},
+{
+"selmaho": "FAhA2",
+"type": "cmavo",
+"w": "ga'u"
+},
+{
+"selmaho": "GAhUhAU",
+"type": "experimental cmavo",
+"w": "ga'u'au"
+},
+{
+"selmaho": "PA2",
+"type": "cmavo",
+"w": "gai"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "gai'i"
+},
+{
+"selmaho": "GOhA",
+"type": "experimental cmavo",
+"w": "gai'o"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "gau"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "gau'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "gau'e"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "gau'i'o"
+},
+{
+"selmaho": "FAhA2",
+"type": "experimental cmavo",
+"w": "gau'o"
+},
+{
+"selmaho": "GA",
+"type": "cmavo",
+"w": "ge"
+},
+{
+"selmaho": "VUhU0",
+"type": "cmavo",
+"w": "ge'a"
+},
+{
+"selmaho": "ZOhU",
+"type": "experimental cmavo",
+"w": "ge'ai"
+},
+{
+"selmaho": "UI6",
+"type": "cmavo",
+"w": "ge'e"
+},
+{
+"selmaho": "UI3a",
+"type": "experimental cmavo",
+"w": "ge'ei"
+},
+{
+"selmaho": "GA",
+"type": "cmavo",
+"w": "ge'i"
+},
+{
+"selmaho": "BY1",
+"type": "cmavo",
+"w": "ge'o"
+},
+{
+"selmaho": "GEhU",
+"type": "cmavo",
+"w": "ge'u"
+},
+{
+"selmaho": "GA",
+"type": "experimental cmavo",
+"w": "ge'u'a"
+},
+{
+"selmaho": "GEhUhI",
+"type": "experimental cmavo",
+"w": "ge'u'i"
+},
+{
+"selmaho": "VUhU2",
+"type": "cmavo",
+"w": "gei"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "gei'ai"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "gei'au"
+},
+{
+"selmaho": "JOIhI",
+"type": "experimental cmavo",
+"w": "gei'i'e"
+},
+{
+"selmaho": "GI",
+"type": "cmavo",
+"w": "gi"
+},
+{
+"selmaho": "GIhA",
+"type": "cmavo",
+"w": "gi'a"
+},
+{
+"selmaho": "GA",
+"type": "experimental cmavo",
+"w": "gi'a'a"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "gi'ai"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "gi'au"
+},
+{
+"selmaho": "GIhA",
+"type": "cmavo",
+"w": "gi'e"
+},
+{
+"selmaho": "GIhA",
+"type": "experimental cmavo",
+"w": "gi'e'u'a"
+},
+{
+"selmaho": "GIhEI",
+"type": "experimental cmavo",
+"w": "gi'ei"
+},
+{
+"selmaho": "GIhA",
+"type": "cmavo",
+"w": "gi'i"
+},
+{
+"selmaho": "GIhA",
+"type": "experimental cmavo",
+"w": "gi'i'a'a"
+},
+{
+"selmaho": "GIhA",
+"type": "cmavo",
+"w": "gi'o"
+},
+{
+"selmaho": "GOhA",
+"type": "experimental cmavo",
+"w": "gi'o'i"
+},
+{
+"selmaho": "GIhOI",
+"type": "experimental cmavo",
+"w": "gi'oi"
+},
+{
+"selmaho": "GIhA",
+"type": "cmavo",
+"w": "gi'u"
+},
+{
+"selmaho": "GA",
+"type": "cmavo",
+"w": "go"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "go'a"
+},
+{
+"selmaho": "GOhA",
+"type": "experimental cmavo",
+"w": "go'ai"
+},
+{
+"selmaho": "COI2",
+"type": "experimental cmavo",
+"w": "go'au"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "go'e"
+},
+{
+"selmaho": "GOhEI",
+"type": "experimental cmavo",
+"w": "go'ei"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "go'i"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "go'o"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "go'o'i'a"
+},
+{
+"selmaho": "GOhOI",
+"type": "experimental cmavo",
+"w": "go'oi"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "go'u"
+},
+{
+"selmaho": "GOI",
+"type": "cmavo",
+"w": "goi"
+},
+{
+"selmaho": "COI3",
+"type": "experimental cmavo",
+"w": "goi'ai"
+},
+{
+"selmaho": "COI3",
+"type": "experimental cmavo",
+"w": "goi'e"
+},
+{
+"selmaho": "CUhE",
+"type": "experimental cmavo",
+"w": "goi'i"
+},
+{
+"selmaho": "GA",
+"type": "cmavo",
+"w": "gu"
+},
+{
+"selmaho": "GUhA",
+"type": "cmavo",
+"w": "gu'a"
+},
+{
+"selmaho": "VUhU2",
+"type": "experimental cmavo",
+"w": "gu'ai"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "gu'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "gu'au'i"
+},
+{
+"selmaho": "GUhA",
+"type": "cmavo",
+"w": "gu'e"
+},
+{
+"selmaho": "GUhA",
+"type": "experimental cmavo",
+"w": "gu'e'u'a"
+},
+{
+"selmaho": "GUhA",
+"type": "cmavo",
+"w": "gu'i"
+},
+{
+"selmaho": "GUhA",
+"type": "experimental cmavo",
+"w": "gu'i'a'a"
+},
+{
+"selmaho": "GUhA",
+"type": "cmavo",
+"w": "gu'o"
+},
+{
+"selmaho": "GUhA",
+"type": "cmavo",
+"w": "gu'u"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "gu'y"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "gy"
+},
+{
+"selmaho": "I",
+"type": "cmavo",
+"w": "i"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "i'a"
+},
+{
+"selmaho": "A",
+"type": "experimental cmavo",
+"w": "i'a'a"
+},
+{
+"selmaho": "IhAU",
+"type": "experimental cmavo",
+"w": "i'au"
+},
+{
+"selmaho": "TOIhE",
+"type": "experimental cmavo",
+"w": "i'au"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "i'e"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "i'i"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "i'o"
+},
+{
+"selmaho": "IhOI",
+"type": "experimental cmavo",
+"w": "i'oi"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "i'oi"
+},
+{
+"selmaho": "IhOIhA",
+"type": "experimental cmavo",
+"w": "i'oi'a"
+},
+{
+"selmaho": "IhOIhAhO",
+"type": "experimental cmavo",
+"w": "i'oi'a'o"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "i'u"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "i'y"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "ia"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ia'u"
+},
+{
+"selmaho": "IhAU",
+"type": "experimental cmavo",
+"w": "iau"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "ie"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ie'ai"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ie'e"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ie'i"
+},
+{
+"selmaho": "Y",
+"type": "experimental cmavo",
+"w": "ie'o"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "ii"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "ii'au"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "ii'i"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "io"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "io'e"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "io'u"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "iu"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "iu'a"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "iu'e"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "iu'i"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "iu'o"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "iu'u"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "iy"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "iy'y"
+},
+{
+"selmaho": "JA",
+"type": "cmavo",
+"w": "ja"
+},
+{
+"selmaho": "NA",
+"type": "cmavo",
+"w": "ja'a"
+},
+{
+"selmaho": "NAI",
+"type": "experimental cmavo",
+"w": "ja'ai"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "ja'au"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ja'e"
+},
+{
+"selmaho": "JAI",
+"type": "experimental cmavo",
+"w": "ja'ei"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "ja'ei"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ja'i"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "ja'o"
+},
+{
+"selmaho": "JAhOI",
+"type": "experimental cmavo",
+"w": "ja'oi"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ja'u"
+},
+{
+"selmaho": "JAI",
+"type": "cmavo",
+"w": "jai"
+},
+{
+"selmaho": "JAIhA",
+"type": "experimental cmavo",
+"w": "jai'a"
+},
+{
+"selmaho": "JAI",
+"type": "experimental cmavo",
+"w": "jai'a'a"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "jai'ai"
+},
+{
+"selmaho": "JAI",
+"type": "experimental cmavo",
+"w": "jai'e"
+},
+{
+"selmaho": "JAIhI",
+"type": "experimental cmavo",
+"w": "jai'i"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "jai'o"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "jai'oi"
+},
+{
+"selmaho": "JOI",
+"type": "cmavo",
+"w": "jau"
+},
+{
+"selmaho": "PA2",
+"type": "cmavo",
+"w": "jau"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "jau'au"
+},
+{
+"selmaho": "UI5",
+"type": "experimental cmavo",
+"w": "jau'i"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "jau'o"
+},
+{
+"selmaho": "JAUhU",
+"type": "experimental cmavo",
+"w": "jau'u"
+},
+{
+"selmaho": "JA",
+"type": "cmavo",
+"w": "je"
+},
+{
+"selmaho": "NAhE",
+"type": "cmavo",
+"w": "je'a"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "je'ai"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "je'au"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "je'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "je'e'e"
+},
+{
+"selmaho": "JA",
+"type": "cmavo",
+"w": "je'i"
+},
+{
+"selmaho": "UI3b",
+"type": "experimental cmavo",
+"w": "je'i'a"
+},
+{
+"selmaho": "BY1",
+"type": "cmavo",
+"w": "je'o"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "je'u"
+},
+{
+"selmaho": "JA",
+"type": "experimental cmavo",
+"w": "je'u'a"
+},
+{
+"selmaho": "NU",
+"type": "cmavo",
+"w": "jei"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "jei'o"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "jei'u"
+},
+{
+"selmaho": "A",
+"type": "cmavo",
+"w": "ji"
+},
+{
+"selmaho": "UI3b",
+"type": "cmavo",
+"w": "ji'a"
+},
+{
+"selmaho": "JA",
+"type": "experimental cmavo",
+"w": "ji'a'a"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "ji'ai"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "ji'ai"
+},
+{
+"selmaho": "TOIhE",
+"type": "experimental cmavo",
+"w": "ji'au"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ji'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ji'e'ai"
+},
+{
+"selmaho": "UI5",
+"type": "experimental cmavo",
+"w": "ji'ei"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "ji'i"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ji'i'u"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ji'i'u'u"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ji'o"
+},
+{
+"selmaho": "YhI",
+"type": "experimental cmavo",
+"w": "ji'o'e"
+},
+{
+"selmaho": "JIhOI",
+"type": "experimental cmavo",
+"w": "ji'oi"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ji'u"
+},
+{
+"selmaho": "VUhU",
+"type": "obsolete cmavo",
+"w": "jie'e'e"
+},
+{
+"selmaho": "JA",
+"type": "cmavo",
+"w": "jo"
+},
+{
+"selmaho": "UI3a",
+"type": "cmavo",
+"w": "jo'a"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "jo'a'i"
+},
+{
+"selmaho": "JAI",
+"type": "experimental cmavo",
+"w": "jo'ai"
+},
+{
+"selmaho": "COI3",
+"type": "experimental cmavo",
+"w": "jo'au"
+},
+{
+"selmaho": "BAUhO",
+"type": "experimental cmavo",
+"w": "jo'au'a"
+},
+{
+"selmaho": "COI3",
+"type": "experimental cmavo",
+"w": "jo'au'e"
+},
+{
+"selmaho": "JOhAUhI",
+"type": "experimental cmavo",
+"w": "jo'au'i"
+},
+{
+"selmaho": "BY1",
+"type": "experimental cmavo",
+"w": "jo'au'o"
+},
+{
+"selmaho": "BAUhO",
+"type": "experimental cmavo",
+"w": "jo'au'u"
+},
+{
+"selmaho": "JOI",
+"type": "cmavo",
+"w": "jo'e"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "jo'ei"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "jo'ei'i"
+},
+{
+"selmaho": "JOhI",
+"type": "cmavo",
+"w": "jo'i"
+},
+{
+"selmaho": "BY1",
+"type": "cmavo",
+"w": "jo'o"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "jo'oi"
+},
+{
+"selmaho": "JOI",
+"type": "cmavo",
+"w": "jo'u"
+},
+{
+"selmaho": "JOI",
+"type": "cmavo",
+"w": "joi"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "joi'au'a"
+},
+{
+"selmaho": "JOIhEI",
+"type": "experimental cmavo",
+"w": "joi'ei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "joi'i"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "joi'o'e"
+},
+{
+"selmaho": "JOIhUhI",
+"type": "experimental cmavo",
+"w": "joi'u'i"
+},
+{
+"selmaho": "JA",
+"type": "cmavo",
+"w": "ju"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "ju'a"
+},
+{
+"selmaho": "SEI",
+"type": "experimental cmavo",
+"w": "ju'a'ei"
+},
+{
+"selmaho": "MAI",
+"type": "experimental cmavo",
+"w": "ju'ai"
+},
+{
+"selmaho": "JUhAU",
+"type": "experimental cmavo",
+"w": "ju'au"
+},
+{
+"selmaho": "JOI",
+"type": "cmavo",
+"w": "ju'e"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ju'ei"
+},
+{
+"selmaho": "JUhEI",
+"type": "experimental cmavo",
+"w": "ju'ei"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "ju'i"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "ju'o"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "ju'oi"
+},
+{
+"selmaho": "VUhU2",
+"type": "cmavo",
+"w": "ju'u"
+},
+{
+"selmaho": "VUhU2",
+"type": "experimental cmavo",
+"w": "ju'u'e"
+},
+{
+"selmaho": "JUhUhI",
+"type": "experimental cmavo",
+"w": "ju'u'i"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "jy"
+},
+{
+"selmaho": "NU",
+"type": "cmavo",
+"w": "ka"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ka'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ka'ai"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "ka'au"
+},
+{
+"selmaho": "CAhA",
+"type": "cmavo",
+"w": "ka'e"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "ka'ei"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "ka'ei'a"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "ka'ei'u"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ka'i"
+},
+{
+"selmaho": "PA5",
+"type": "cmavo",
+"w": "ka'o"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "ka'o'ai"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "ka'o'ei"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "ka'oi"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "ka'oi'i"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "ka'u"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "kai"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "kai'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "kai'ai"
+},
+{
+"selmaho": "ZUhEI",
+"type": "experimental cmavo",
+"w": "kai'au"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "kai'e"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "kai'ei"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "kai'i"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "kai'o"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "kai'oi"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "kai'u"
+},
+{
+"selmaho": "UI3a",
+"type": "cmavo",
+"w": "kau"
+},
+{
+"selmaho": "KOhA1",
+"type": "experimental cmavo",
+"w": "kau'a"
+},
+{
+"selmaho": "KAUhAI",
+"type": "experimental cmavo",
+"w": "kau'ai"
+},
+{
+"selmaho": "KAUhAI",
+"type": "experimental cmavo",
+"w": "kau'au"
+},
+{
+"selmaho": "KOhA1",
+"type": "experimental cmavo",
+"w": "kau'e"
+},
+{
+"selmaho": "KOhA1",
+"type": "experimental cmavo",
+"w": "kau'i"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "kau'o"
+},
+{
+"selmaho": "KAUhU",
+"type": "experimental cmavo",
+"w": "kau'u"
+},
+{
+"selmaho": "KE",
+"type": "cmavo",
+"w": "ke"
+},
+{
+"selmaho": "KOhA7",
+"type": "cmavo",
+"w": "ke'a"
+},
+{
+"selmaho": "KEhAI",
+"type": "experimental cmavo",
+"w": "ke'ai"
+},
+{
+"selmaho": "ZOhU",
+"type": "experimental cmavo",
+"w": "ke'au"
+},
+{
+"selmaho": "KEhE",
+"type": "cmavo",
+"w": "ke'e"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "ke'e'ai"
+},
+{
+"selmaho": "KEhEhAU",
+"type": "experimental cmavo",
+"w": "ke'e'au"
+},
+{
+"selmaho": "KEhEhU",
+"type": "experimental cmavo",
+"w": "ke'e'u"
+},
+{
+"selmaho": "KEhEI",
+"type": "experimental cmavo",
+"w": "ke'ei"
+},
+{
+"selmaho": "KEhEIhA",
+"type": "experimental cmavo",
+"w": "ke'ei'a"
+},
+{
+"selmaho": "GAhO",
+"type": "cmavo",
+"w": "ke'i"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "ke'o"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "ke'o'a"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "ke'o'e"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "ke'o'o"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "ke'o'u"
+},
+{
+"selmaho": "KE",
+"type": "experimental cmavo",
+"w": "ke'oi"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "ke'u"
+},
+{
+"selmaho": "KEhUhI",
+"type": "experimental cmavo",
+"w": "ke'u'i"
+},
+{
+"selmaho": "KEI",
+"type": "cmavo",
+"w": "kei"
+},
+{
+"selmaho": "PEhO",
+"type": "experimental cmavo",
+"w": "kei'ai"
+},
+{
+"selmaho": "KEIhAU",
+"type": "experimental cmavo",
+"w": "kei'au"
+},
+{
+"selmaho": "KEIhE",
+"type": "experimental cmavo",
+"w": "kei'e"
+},
+{
+"selmaho": "PA2",
+"type": "experimental cmavo",
+"w": "kei'ei"
+},
+{
+"selmaho": "KEIhI",
+"type": "experimental cmavo",
+"w": "kei'i"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "kei'o"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "kei'u"
+},
+{
+"selmaho": "KI",
+"type": "cmavo",
+"w": "ki"
+},
+{
+"selmaho": "KOhA7",
+"type": "cmavo",
+"w": "ki"
+},
+{
+"selmaho": "UI6",
+"type": "cmavo",
+"w": "ki'a"
+},
+{
+"selmaho": "UI6",
+"type": "experimental cmavo",
+"w": "ki'a'au'u'au'i"
+},
+{
+"selmaho": "COI2",
+"type": "experimental cmavo",
+"w": "ki'ai"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "ki'au"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "ki'e"
+},
+{
+"selmaho": "KIhEI",
+"type": "experimental cmavo",
+"w": "ki'ei"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ki'i"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "ki'i'i"
+},
+{
+"selmaho": "PA3",
+"type": "cmavo",
+"w": "ki'o"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ki'oi"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ki'u"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ki'u'oi"
+},
+{
+"selmaho": "KOhA3",
+"type": "cmavo",
+"w": "ko"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "ko'a"
+},
+{
+"selmaho": "LI2",
+"type": "experimental cmavo",
+"w": "ko'ai"
+},
+{
+"selmaho": "LOhOI",
+"type": "experimental cmavo",
+"w": "ko'ai"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "ko'ai"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ko'au"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "ko'e"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "ko'ei"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "ko'i"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "ko'o"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "ko'o'au"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "ko'o'e"
+},
+{
+"selmaho": "Y",
+"type": "experimental cmavo",
+"w": "ko'o'o'o'o"
+},
+{
+"selmaho": "UI6",
+"type": "experimental cmavo",
+"w": "ko'oi"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "ko'u"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "koi"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "koi'ai"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "koi'au"
+},
+{
+"selmaho": "TOIhE",
+"type": "experimental cmavo",
+"w": "koi'e"
+},
+{
+"selmaho": "LOhOI",
+"type": "experimental cmavo",
+"w": "koi'i"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "koi'o"
+},
+{
+"selmaho": "KU",
+"type": "cmavo",
+"w": "ku"
+},
+{
+"selmaho": "JOI",
+"type": "cmavo",
+"w": "ku'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ku'ai"
+},
+{
+"selmaho": "GOhA",
+"type": "experimental cmavo",
+"w": "ku'ai'i"
+},
+{
+"selmaho": "KUhAU",
+"type": "experimental cmavo",
+"w": "ku'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ku'au'a"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "ku'au'i"
+},
+{
+"selmaho": "KUhE",
+"type": "cmavo",
+"w": "ku'e"
+},
+{
+"selmaho": "KUhEhA",
+"type": "experimental cmavo",
+"w": "ku'e'a"
+},
+{
+"selmaho": "KUhEhA",
+"type": "experimental cmavo",
+"w": "ku'e'i"
+},
+{
+"selmaho": "KUhEhA",
+"type": "experimental cmavo",
+"w": "ku'e'u"
+},
+{
+"selmaho": "KUhEI",
+"type": "experimental cmavo",
+"w": "ku'ei"
+},
+{
+"selmaho": "UI3b",
+"type": "cmavo",
+"w": "ku'i"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "ku'i'a"
+},
+{
+"selmaho": "KUhO",
+"type": "cmavo",
+"w": "ku'o"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "ku'o'e'a"
+},
+{
+"selmaho": "KUhOI",
+"type": "experimental cmavo",
+"w": "ku'oi"
+},
+{
+"selmaho": "KUhOIhU",
+"type": "experimental cmavo",
+"w": "ku'oi'u"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ku'u"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "ku'y"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "ky"
+},
+{
+"selmaho": "KY'AI",
+"type": "experimental cmavo",
+"w": "ky'ai"
+},
+{
+"selmaho": "KY'AU",
+"type": "experimental cmavo",
+"w": "ky'au"
+},
+{
+"selmaho": "KYhOI",
+"type": "experimental cmavo",
+"w": "ky'oi"
+},
+{
+"selmaho": "UI3b",
+"type": "experimental cmavo",
+"w": "ky'u"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "ky'y"
+},
+{
+"selmaho": "LA",
+"type": "cmavo",
+"w": "la"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "la'a"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "la'a'au"
+},
+{
+"selmaho": "LOhU",
+"type": "experimental cmavo",
+"w": "la'ai"
+},
+{
+"selmaho": "LU",
+"type": "experimental cmavo",
+"w": "la'au"
+},
+{
+"selmaho": "LAhE",
+"type": "cmavo",
+"w": "la'e"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "la'e'au"
+},
+{
+"selmaho": "LAhEhEI",
+"type": "experimental cmavo",
+"w": "la'e'ei"
+},
+{
+"selmaho": "LA",
+"type": "experimental cmavo",
+"w": "la'ei"
+},
+{
+"selmaho": "LA",
+"type": "cmavo",
+"w": "la'i"
+},
+{
+"selmaho": "UI3a",
+"type": "experimental cmavo",
+"w": "la'i'a"
+},
+{
+"selmaho": "ZOI",
+"type": "cmavo",
+"w": "la'o"
+},
+{
+"selmaho": "ZOhOI",
+"type": "experimental cmavo",
+"w": "la'oi"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "la'u"
+},
+{
+"selmaho": "CAhA",
+"type": "experimental cmavo",
+"w": "la'u'i"
+},
+{
+"selmaho": "LA",
+"type": "cmavo",
+"w": "lai"
+},
+{
+"selmaho": "MAI",
+"type": "experimental cmavo",
+"w": "lai'a"
+},
+{
+"selmaho": "PA2",
+"type": "experimental cmavo",
+"w": "lai'ai"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "lai'e"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "lai'i"
+},
+{
+"selmaho": "ZOIhO",
+"type": "experimental cmavo",
+"w": "lai'o"
+},
+{
+"selmaho": "ZO",
+"type": "experimental cmavo",
+"w": "lai'oi"
+},
+{
+"selmaho": "LA",
+"type": "experimental cmavo",
+"w": "lai'u"
+},
+{
+"selmaho": "LAU",
+"type": "cmavo",
+"w": "lau"
+},
+{
+"selmaho": "LAhE",
+"type": "cmavo",
+"w": "lau"
+},
+{
+"selmaho": "GOhOI",
+"type": "experimental cmavo",
+"w": "lau'a"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "lau'au"
+},
+{
+"selmaho": "KOhA2",
+"type": "experimental cmavo",
+"w": "lau'e"
+},
+{
+"selmaho": "KOhA2",
+"type": "experimental cmavo",
+"w": "lau'u"
+},
+{
+"selmaho": "LE",
+"type": "cmavo",
+"w": "le"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "le'a"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "le'a'au"
+},
+{
+"selmaho": "LEhAI",
+"type": "experimental cmavo",
+"w": "le'ai"
+},
+{
+"selmaho": "SEI",
+"type": "experimental cmavo",
+"w": "le'au"
+},
+{
+"selmaho": "LE",
+"type": "cmavo",
+"w": "le'e"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "le'ei"
+},
+{
+"selmaho": "LE",
+"type": "cmavo",
+"w": "le'i"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "le'o"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "le'oi"
+},
+{
+"selmaho": "LEhU",
+"type": "cmavo",
+"w": "le'u"
+},
+{
+"selmaho": "LE",
+"type": "cmavo",
+"w": "lei"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "lei'e"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "lei'i"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "lei'o"
+},
+{
+"selmaho": "LI",
+"type": "cmavo",
+"w": "li"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "li'a"
+},
+{
+"selmaho": "LI",
+"type": "experimental cmavo",
+"w": "li'ai"
+},
+{
+"selmaho": "LIhEI",
+"type": "experimental cmavo",
+"w": "li'ai"
+},
+{
+"selmaho": "LIhAU",
+"type": "experimental cmavo",
+"w": "li'au"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "li'e"
+},
+{
+"selmaho": "LI",
+"type": "experimental cmavo",
+"w": "li'ei"
+},
+{
+"selmaho": "LIhEI",
+"type": "experimental cmavo",
+"w": "li'ei"
+},
+{
+"selmaho": "LOhU",
+"type": "experimental cmavo",
+"w": "li'ei"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "li'ei'au"
+},
+{
+"selmaho": "NU",
+"type": "cmavo",
+"w": "li'i"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "li'i'e"
+},
+{
+"selmaho": "UI3a",
+"type": "cmavo",
+"w": "li'o"
+},
+{
+"selmaho": "UI3a",
+"type": "experimental cmavo",
+"w": "li'oi"
+},
+{
+"selmaho": "LIhU",
+"type": "cmavo",
+"w": "li'u"
+},
+{
+"selmaho": "LE",
+"type": "cmavo",
+"w": "lo"
+},
+{
+"selmaho": "BY1",
+"type": "cmavo",
+"w": "lo'a"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "lo'a'au"
+},
+{
+"selmaho": "LOhAI",
+"type": "experimental cmavo",
+"w": "lo'ai"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "lo'au"
+},
+{
+"selmaho": "LE",
+"type": "cmavo",
+"w": "lo'e"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "lo'ei"
+},
+{
+"selmaho": "LOhEI",
+"type": "experimental cmavo",
+"w": "lo'ei"
+},
+{
+"selmaho": "LE",
+"type": "cmavo",
+"w": "lo'i"
+},
+{
+"selmaho": "LOhO",
+"type": "cmavo",
+"w": "lo'o"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "lo'o'o"
+},
+{
+"selmaho": "LOhOI",
+"type": "experimental cmavo",
+"w": "lo'oi"
+},
+{
+"selmaho": "LOhU",
+"type": "cmavo",
+"w": "lo'u"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "lo'u'a"
+},
+{
+"selmaho": "LE",
+"type": "cmavo",
+"w": "loi"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "loi'a"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "loi'e"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "loi'i"
+},
+{
+"selmaho": "LU",
+"type": "cmavo",
+"w": "lu"
+},
+{
+"selmaho": "LAhE",
+"type": "cmavo",
+"w": "lu'a"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "lu'a'au"
+},
+{
+"selmaho": "LUhAhEI",
+"type": "experimental cmavo",
+"w": "lu'a'ei"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "lu'au"
+},
+{
+"selmaho": "LAhE",
+"type": "cmavo",
+"w": "lu'e"
+},
+{
+"selmaho": "LUhEI",
+"type": "experimental cmavo",
+"w": "lu'ei"
+},
+{
+"selmaho": "LAhE",
+"type": "cmavo",
+"w": "lu'i"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "lu'i'u"
+},
+{
+"selmaho": "LAhE",
+"type": "cmavo",
+"w": "lu'o"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "lu'o'au"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "lu'oi"
+},
+{
+"selmaho": "LUhU",
+"type": "cmavo",
+"w": "lu'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "ly"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "ly'ei"
+},
+{
+"selmaho": "KOhA7",
+"type": "cmavo",
+"w": "ma"
+},
+{
+"selmaho": "KOhA3",
+"type": "cmavo",
+"w": "ma'a"
+},
+{
+"selmaho": "FAhA2",
+"type": "experimental cmavo",
+"w": "ma'a'u"
+},
+{
+"selmaho": "GAhO",
+"type": "experimental cmavo",
+"w": "ma'a'u'oi"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ma'ai"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ma'au"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ma'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ma'e'o"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ma'i"
+},
+{
+"selmaho": "MAhO",
+"type": "cmavo",
+"w": "ma'o"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ma'o'e"
+},
+{
+"selmaho": "SEI",
+"type": "experimental cmavo",
+"w": "ma'o'ei"
+},
+{
+"selmaho": "ZO",
+"type": "experimental cmavo",
+"w": "ma'oi"
+},
+{
+"selmaho": "ZO",
+"type": "experimental cmavo",
+"w": "ma'oi'e"
+},
+{
+"selmaho": "PA3",
+"type": "cmavo",
+"w": "ma'u"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "ma;u"
+},
+{
+"selmaho": "MAI",
+"type": "cmavo",
+"w": "mai"
+},
+{
+"selmaho": "NA",
+"type": "experimental cmavo",
+"w": "mai'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "mai'ai"
+},
+{
+"selmaho": "NA",
+"type": "experimental cmavo",
+"w": "mai'e"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "mai'e'e"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "mai'i"
+},
+{
+"selmaho": "LI2",
+"type": "experimental cmavo",
+"w": "mai'o"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "mai'u"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "mai'u'au"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "mai'u'e"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "mai'u'ei"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "mau"
+},
+{
+"selmaho": "LOhOI",
+"type": "experimental cmavo",
+"w": "mau'a"
+},
+{
+"selmaho": "MAUhAU",
+"type": "experimental cmavo",
+"w": "mau'au"
+},
+{
+"selmaho": "MAUhE",
+"type": "experimental cmavo",
+"w": "mau'e"
+},
+{
+"selmaho": "CAI2",
+"type": "experimental cmavo",
+"w": "mau'i"
+},
+{
+"selmaho": "MAUhO",
+"type": "experimental cmavo",
+"w": "mau'o"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "mau'u"
+},
+{
+"selmaho": "ME",
+"type": "cmavo",
+"w": "me"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "me'a"
+},
+{
+"selmaho": "MEhAhO",
+"type": "experimental cmavo",
+"w": "me'a'o"
+},
+{
+"selmaho": "CAI2",
+"type": "experimental cmavo",
+"w": "me'ai"
+},
+{
+"selmaho": "MEhAIhO",
+"type": "experimental cmavo",
+"w": "me'ai'o"
+},
+{
+"selmaho": "ME",
+"type": "experimental cmavo",
+"w": "me'au"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "me'e"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "me'ei"
+},
+{
+"selmaho": "ME",
+"type": "experimental cmavo",
+"w": "me'ei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "me'ei'o"
+},
+{
+"selmaho": "PA3",
+"type": "cmavo",
+"w": "me'i"
+},
+{
+"selmaho": "LI",
+"type": "cmavo",
+"w": "me'o"
+},
+{
+"selmaho": "MEhOI",
+"type": "experimental cmavo",
+"w": "me'oi"
+},
+{
+"selmaho": "MEhU",
+"type": "cmavo",
+"w": "me'u"
+},
+{
+"selmaho": "MOI",
+"type": "cmavo",
+"w": "mei"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "mei'a"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "mei'ai"
+},
+{
+"selmaho": "MEIhE",
+"type": "experimental cmavo",
+"w": "mei'e"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "mei'i"
+},
+{
+"selmaho": "MEIhO",
+"type": "experimental cmavo",
+"w": "mei'o"
+},
+{
+"selmaho": "ME",
+"type": "experimental cmavo",
+"w": "mei'u"
+},
+{
+"selmaho": "KOhA3",
+"type": "cmavo",
+"w": "mi"
+},
+{
+"selmaho": "KOhA3",
+"type": "cmavo",
+"w": "mi'a"
+},
+{
+"selmaho": "KOhA3",
+"type": "experimental cmavo",
+"w": "mi'ai"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "mi'au"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "mi'e"
+},
+{
+"selmaho": "BIhI",
+"type": "cmavo",
+"w": "mi'i"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "mi'i'au"
+},
+{
+"selmaho": "KOhA3",
+"type": "cmavo",
+"w": "mi'o"
+},
+{
+"selmaho": "MIhOhOhIhOhIhIhOhEhAUhAIhUhUhOhOhOhIhIhOhOhIhOhIhOhIhOhIhOhOhIhEhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAUhAU",
+"type": "experimental cmavo",
+"w": "mi'o'o'i'o'i'i'o'e'au'ai'u'u'o'o'o'i'i'o'o'i'o'i'o'i'o'i'o'o'i'e'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au'au"
+},
+{
+"selmaho": "KOhA3",
+"type": "experimental cmavo",
+"w": "mi'oi"
+},
+{
+"selmaho": "UI3b",
+"type": "cmavo",
+"w": "mi'u"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "mo"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "mo'a"
+},
+{
+"selmaho": "MOhE",
+"type": "cmavo",
+"w": "mo'e"
+},
+{
+"selmaho": "MOhI",
+"type": "cmavo",
+"w": "mo'i"
+},
+{
+"selmaho": "MAI",
+"type": "cmavo",
+"w": "mo'o"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "mo'oi"
+},
+{
+"selmaho": "ZAhO",
+"type": "cmavo",
+"w": "mo'u"
+},
+{
+"selmaho": "MOI",
+"type": "cmavo",
+"w": "moi"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "moi'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "moi'ai"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "moi'e"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "moi'i"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "moi'o"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "moi'oi"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "moi'u"
+},
+{
+"selmaho": "PA1",
+"type": "cmavo",
+"w": "mu"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "mu'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "mu'ai"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "mu'ai'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "mu'au"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "mu'au'oi"
+},
+{
+"selmaho": "NU1",
+"type": "cmavo",
+"w": "mu'e"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "mu'e'ei"
+},
+{
+"selmaho": "ROI",
+"type": "experimental cmavo",
+"w": "mu'ei"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "mu'i"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "mu'i'ai"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "mu'i'oi"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "mu'i'u"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "mu'o"
+},
+{
+"selmaho": "MUhOhU",
+"type": "experimental cmavo",
+"w": "mu'o'u"
+},
+{
+"selmaho": "MUhOI",
+"type": "experimental cmavo",
+"w": "mu'oi"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "mu'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "my"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "my'au"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "my'ei"
+},
+{
+"selmaho": "NA",
+"type": "cmavo",
+"w": "na"
+},
+{
+"selmaho": "BY1",
+"type": "cmavo",
+"w": "na'a"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "na'a'u"
+},
+{
+"selmaho": "NA",
+"type": "experimental cmavo",
+"w": "na'ai"
+},
+{
+"selmaho": "LI",
+"type": "experimental cmavo",
+"w": "na'au"
+},
+{
+"selmaho": "NAhE",
+"type": "cmavo",
+"w": "na'e"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "na'e'o'e"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "na'ei"
+},
+{
+"selmaho": "UI3a",
+"type": "cmavo",
+"w": "na'i"
+},
+{
+"selmaho": "UI3b",
+"type": "experimental cmavo",
+"w": "na'i'a"
+},
+{
+"selmaho": "TAhE",
+"type": "cmavo",
+"w": "na'o"
+},
+{
+"selmaho": "NA",
+"type": "experimental cmavo",
+"w": "na'o'e"
+},
+{
+"selmaho": "CAI",
+"type": "experimental cmavo",
+"w": "na'oi"
+},
+{
+"selmaho": "NAhU",
+"type": "cmavo",
+"w": "na'u"
+},
+{
+"selmaho": "NAI",
+"type": "cmavo",
+"w": "nai"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "nai'i"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "nai'o"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "nai'oi"
+},
+{
+"selmaho": "CUhE",
+"type": "cmavo",
+"w": "nau"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "nau'a"
+},
+{
+"selmaho": "TAhE",
+"type": "experimental cmavo",
+"w": "nau'e"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "nau'o"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "nau'u"
+},
+{
+"selmaho": "GOI",
+"type": "cmavo",
+"w": "ne"
+},
+{
+"selmaho": "FAhA3",
+"type": "cmavo",
+"w": "ne'a"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ne'au"
+},
+{
+"selmaho": "CAI",
+"type": "experimental cmavo",
+"w": "ne'e"
+},
+{
+"selmaho": "FAhA3",
+"type": "cmavo",
+"w": "ne'i"
+},
+{
+"selmaho": "VUhU3",
+"type": "cmavo",
+"w": "ne'o"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "ne'o'a"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "ne'o'au"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "ne'o'o"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "ne'oi"
+},
+{
+"selmaho": "FAhA1",
+"type": "cmavo",
+"w": "ne'u"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "nei"
+},
+{
+"selmaho": "NEIhAI",
+"type": "experimental cmavo",
+"w": "nei'ai"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "nei'au"
+},
+{
+"selmaho": "GOhA",
+"type": "experimental cmavo",
+"w": "nei'ei"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "nei'i"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "nei'o"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "nei'o"
+},
+{
+"selmaho": "NU",
+"type": "cmavo",
+"w": "ni"
+},
+{
+"selmaho": "FAhA2",
+"type": "cmavo",
+"w": "ni'a"
+},
+{
+"selmaho": "GAhUhAU",
+"type": "experimental cmavo",
+"w": "ni'a'au"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "ni'ai"
+},
+{
+"selmaho": "CAI",
+"type": "experimental cmavo",
+"w": "ni'au"
+},
+{
+"selmaho": "NIhE",
+"type": "cmavo",
+"w": "ni'e"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "ni'e'ei"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "ni'e'oi"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ni'i"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ni'i'e"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ni'i'oi"
+},
+{
+"selmaho": "NIhO",
+"type": "cmavo",
+"w": "ni'o"
+},
+{
+"selmaho": "JIhOI",
+"type": "experimental cmavo",
+"w": "ni'oi"
+},
+{
+"selmaho": "PA3",
+"type": "cmavo",
+"w": "ni'u"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "ni'u'u"
+},
+{
+"selmaho": "PA1",
+"type": "cmavo",
+"w": "no"
+},
+{
+"selmaho": "GOhA",
+"type": "cmavo",
+"w": "no'a"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "no'ai"
+},
+{
+"selmaho": "XOI",
+"type": "experimental cmavo",
+"w": "no'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "no'au'au"
+},
+{
+"selmaho": "NAhE",
+"type": "cmavo",
+"w": "no'e"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "no'e'u"
+},
+{
+"selmaho": "NIhO",
+"type": "cmavo",
+"w": "no'i"
+},
+{
+"selmaho": "PA5",
+"type": "cmavo",
+"w": "no'o"
+},
+{
+"selmaho": "NOhOI",
+"type": "experimental cmavo",
+"w": "no'oi"
+},
+{
+"selmaho": "GOI",
+"type": "cmavo",
+"w": "no'u"
+},
+{
+"selmaho": "NOI",
+"type": "cmavo",
+"w": "noi"
+},
+{
+"selmaho": "NOIhA",
+"type": "experimental cmavo",
+"w": "noi'a"
+},
+{
+"selmaho": "NOIhAhU",
+"type": "experimental cmavo",
+"w": "noi'a'u"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "noi'ai"
+},
+{
+"selmaho": "POIhAI",
+"type": "experimental cmavo",
+"w": "noi'ai"
+},
+{
+"selmaho": "NOIhAU",
+"type": "experimental cmavo",
+"w": "noi'au"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "noi'e"
+},
+{
+"selmaho": "NOIhI",
+"type": "experimental cmavo",
+"w": "noi'i"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "noi'o"
+},
+{
+"selmaho": "UI5",
+"type": "experimental cmavo",
+"w": "noi'u"
+},
+{
+"selmaho": "NU",
+"type": "cmavo",
+"w": "nu"
+},
+{
+"selmaho": "NUhA",
+"type": "cmavo",
+"w": "nu'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "nu'ai"
+},
+{
+"selmaho": "UI3A",
+"type": "experimental cmavo",
+"w": "nu'au"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "nu'e"
+},
+{
+"selmaho": "NUhI",
+"type": "cmavo",
+"w": "nu'i"
+},
+{
+"selmaho": "CAhA",
+"type": "cmavo",
+"w": "nu'o"
+},
+{
+"selmaho": "NUhU",
+"type": "cmavo",
+"w": "nu'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "ny"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "ny'ai"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "ny'ei"
+},
+{
+"selmaho": "A",
+"type": "cmavo",
+"w": "o"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "o'a"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "o'ai"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "o'e"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "o'i"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "o'o"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "o'u"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "o'y"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "oi"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "oi'a"
+},
+{
+"selmaho": "I",
+"type": "experimental cmavo",
+"w": "oi'i"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "oi'o"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "oi'u"
+},
+{
+"selmaho": "PA1",
+"type": "cmavo",
+"w": "pa"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "pa'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "pa'ai"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "pa'au'o"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "pa'e"
+},
+{
+"selmaho": "VUhU2",
+"type": "cmavo",
+"w": "pa'i"
+},
+{
+"selmaho": "FAhA3",
+"type": "cmavo",
+"w": "pa'o"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "pa'u"
+},
+{
+"selmaho": "PA5",
+"type": "cmavo",
+"w": "pai"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "pai'e"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "pai'i"
+},
+{
+"selmaho": "UI3a",
+"type": "cmavo",
+"w": "pau"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "pau'a'u"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "pau'ai"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "pau'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "pau'ei"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "pau'i"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "pau'oi"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "pau'u"
+},
+{
+"selmaho": "GOI",
+"type": "cmavo",
+"w": "pe"
+},
+{
+"selmaho": "UI3c",
+"type": "cmavo",
+"w": "pe'a"
+},
+{
+"selmaho": "UI3c",
+"type": "experimental cmavo",
+"w": "pe'ai"
+},
+{
+"selmaho": "UI3c",
+"type": "experimental cmavo",
+"w": "pe'au"
+},
+{
+"selmaho": "UI3c",
+"type": "experimental cmavo",
+"w": "pe'au'i"
+},
+{
+"selmaho": "PEhE",
+"type": "cmavo",
+"w": "pe'e"
+},
+{
+"selmaho": "BAhE",
+"type": "experimental cmavo",
+"w": "pe'ei"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "pe'i"
+},
+{
+"selmaho": "PEhO",
+"type": "cmavo",
+"w": "pe'o"
+},
+{
+"selmaho": "UI3c",
+"type": "experimental cmavo",
+"w": "pe'oi"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "pe'u"
+},
+{
+"selmaho": "CAI",
+"type": "cmavo",
+"w": "pei"
+},
+{
+"selmaho": "CAI",
+"type": "experimental cmavo",
+"w": "pei'a"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "pei'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "pei'e'a"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "pei'i'a"
+},
+{
+"selmaho": "UI4",
+"type": "experimental cmavo",
+"w": "pei'o"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "pei'u"
+},
+{
+"selmaho": "PA3",
+"type": "cmavo",
+"w": "pi"
+},
+{
+"selmaho": "VUhU4",
+"type": "cmavo",
+"w": "pi'a"
+},
+{
+"selmaho": "PIhAhE",
+"type": "experimental cmavo",
+"w": "pi'a'e"
+},
+{
+"selmaho": "KE",
+"type": "experimental cmavo",
+"w": "pi'ai"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "pi'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "pi'au'e"
+},
+{
+"selmaho": "PA3",
+"type": "cmavo",
+"w": "pi'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "pi'ei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "pi'ei'au"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "pi'ei'oi"
+},
+{
+"selmaho": "VUhU1",
+"type": "cmavo",
+"w": "pi'i"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "pi'o"
+},
+{
+"selmaho": "JOI",
+"type": "cmavo",
+"w": "pi'u"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "pi'u'e"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "pi'u'i"
+},
+{
+"selmaho": "GOI",
+"type": "cmavo",
+"w": "po"
+},
+{
+"selmaho": "LOhOI",
+"type": "cmavo",
+"w": "po"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "po'a"
+},
+{
+"selmaho": "GOI",
+"type": "experimental cmavo",
+"w": "po'au"
+},
+{
+"selmaho": "GOI",
+"type": "cmavo",
+"w": "po'e"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "po'i"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "po'i'ei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "po'i'oi"
+},
+{
+"selmaho": "UI3b",
+"type": "cmavo",
+"w": "po'o"
+},
+{
+"selmaho": "NOhOI",
+"type": "experimental cmavo",
+"w": "po'oi"
+},
+{
+"selmaho": "GOI",
+"type": "cmavo",
+"w": "po'u"
+},
+{
+"selmaho": "NOI",
+"type": "cmavo",
+"w": "poi"
+},
+{
+"selmaho": "NOIhA",
+"type": "experimental cmavo",
+"w": "poi'a"
+},
+{
+"selmaho": "NOIhAhU",
+"type": "experimental cmavo",
+"w": "poi'a'u"
+},
+{
+"selmaho": "POIhAI",
+"type": "experimental cmavo",
+"w": "poi'ai"
+},
+{
+"selmaho": "NOIhAU",
+"type": "experimental cmavo",
+"w": "poi'au"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "poi'e"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "poi'i"
+},
+{
+"selmaho": "NOIhA",
+"type": "experimental cmavo",
+"w": "poi'o'a"
+},
+{
+"selmaho": "PU",
+"type": "cmavo",
+"w": "pu"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "pu'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "pu'ai"
+},
+{
+"selmaho": "CUhE",
+"type": "experimental cmavo",
+"w": "pu'au"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "pu'e"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "pu'e'ei"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "pu'e'u'o"
+},
+{
+"selmaho": "CAhA",
+"type": "cmavo",
+"w": "pu'i"
+},
+{
+"selmaho": "ZAhO",
+"type": "cmavo",
+"w": "pu'o"
+},
+{
+"selmaho": "NU1",
+"type": "cmavo",
+"w": "pu'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "py"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "py'ai"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "py'au"
+},
+{
+"selmaho": "KOhA5",
+"type": "cmavo",
+"w": "ra"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ra'a"
+},
+{
+"selmaho": "ZO",
+"type": "experimental cmavo",
+"w": "ra'ai"
+},
+{
+"selmaho": "KOhA3",
+"type": "experimental cmavo",
+"w": "ra'au"
+},
+{
+"selmaho": "PA3",
+"type": "cmavo",
+"w": "ra'e"
+},
+{
+"selmaho": "UI3a",
+"type": "experimental cmavo",
+"w": "ra'ei"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ra'i"
+},
+{
+"selmaho": "UI5",
+"type": "experimental cmavo",
+"w": "ra'i'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "ra'i'e"
+},
+{
+"selmaho": "RAhO",
+"type": "cmavo",
+"w": "ra'o"
+},
+{
+"selmaho": "RAhOI",
+"type": "experimental cmavo",
+"w": "ra'oi"
+},
+{
+"selmaho": "ZOhOI",
+"type": "experimental cmavo",
+"w": "ra'oi"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "ra'u"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "rai"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "rai'a"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "rai'ai"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "rai'i"
+},
+{
+"selmaho": "ZAIhU",
+"type": "experimental cmavo",
+"w": "rai'o"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "rau"
+},
+{
+"selmaho": "FAhA3",
+"type": "experimental cmavo",
+"w": "rau'e"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "rau'o"
+},
+{
+"selmaho": "RAUhO",
+"type": "experimental cmavo",
+"w": "rau'oi"
+},
+{
+"selmaho": "PA1",
+"type": "cmavo",
+"w": "re"
+},
+{
+"selmaho": "VUhU4",
+"type": "cmavo",
+"w": "re'a"
+},
+{
+"selmaho": "REhAIhE",
+"type": "experimental cmavo",
+"w": "re'ai'e"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "re'au'e"
+},
+{
+"selmaho": "UI4",
+"type": "cmavo",
+"w": "re'e"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "re'i"
+},
+{
+"selmaho": "FAhA3",
+"type": "cmavo",
+"w": "re'o"
+},
+{
+"selmaho": "ROI",
+"type": "cmavo",
+"w": "re'u"
+},
+{
+"selmaho": "PA2",
+"type": "cmavo",
+"w": "rei"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "rei'e"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "rei'i"
+},
+{
+"selmaho": "KOhA5",
+"type": "cmavo",
+"w": "ri"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ri'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ri'a'oi"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "ri'ai"
+},
+{
+"selmaho": "KOhA5",
+"type": "experimental cmavo",
+"w": "ri'au"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "ri'e"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ri'i"
+},
+{
+"selmaho": "VUhU4",
+"type": "cmavo",
+"w": "ri'o"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "ri'oi"
+},
+{
+"selmaho": "FAhA2",
+"type": "cmavo",
+"w": "ri'u"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "ro"
+},
+{
+"selmaho": "UI4",
+"type": "cmavo",
+"w": "ro'a"
+},
+{
+"selmaho": "BY1",
+"type": "experimental cmavo",
+"w": "ro'au'o"
+},
+{
+"selmaho": "UI4",
+"type": "cmavo",
+"w": "ro'e"
+},
+{
+"selmaho": "UI4",
+"type": "cmavo",
+"w": "ro'i"
+},
+{
+"selmaho": "UI4",
+"type": "cmavo",
+"w": "ro'o"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "ro'oi"
+},
+{
+"selmaho": "UI4",
+"type": "cmavo",
+"w": "ro'u"
+},
+{
+"selmaho": "ROI",
+"type": "cmavo",
+"w": "roi"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "roi'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "roi'ai"
+},
+{
+"selmaho": "FAhA3",
+"type": "experimental cmavo",
+"w": "roi'e"
+},
+{
+"selmaho": "UI4",
+"type": "experimental cmavo",
+"w": "roi'i"
+},
+{
+"selmaho": "KOhA5",
+"type": "cmavo",
+"w": "ru"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "ru'a"
+},
+{
+"selmaho": "CAI",
+"type": "cmavo",
+"w": "ru'e"
+},
+{
+"selmaho": "VUhU2",
+"type": "experimental cmavo",
+"w": "ru'ei"
+},
+{
+"selmaho": "TAhE",
+"type": "cmavo",
+"w": "ru'i"
+},
+{
+"selmaho": "BY1",
+"type": "cmavo",
+"w": "ru'o"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "ru'oi"
+},
+{
+"selmaho": "FAhA2",
+"type": "cmavo",
+"w": "ru'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "ry"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "ry'au"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "ry'ei"
+},
+{
+"selmaho": "SA",
+"type": "cmavo",
+"w": "sa"
+},
+{
+"selmaho": "UI3a",
+"type": "cmavo",
+"w": "sa'a"
+},
+{
+"selmaho": "SAhAhA",
+"type": "experimental cmavo",
+"w": "sa'a'a"
+},
+{
+"selmaho": "LOhAI",
+"type": "experimental cmavo",
+"w": "sa'ai"
+},
+{
+"selmaho": "SAhAU",
+"type": "experimental cmavo",
+"w": "sa'au"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "sa'au"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "sa'e"
+},
+{
+"selmaho": "COI2",
+"type": "experimental cmavo",
+"w": "sa'ei"
+},
+{
+"selmaho": "VUhU4",
+"type": "cmavo",
+"w": "sa'i"
+},
+{
+"selmaho": "VUhU4",
+"type": "cmavo",
+"w": "sa'o"
+},
+{
+"selmaho": "SAhOI",
+"type": "experimental cmavo",
+"w": "sa'oi"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "sa'u"
+},
+{
+"selmaho": "CAI",
+"type": "cmavo",
+"w": "sai"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "sai'a"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "sai'au"
+},
+{
+"selmaho": "NAhE",
+"type": "experimental cmavo",
+"w": "sai'e"
+},
+{
+"selmaho": "MAI",
+"type": "experimental cmavo",
+"w": "sai'ei"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "sai'i"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "sai'o"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "sau"
+},
+{
+"selmaho": "ZAhO",
+"type": "experimental cmavo",
+"w": "sau'a"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "sau'au"
+},
+{
+"selmaho": "GOhOI",
+"type": "experimental cmavo",
+"w": "sau'e"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "sau'e'u"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "sau'ei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "sau'i"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "sau'o"
+},
+{
+"selmaho": "SAUhU",
+"type": "experimental cmavo",
+"w": "sau'u"
+},
+{
+"selmaho": "SE",
+"type": "cmavo",
+"w": "se"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "se'a"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "se'ai"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "se'ai'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "se'au"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "se'au'e"
+},
+{
+"selmaho": "BY1",
+"type": "cmavo",
+"w": "se'e"
+},
+{
+"selmaho": "KOhA",
+"type": "cmavo",
+"w": "se'e"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "se'e'i"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "se'ei"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "se'i"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "se'i'a'o"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "se'i'i"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "se'o"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "se'o'e"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "se'oi"
+},
+{
+"selmaho": "SEhOIhOI",
+"type": "experimental cmavo",
+"w": "se'oi'oi"
+},
+{
+"selmaho": "SEhU",
+"type": "cmavo",
+"w": "se'u"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "se'u'o"
+},
+{
+"selmaho": "SEI",
+"type": "cmavo",
+"w": "sei"
+},
+{
+"selmaho": "PA3",
+"type": "experimental cmavo",
+"w": "sei'a"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "sei'ai"
+},
+{
+"selmaho": "SEIhAU",
+"type": "experimental cmavo",
+"w": "sei'au"
+},
+{
+"selmaho": "SEI",
+"type": "experimental cmavo",
+"w": "sei'e"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "sei'i"
+},
+{
+"selmaho": "SEIhO",
+"type": "experimental cmavo",
+"w": "sei'o"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "sei'u"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "sei'u'e"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "sei'y"
+},
+{
+"selmaho": "SI",
+"type": "cmavo",
+"w": "si"
+},
+{
+"selmaho": "UI3b",
+"type": "cmavo",
+"w": "si'a"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "si'ai"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "si'au"
+},
+{
+"selmaho": "SI",
+"type": "experimental cmavo",
+"w": "si'au'i"
+},
+{
+"selmaho": "MOI",
+"type": "cmavo",
+"w": "si'e"
+},
+{
+"selmaho": "PA3",
+"type": "experimental cmavo",
+"w": "si'ei"
+},
+{
+"selmaho": "VUhU4",
+"type": "cmavo",
+"w": "si'i"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "si'i'ai"
+},
+{
+"selmaho": "SIhIhEI",
+"type": "experimental cmavo",
+"w": "si'i'ei"
+},
+{
+"selmaho": "SIhIhI",
+"type": "experimental cmavo",
+"w": "si'i'i"
+},
+{
+"selmaho": "SIhIhOI",
+"type": "experimental cmavo",
+"w": "si'i'oi"
+},
+{
+"selmaho": "NU",
+"type": "cmavo",
+"w": "si'o"
+},
+{
+"selmaho": "SIhOI",
+"type": "experimental cmavo",
+"w": "si'oi"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "si'oi'e"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "si'u"
+},
+{
+"selmaho": "PA1",
+"type": "cmavo",
+"w": "so"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "so'a"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'ai"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'au"
+},
+{
+"selmaho": "",
+"type": "cmavo",
+"w": "so'e"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "so'e"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'e'a"
+},
+{
+"selmaho": "SOhEhAI",
+"type": "experimental cmavo",
+"w": "so'e'ai"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'e'e"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'e'i"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'e'o"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'e'u"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "so'ei"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "so'i"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'i'a"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'i'e"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'i'i"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "so'o"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "so'o'o'oi"
+},
+{
+"selmaho": "SOhOI",
+"type": "experimental cmavo",
+"w": "so'oi"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "so'u"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "so'y"
+},
+{
+"selmaho": "SOI",
+"type": "cmavo",
+"w": "soi"
+},
+{
+"selmaho": "NOIhA",
+"type": "experimental cmavo",
+"w": "soi'a"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "soi'a"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "soi'ai"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "soi'au"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "soi'e"
+},
+{
+"selmaho": "SOIhI",
+"type": "experimental cmavo",
+"w": "soi'i"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "soi'u"
+},
+{
+"selmaho": "SU",
+"type": "cmavo",
+"w": "su"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "su'a"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "su'a'a"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "su'a'ai"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "su'ai"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "su'ai"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "su'au"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "su'e"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "su'ei"
+},
+{
+"selmaho": "VUhU1",
+"type": "cmavo",
+"w": "su'i"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "su'i'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "su'i'o"
+},
+{
+"selmaho": "CAhA",
+"type": "experimental cmavo",
+"w": "su'i'u"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "su'o"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "su'o'o"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "su'oi"
+},
+{
+"selmaho": "NU",
+"type": "cmavo",
+"w": "su'u"
+},
+{
+"selmaho": "SUhUhU",
+"type": "cmavo",
+"w": "su'u'u"
+},
+{
+"selmaho": "SUhUhUhUhUhUhUhU",
+"type": "experimental cmavo",
+"w": "su'u'u'u'u'u'u'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "sy"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "sy'a"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "sy'au"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "sy'ei"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "sy'y"
+},
+{
+"selmaho": "KOhA6",
+"type": "cmavo",
+"w": "ta"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "ta'a"
+},
+{
+"selmaho": "GOhOI",
+"type": "experimental cmavo",
+"w": "ta'ai"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "ta'au"
+},
+{
+"selmaho": "TAhE",
+"type": "cmavo",
+"w": "ta'e"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "ta'ei"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ta'i"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "ta'o"
+},
+{
+"selmaho": "TAhOI",
+"type": "experimental cmavo",
+"w": "ta'oi"
+},
+{
+"selmaho": "UI3a",
+"type": "cmavo",
+"w": "ta'u"
+},
+{
+"selmaho": "TAhUhI",
+"type": "experimental cmavo",
+"w": "ta'u'i"
+},
+{
+"selmaho": "TAhUhI",
+"type": "experimental cmavo",
+"w": "ta'u'u"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "tai"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "tai'a"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "tai'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "tai'e'i"
+},
+{
+"selmaho": "COI2",
+"type": "experimental cmavo",
+"w": "tai'i"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "tai'i'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "tai'i'e"
+},
+{
+"selmaho": "TAIhU",
+"type": "experimental cmavo",
+"w": "tai'u"
+},
+{
+"selmaho": "LAU",
+"type": "cmavo",
+"w": "tau"
+},
+{
+"selmaho": "LAhE",
+"type": "cmavo",
+"w": "tau"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "tau'e"
+},
+{
+"selmaho": "TAUhO",
+"type": "experimental cmavo",
+"w": "tau'o"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "tau'u"
+},
+{
+"selmaho": "SE",
+"type": "cmavo",
+"w": "te"
+},
+{
+"selmaho": "VUhU2",
+"type": "cmavo",
+"w": "te'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "te'a'a"
+},
+{
+"selmaho": "XI",
+"type": "experimental cmavo",
+"w": "te'ai"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "te'au"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "te'au'u"
+},
+{
+"selmaho": "FAhA3",
+"type": "cmavo",
+"w": "te'e"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "te'e'a"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "te'e'i"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "te'ei"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "te'i"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "te'i"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "te'i'ai"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "te'i'o"
+},
+{
+"selmaho": "PA5",
+"type": "cmavo",
+"w": "te'o"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "te'o'a"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "te'oi"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "te'oi'i"
+},
+{
+"selmaho": "TEhOIhOI",
+"type": "experimental cmavo",
+"w": "te'oi'oi"
+},
+{
+"selmaho": "TEhU",
+"type": "cmavo",
+"w": "te'u"
+},
+{
+"selmaho": "UI3b",
+"type": "experimental cmavo",
+"w": "te'y"
+},
+{
+"selmaho": "TEI",
+"type": "cmavo",
+"w": "tei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "tei'au"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "tei'i"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "tei'o"
+},
+{
+"selmaho": "TEIhU",
+"type": "experimental cmavo",
+"w": "tei'u"
+},
+{
+"selmaho": "KOhA6",
+"type": "cmavo",
+"w": "ti"
+},
+{
+"selmaho": "FAhA2",
+"type": "cmavo",
+"w": "ti'a"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "ti'e"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ti'i"
+},
+{
+"selmaho": "SEI",
+"type": "cmavo",
+"w": "ti'o"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "ti'oi"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "ti'u"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ti'u'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ti'u'e"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ti'u'i"
+},
+{
+"selmaho": "TO",
+"type": "cmavo",
+"w": "to"
+},
+{
+"selmaho": "BY1",
+"type": "cmavo",
+"w": "to'a"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "to'ai"
+},
+{
+"selmaho": "FAhO",
+"type": "experimental cmavo",
+"w": "to'au"
+},
+{
+"selmaho": "NAhE",
+"type": "cmavo",
+"w": "to'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "to'ei'au"
+},
+{
+"selmaho": "TO",
+"type": "cmavo",
+"w": "to'i"
+},
+{
+"selmaho": "FAhA4",
+"type": "cmavo",
+"w": "to'o"
+},
+{
+"selmaho": "TO",
+"type": "experimental cmavo",
+"w": "to'o'e"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "to'u"
+},
+{
+"selmaho": "TOI",
+"type": "cmavo",
+"w": "toi"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "toi'au"
+},
+{
+"selmaho": "TOIhE",
+"type": "experimental cmavo",
+"w": "toi'e"
+},
+{
+"selmaho": "TOIhO",
+"type": "experimental cmavo",
+"w": "toi'o"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "toi'u"
+},
+{
+"selmaho": "KOhA6",
+"type": "cmavo",
+"w": "tu"
+},
+{
+"selmaho": "LAhE",
+"type": "cmavo",
+"w": "tu'a"
+},
+{
+"selmaho": "LU",
+"type": "experimental cmavo",
+"w": "tu'ai"
+},
+{
+"selmaho": "TUhE",
+"type": "cmavo",
+"w": "tu'e"
+},
+{
+"selmaho": "UI3d",
+"type": "experimental cmavo",
+"w": "tu'e'ei"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "tu'ei"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "tu'i"
+},
+{
+"selmaho": "PA5",
+"type": "cmavo",
+"w": "tu'o"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "tu'oi"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "tu'oi'u"
+},
+{
+"selmaho": "TUhU",
+"type": "cmavo",
+"w": "tu'u"
+},
+{
+"selmaho": "UI3e",
+"type": "experimental cmavo",
+"w": "tu'u'o"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "ty"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "ty'i"
+},
+{
+"selmaho": "A",
+"type": "cmavo",
+"w": "u"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "u'a"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "u'ai"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "u'e"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "u'i"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "u'o"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "u'u"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "u'y"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "ua"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ua'e"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "uai"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "uau"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "uau'o"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "ue"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "ue'e"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ue'i"
+},
+{
+"selmaho": "UI3a",
+"type": "experimental cmavo",
+"w": "uei"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "uei'e"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "ui"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "ui'a"
+},
+{
+"selmaho": "UIhEI",
+"type": "experimental cmavo",
+"w": "ui'ei"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "ui'i"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "ui'o"
+},
+{
+"selmaho": "BY*",
+"type": "experimental cmavo",
+"w": "ui'y"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "uo"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "uo'o"
+},
+{
+"selmaho": "UI3a",
+"type": "experimental cmavo",
+"w": "uoi"
+},
+{
+"selmaho": "UI1",
+"type": "cmavo",
+"w": "uu"
+},
+{
+"selmaho": "UI1",
+"type": "experimental cmavo",
+"w": "uu'i"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "uy"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "uy'y"
+},
+{
+"selmaho": "VA",
+"type": "cmavo",
+"w": "va"
+},
+{
+"selmaho": "VUhU3",
+"type": "cmavo",
+"w": "va'a"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "va'ai"
+},
+{
+"selmaho": "KE",
+"type": "experimental cmavo",
+"w": "va'au"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "va'au'au"
+},
+{
+"selmaho": "MOI",
+"type": "cmavo",
+"w": "va'e"
+},
+{
+"selmaho": "ROI",
+"type": "experimental cmavo",
+"w": "va'ei"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "va'ei'a"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "va'i"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "va'o"
+},
+{
+"selmaho": "UI3a",
+"type": "experimental cmavo",
+"w": "va'oi"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "va'u"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "va'u'ai"
+},
+{
+"selmaho": "PA2",
+"type": "cmavo",
+"w": "vai"
+},
+{
+"selmaho": "VAU",
+"type": "cmavo",
+"w": "vau"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vau'a"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "vau'au'o"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vau'e"
+},
+{
+"selmaho": "VAUhEhOI",
+"type": "experimental cmavo",
+"w": "vau'e'oi"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vau'i"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "vau'i"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vau'o"
+},
+{
+"selmaho": "VAUhOhOI",
+"type": "experimental cmavo",
+"w": "vau'o'oi"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vau'u"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "vau'u"
+},
+{
+"selmaho": "SE",
+"type": "cmavo",
+"w": "ve"
+},
+{
+"selmaho": "VEhA",
+"type": "cmavo",
+"w": "ve'a"
+},
+{
+"selmaho": "UI8",
+"type": "experimental cmavo",
+"w": "ve'a'ai"
+},
+{
+"selmaho": "DOI",
+"type": "experimental cmavo",
+"w": "ve'ai"
+},
+{
+"selmaho": "VEhA",
+"type": "cmavo",
+"w": "ve'e"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "ve'e'a"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "ve'e'i"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "ve'e'u"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "ve'ei"
+},
+{
+"selmaho": "VEhA",
+"type": "cmavo",
+"w": "ve'i"
+},
+{
+"selmaho": "UI8",
+"type": "experimental cmavo",
+"w": "ve'i'ai"
+},
+{
+"selmaho": "VEhO",
+"type": "cmavo",
+"w": "ve'o"
+},
+{
+"selmaho": "UI8",
+"type": "experimental cmavo",
+"w": "ve'o'ai"
+},
+{
+"selmaho": "VEhO",
+"type": "experimental cmavo",
+"w": "ve'oi"
+},
+{
+"selmaho": "VEhA",
+"type": "cmavo",
+"w": "ve'u"
+},
+{
+"selmaho": "UI8",
+"type": "experimental cmavo",
+"w": "ve'u'ai"
+},
+{
+"selmaho": "VEI",
+"type": "cmavo",
+"w": "vei"
+},
+{
+"selmaho": "VUhU1",
+"type": "experimental cmavo",
+"w": "vei'e"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "vei'i"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "vei'o"
+},
+{
+"selmaho": "VUhU1",
+"type": "experimental cmavo",
+"w": "vei'u"
+},
+{
+"selmaho": "VA",
+"type": "cmavo",
+"w": "vi"
+},
+{
+"selmaho": "VIhA",
+"type": "cmavo",
+"w": "vi'a"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "vi'ai"
+},
+{
+"selmaho": "VIhA",
+"type": "cmavo",
+"w": "vi'e"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "vi'ei'e"
+},
+{
+"selmaho": "VIhA",
+"type": "cmavo",
+"w": "vi'i"
+},
+{
+"selmaho": "COI",
+"type": "cmavo",
+"w": "vi'o"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "vi'oi'au"
+},
+{
+"selmaho": "VIhA",
+"type": "cmavo",
+"w": "vi'u"
+},
+{
+"selmaho": "PA1",
+"type": "cmavo",
+"w": "vo"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "vo'a"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'a'e"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'a'e'i"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'a'ei"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'a'o'e"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "vo'ai"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "vo'au'u"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "vo'e"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'e'e"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'e'e'i"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'e'ei"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'e'o'e"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "vo'ei'a"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "vo'i"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'i'e"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'i'e'i"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'i'ei"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'i'o'e"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "vo'o"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'o'e"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'o'e'i"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'o'ei"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'o'o'e"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "vo'oi"
+},
+{
+"selmaho": "KOhA4",
+"type": "cmavo",
+"w": "vo'u"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'u'e"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'u'e'i"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'u'ei"
+},
+{
+"selmaho": "KOhA4",
+"type": "experimental cmavo",
+"w": "vo'u'o'e"
+},
+{
+"selmaho": "NOI",
+"type": "cmavo",
+"w": "voi"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "voi'a"
+},
+{
+"selmaho": "POIhAI",
+"type": "experimental cmavo",
+"w": "voi'ai"
+},
+{
+"selmaho": "GOI",
+"type": "experimental cmavo",
+"w": "voi'e"
+},
+{
+"selmaho": "NOI",
+"type": "experimental cmavo",
+"w": "voi'i"
+},
+{
+"selmaho": "VA",
+"type": "cmavo",
+"w": "vu"
+},
+{
+"selmaho": "FAhA1",
+"type": "cmavo",
+"w": "vu'a"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "vu'ai"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "vu'e"
+},
+{
+"selmaho": "LAhE",
+"type": "cmavo",
+"w": "vu'i"
+},
+{
+"selmaho": "VUhO",
+"type": "cmavo",
+"w": "vu'o"
+},
+{
+"selmaho": "VUhOI",
+"type": "experimental cmavo",
+"w": "vu'oi"
+},
+{
+"selmaho": "VUhU1",
+"type": "cmavo",
+"w": "vu'u"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "vu'y"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "vy"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "vy'ai"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "vy'au"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "vy'y"
+},
+{
+"selmaho": "VY'Y",
+"type": "experimental cmavo",
+"w": "vy'y"
+},
+{
+"selmaho": "PA1",
+"type": "cmavo",
+"w": "xa"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "xa!"
+},
+{
+"selmaho": "UI1b",
+"type": "experimental cmavo",
+"w": "xa'a"
+},
+{
+"selmaho": "UI1b",
+"type": "experimental cmavo",
+"w": "xa'a'a"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "xa'ai"
+},
+{
+"selmaho": "NA",
+"type": "experimental cmavo",
+"w": "xa'au"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "xa'e"
+},
+{
+"selmaho": "UI6",
+"type": "experimental cmavo",
+"w": "xa'e"
+},
+{
+"selmaho": "VA",
+"type": "experimental cmavo",
+"w": "xa'e"
+},
+{
+"selmaho": "PU",
+"type": "experimental cmavo",
+"w": "xa'ei"
+},
+{
+"selmaho": "JOhE",
+"type": "experimental cmavo",
+"w": "xa'ei'o"
+},
+{
+"selmaho": "JOhE",
+"type": "experimental cmavo",
+"w": "xa'ei'u"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "xa'i"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "xa'o"
+},
+{
+"selmaho": "ZAhO",
+"type": "experimental cmavo",
+"w": "xa'o"
+},
+{
+"selmaho": "UI3b",
+"type": "experimental cmavo",
+"w": "xa'oi"
+},
+{
+"selmaho": "XAhOIhAhOIhA",
+"type": "experimental cmavo",
+"w": "xa'oi'a'oi'a"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "xa'u"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "xai"
+},
+{
+"selmaho": "KOhA5",
+"type": "experimental cmavo",
+"w": "xai"
+},
+{
+"selmaho": "UI1b",
+"type": "experimental cmavo",
+"w": "xai'a"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "xai'i"
+},
+{
+"selmaho": "GAhO",
+"type": "experimental cmavo",
+"w": "xai'u'oi"
+},
+{
+"selmaho": "BAI",
+"type": "experimental cmavo",
+"w": "xau"
+},
+{
+"selmaho": "LOhOI",
+"type": "experimental cmavo",
+"w": "xau'a"
+},
+{
+"selmaho": "XAUhE",
+"type": "experimental cmavo",
+"w": "xau'e"
+},
+{
+"selmaho": "XAUhEhO",
+"type": "experimental cmavo",
+"w": "xau'e'o"
+},
+{
+"selmaho": "XAUhO",
+"type": "experimental cmavo",
+"w": "xau'ei"
+},
+{
+"selmaho": "XAUhO",
+"type": "experimental cmavo",
+"w": "xau'o"
+},
+{
+"selmaho": "XAUhOhO",
+"type": "experimental cmavo",
+"w": "xau'o'o"
+},
+{
+"selmaho": "XAUhOI",
+"type": "experimental cmavo",
+"w": "xau'oi"
+},
+{
+"selmaho": "GAhO",
+"type": "experimental cmavo",
+"w": "xau'u'oi"
+},
+{
+"selmaho": "SE",
+"type": "cmavo",
+"w": "xe"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "xe'a"
+},
+{
+"selmaho": "XEhAU",
+"type": "experimental cmavo",
+"w": "xe'au"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "xe'e"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "xe'e"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "xe'e'a"
+},
+{
+"selmaho": "UI1b",
+"type": "experimental cmavo",
+"w": "xe'e'e"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "xe'e'i"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "xe'e'o"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "xe'e'u"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "xe'ei"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "xe'i"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "xe'o"
+},
+{
+"selmaho": "GOhA",
+"type": "experimental cmavo",
+"w": "xe'u"
+},
+{
+"selmaho": "NU",
+"type": "experimental cmavo",
+"w": "xei"
+},
+{
+"selmaho": "PA2",
+"type": "experimental cmavo",
+"w": "xei"
+},
+{
+"selmaho": "DAhO",
+"type": "experimental cmavo",
+"w": "xei'a"
+},
+{
+"selmaho": "FAhA3",
+"type": "experimental cmavo",
+"w": "xei'e"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "xei'e"
+},
+{
+"selmaho": "DAhO",
+"type": "experimental cmavo",
+"w": "xei'i"
+},
+{
+"selmaho": "DAhO",
+"type": "experimental cmavo",
+"w": "xei'u"
+},
+{
+"selmaho": "GAhO",
+"type": "experimental cmavo",
+"w": "xei'u'oi"
+},
+{
+"selmaho": "XI",
+"type": "cmavo",
+"w": "xi"
+},
+{
+"selmaho": "XI",
+"type": "experimental cmavo",
+"w": "xi'e"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "xi'ei"
+},
+{
+"selmaho": "XI",
+"type": "experimental cmavo",
+"w": "xi'i"
+},
+{
+"selmaho": "XIhI",
+"type": "experimental cmavo",
+"w": "xi'i"
+},
+{
+"selmaho": "PA5",
+"type": "experimental cmavo",
+"w": "xi'i'ei"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "xi'o"
+},
+{
+"selmaho": "XOhI",
+"type": "experimental cmavo",
+"w": "xi'o"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "xi'oi'ei"
+},
+{
+"selmaho": "PA4",
+"type": "cmavo",
+"w": "xo"
+},
+{
+"selmaho": "PA5",
+"type": "cmavo",
+"w": "xo"
+},
+{
+"selmaho": "FAhO",
+"type": "experimental cmavo",
+"w": "xo'a"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "xo'ai"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "xo'au"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "xo'e"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "xo'e"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "xo'e'o"
+},
+{
+"selmaho": "XOhEhOhE",
+"type": "experimental cmavo",
+"w": "xo'e'o'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "xo'e'o'ei"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "xo'ei"
+},
+{
+"selmaho": "XOhI",
+"type": "experimental cmavo",
+"w": "xo'i"
+},
+{
+"selmaho": "UI5",
+"type": "experimental cmavo",
+"w": "xo'o"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "xo'oi"
+},
+{
+"selmaho": "NOI",
+"type": "experimental cmavo",
+"w": "xo'oi"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "xo'oi'o"
+},
+{
+"selmaho": "ZAhO",
+"type": "experimental cmavo",
+"w": "xo'u"
+},
+{
+"selmaho": "FIhO",
+"type": "experimental cmavo",
+"w": "xoi"
+},
+{
+"selmaho": "SEI",
+"type": "experimental cmavo",
+"w": "xoi"
+},
+{
+"selmaho": "UI1 / ROI / NA",
+"type": "experimental cmavo",
+"w": "xoi"
+},
+{
+"selmaho": "XOI",
+"type": "experimental cmavo",
+"w": "xoi"
+},
+{
+"selmaho": "XOIhEIhA",
+"type": "experimental cmavo",
+"w": "xoi'ei'a"
+},
+{
+"selmaho": "JOI",
+"type": "experimental cmavo",
+"w": "xoi'u"
+},
+{
+"selmaho": "GAhO",
+"type": "experimental cmavo",
+"w": "xoi'u'oi"
+},
+{
+"selmaho": "UI6",
+"type": "cmavo",
+"w": "xu"
+},
+{
+"selmaho": "UI3",
+"type": "experimental cmavo",
+"w": "xu'a"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "xu'ai"
+},
+{
+"selmaho": "XUhAU",
+"type": "experimental cmavo",
+"w": "xu'au"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "xu'e"
+},
+{
+"selmaho": "XUhI",
+"type": "experimental cmavo",
+"w": "xu'i"
+},
+{
+"selmaho": "UI7",
+"type": "experimental cmavo",
+"w": "xu'o"
+},
+{
+"selmaho": "NA",
+"type": "experimental cmavo",
+"w": "xu'o'e"
+},
+{
+"selmaho": "LOhOI",
+"type": "experimental cmavo",
+"w": "xu'u"
+},
+{
+"selmaho": "UI1b",
+"type": "experimental cmavo",
+"w": "xu'u'i"
+},
+{
+"selmaho": "VUhU",
+"type": "obsolete cmavo",
+"w": "xua'ai"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "xy"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "xy'au"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "xy'ei"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "xy'y"
+},
+{
+"selmaho": "UI1b",
+"type": "experimental cmavo",
+"w": "xy'y"
+},
+{
+"selmaho": "Y",
+"type": "cmavo",
+"w": "y"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "y'a"
+},
+{
+"selmaho": "YhI",
+"type": "experimental cmavo",
+"w": "y'i"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "y'y"
+},
+{
+"selmaho": "BY",
+"type": "experimental cmavo",
+"w": "y'y'y"
+},
+{
+"selmaho": "Y",
+"type": "experimental cmavo",
+"w": "yyy"
+},
+{
+"selmaho": "ZI",
+"type": "cmavo",
+"w": "za"
+},
+{
+"selmaho": "UI2",
+"type": "cmavo",
+"w": "za'a"
+},
+{
+"selmaho": "ZI",
+"type": "experimental cmavo",
+"w": "za'ai"
+},
+{
+"selmaho": "UI2",
+"type": "experimental cmavo",
+"w": "za'au"
+},
+{
+"selmaho": "BAhE",
+"type": "cmavo",
+"w": "za'e"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "za'ei"
+},
+{
+"selmaho": "NU1",
+"type": "cmavo",
+"w": "za'i"
+},
+{
+"selmaho": "ZAhO",
+"type": "cmavo",
+"w": "za'o"
+},
+{
+"selmaho": "UI3b",
+"type": "experimental cmavo",
+"w": "za'oi"
+},
+{
+"selmaho": "PA3",
+"type": "cmavo",
+"w": "za'u"
+},
+{
+"selmaho": "FAhA",
+"type": "cmavo",
+"w": "zai"
+},
+{
+"selmaho": "LAU",
+"type": "cmavo",
+"w": "zai"
+},
+{
+"selmaho": "UI5",
+"type": "experimental cmavo",
+"w": "zai'a"
+},
+{
+"selmaho": "ZAIhAI",
+"type": "experimental cmavo",
+"w": "zai'ai"
+},
+{
+"selmaho": "BAhE",
+"type": "experimental cmavo",
+"w": "zai'e"
+},
+{
+"selmaho": "XOhEhOhE",
+"type": "experimental cmavo",
+"w": "zai'e"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "zai'o"
+},
+{
+"selmaho": "ZAIhU",
+"type": "experimental cmavo",
+"w": "zai'u"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "zau"
+},
+{
+"selmaho": "COI",
+"type": "experimental cmavo",
+"w": "zau'e"
+},
+{
+"selmaho": "ZAUhEhU",
+"type": "experimental cmavo",
+"w": "zau'e'u"
+},
+{
+"selmaho": "MOI",
+"type": "experimental cmavo",
+"w": "zau'ei"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "zau'u"
+},
+{
+"selmaho": "PA1",
+"type": "cmavo",
+"w": "ze"
+},
+{
+"selmaho": "ZEhA",
+"type": "cmavo",
+"w": "ze'a"
+},
+{
+"selmaho": "TAhE",
+"type": "experimental cmavo",
+"w": "ze'ai"
+},
+{
+"selmaho": "ZEhA",
+"type": "experimental cmavo",
+"w": "ze'ai"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "ze'ai'au"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "ze'ai'e"
+},
+{
+"selmaho": "PA4",
+"type": "experimental cmavo",
+"w": "ze'au"
+},
+{
+"selmaho": "SE",
+"type": "experimental cmavo",
+"w": "ze'au'e"
+},
+{
+"selmaho": "ZEhA",
+"type": "cmavo",
+"w": "ze'e"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "ze'e'a"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "ze'e'au"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "ze'e'e"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "ze'e'i"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "ze'e'o"
+},
+{
+"selmaho": "SEhEhI",
+"type": "experimental cmavo",
+"w": "ze'e'u"
+},
+{
+"selmaho": "SI",
+"type": "experimental cmavo",
+"w": "ze'ei"
+},
+{
+"selmaho": "ZEhA",
+"type": "cmavo",
+"w": "ze'i"
+},
+{
+"selmaho": "FAhA4",
+"type": "cmavo",
+"w": "ze'o"
+},
+{
+"selmaho": "GOhOI",
+"type": "experimental cmavo",
+"w": "ze'oi"
+},
+{
+"selmaho": "ZEhA",
+"type": "cmavo",
+"w": "ze'u"
+},
+{
+"selmaho": "ZEI",
+"type": "cmavo",
+"w": "zei"
+},
+{
+"selmaho": "TAhE",
+"type": "experimental cmavo",
+"w": "zei'a"
+},
+{
+"selmaho": "ZEhA",
+"type": "experimental cmavo",
+"w": "zei'au"
+},
+{
+"selmaho": "BAhE",
+"type": "experimental cmavo",
+"w": "zei'e"
+},
+{
+"selmaho": "ZEIhEI",
+"type": "experimental cmavo",
+"w": "zei'ei"
+},
+{
+"selmaho": "ZEIhEI",
+"type": "experimental cmavo",
+"w": "zei'ei'au"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "zei'i"
+},
+{
+"selmaho": "VUhU3",
+"type": "experimental cmavo",
+"w": "zei'i'au"
+},
+{
+"selmaho": "ZIhOI",
+"type": "experimental cmavo",
+"w": "zei'o"
+},
+{
+"selmaho": "ZEIhOI",
+"type": "experimental cmavo",
+"w": "zei'oi"
+},
+{
+"selmaho": "ZI",
+"type": "cmavo",
+"w": "zi"
+},
+{
+"selmaho": "UI3a",
+"type": "experimental cmavo",
+"w": "zi'a"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "zi'a'o"
+},
+{
+"selmaho": "UI3a",
+"type": "experimental cmavo",
+"w": "zi'ai"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "zi'au"
+},
+{
+"selmaho": "ZIhE",
+"type": "cmavo",
+"w": "zi'e"
+},
+{
+"selmaho": "ZIhEhA",
+"type": "experimental cmavo",
+"w": "zi'e'a"
+},
+{
+"selmaho": "ZIhEhAU",
+"type": "experimental cmavo",
+"w": "zi'e'au"
+},
+{
+"selmaho": "ZIhEhA",
+"type": "experimental cmavo",
+"w": "zi'e'e"
+},
+{
+"selmaho": "ZIhEhA",
+"type": "experimental cmavo",
+"w": "zi'e'i"
+},
+{
+"selmaho": "ZIhEhA",
+"type": "experimental cmavo",
+"w": "zi'e'o"
+},
+{
+"selmaho": "ZIhEhA",
+"type": "experimental cmavo",
+"w": "zi'e'u"
+},
+{
+"selmaho": "UI",
+"type": "experimental cmavo",
+"w": "zi'ei"
+},
+{
+"selmaho": "KOhA7",
+"type": "cmavo",
+"w": "zi'o"
+},
+{
+"selmaho": "ZIhOI",
+"type": "experimental cmavo",
+"w": "zi'oi"
+},
+{
+"selmaho": "ZIhOI",
+"type": "experimental cmavo",
+"w": "zi'oi'oi"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "zi'u"
+},
+{
+"selmaho": "ZO",
+"type": "cmavo",
+"w": "zo"
+},
+{
+"selmaho": "FAhA4",
+"type": "cmavo",
+"w": "zo'a"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "zo'ai"
+},
+{
+"selmaho": "LA",
+"type": "experimental cmavo",
+"w": "zo'au"
+},
+{
+"selmaho": "ZOhAU",
+"type": "experimental cmavo",
+"w": "zo'au"
+},
+{
+"selmaho": "KOhA7",
+"type": "cmavo",
+"w": "zo'e"
+},
+{
+"selmaho": "ZOhEhU",
+"type": "experimental cmavo",
+"w": "zo'e'u"
+},
+{
+"selmaho": "LAhE",
+"type": "experimental cmavo",
+"w": "zo'ei"
+},
+{
+"selmaho": "FAhA4",
+"type": "cmavo",
+"w": "zo'i"
+},
+{
+"selmaho": "ZOhIhO",
+"type": "experimental cmavo",
+"w": "zo'i'o"
+},
+{
+"selmaho": "UI5",
+"type": "cmavo",
+"w": "zo'o"
+},
+{
+"selmaho": "ZOhOI",
+"type": "experimental cmavo",
+"w": "zo'oi"
+},
+{
+"selmaho": "ZOhU",
+"type": "cmavo",
+"w": "zo'u"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "zo'u'au"
+},
+{
+"selmaho": "ZOhUhE",
+"type": "experimental cmavo",
+"w": "zo'u'e"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "zo'u'i"
+},
+{
+"selmaho": "ZOI",
+"type": "cmavo",
+"w": "zoi"
+},
+{
+"selmaho": "ZOIhAI",
+"type": "experimental cmavo",
+"w": "zoi'ai"
+},
+{
+"selmaho": "ZOIhOhE",
+"type": "experimental cmavo",
+"w": "zoi'ai'e"
+},
+{
+"selmaho": "ZO",
+"type": "experimental cmavo",
+"w": "zoi'e"
+},
+{
+"selmaho": "KOhA5",
+"type": "experimental cmavo",
+"w": "zoi'i"
+},
+{
+"selmaho": "ZOIhO",
+"type": "experimental cmavo",
+"w": "zoi'o"
+},
+{
+"selmaho": "ZOIhOhE",
+"type": "experimental cmavo",
+"w": "zoi'o'e"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "zoi'oi"
+},
+{
+"selmaho": "",
+"type": "experimental cmavo",
+"w": "zoi'oi'au"
+},
+{
+"selmaho": "FA",
+"type": "experimental cmavo",
+"w": "zoi'u"
+},
+{
+"selmaho": "ZI",
+"type": "cmavo",
+"w": "zu"
+},
+{
+"selmaho": "FAhA2",
+"type": "cmavo",
+"w": "zu'a"
+},
+{
+"selmaho": "KOhA7",
+"type": "experimental cmavo",
+"w": "zu'ai"
+},
+{
+"selmaho": "FAhA2",
+"type": "experimental cmavo",
+"w": "zu'au"
+},
+{
+"selmaho": "BAI",
+"type": "cmavo",
+"w": "zu'e"
+},
+{
+"selmaho": "ZUhEI",
+"type": "experimental cmavo",
+"w": "zu'ei"
+},
+{
+"selmaho": "KOhA7",
+"type": "cmavo",
+"w": "zu'i"
+},
+{
+"selmaho": "KOhA",
+"type": "experimental cmavo",
+"w": "zu'i'a"
+},
+{
+"selmaho": "NU1",
+"type": "cmavo",
+"w": "zu'o"
+},
+{
+"selmaho": "VUhU",
+"type": "experimental cmavo",
+"w": "zu'oi"
+},
+{
+"selmaho": "ZUhOI",
+"type": "experimental cmavo",
+"w": "zu'oi"
+},
+{
+"selmaho": "UI3",
+"type": "cmavo",
+"w": "zu'u"
+},
+{
+"selmaho": "BY2",
+"type": "cmavo",
+"w": "zy"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "zy'ai"
+},
+{
+"selmaho": "PA",
+"type": "experimental cmavo",
+"w": "zy'ei"
+},
+{
+"selmaho": "LE",
+"type": "experimental cmavo",
+"w": "zy'oi"
+}
+]
+}

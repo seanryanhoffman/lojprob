@@ -55,66 +55,66 @@
  },
  {
   "id": "prec-1",
-  "text": "ci lei'a ba carvi",
+  "text": "ci la'a'o ba carvi",
   "needs": "proto",
   "gloss": "3-dB | future | rain",
   "english": "I'd give rain 2 to 1 (about 67%).",
   "formal": "speaker credence: dB(rain-later) = +3",
-  "expect_tree": "([PA:ci MAI:lei'a] [BRIDI: {SELBRI PU:ba G:carvi}])"
+  "expect_tree": "([PA:ci MAI:la'a'o] [BRIDI: {SELBRI PU:ba G:carvi}])"
  },
  {
   "id": "prec-2",
-  "text": "lo nu ba carvi cu su'omu cu'o'e",
+  "text": "lo nu ba carvi cu su'omu cu'o'o",
   "needs": "proto",
   "gloss": "the event of rain-later | is-at-least-5-dB",
   "english": "Rain is at least 3 to 1 (76% or more).",
   "formal": "dB(rain-later) >= +5, i.e. Cr(rain) - 3.16 Cr(not rain) >= 0 (a linear inequality)",
-  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <SELBRI PU:ba G:carvi>}]¹)>} CU:cu] [SELBRI: {<PA:su'o PA:mu> MOI:cu'o'e}])"
+  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <SELBRI PU:ba G:carvi>}]¹)>} CU:cu] [SELBRI: {<PA:su'o PA:mu> MOI:cu'o'o}])"
  },
  {
   "id": "prec-3",
-  "text": "lo nu do klama cu ni'uci cu'o'e lo nu carvi",
+  "text": "lo nu do klama cu ni'uci cu'o'o lo nu carvi",
   "needs": "proto",
   "gloss": "the event of you coming | is-minus-3-dB | given rain",
   "english": "If it rains, it's 1 to 2 against you coming (33%).",
   "formal": "dB(you come | rain) = -3",
-  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <SUMTI: KOhA:do> <SELBRI: G:klama>}]¹)>} CU:cu] [{SELBRI: <(¹PA:ni'u PA:ci¹) MOI:cu'o'e>} {SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <SELBRI: G:carvi>}]¹)>}])"
+  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <SUMTI: KOhA:do> <SELBRI: G:klama>}]¹)>} CU:cu] [{SELBRI: <(¹PA:ni'u PA:ci¹) MOI:cu'o'o>} {SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <SELBRI: G:carvi>}]¹)>}])"
  },
  {
   "id": "q-1",
-  "text": "lo nu ba carvi cu xo cu'o'e fi do",
+  "text": "lo nu ba carvi cu xo cu'o'o fi do",
   "needs": "proto",
   "gloss": "the event of rain-later | is-how-many-dB | (holder) you",
   "english": "How many decibans do you give rain?",
   "formal": "question: n such that dB_you(rain-later) = n",
-  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <SELBRI PU:ba G:carvi>}]¹)>} CU:cu] [{SELBRI: <PA:xo MOI:cu'o'e>} {FA:fi <SUMTI: KOhA:do>}])"
+  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <SELBRI PU:ba G:carvi>}]¹)>} CU:cu] [{SELBRI: <PA:xo MOI:cu'o'o>} {FA:fi <SUMTI: KOhA:do>}])"
  },
  {
   "id": "evid-1",
-  "text": "lo nu la .alis. cu kafke cu ze jei'e lo nu la .alis. cu bilma",
+  "text": "lo nu la .alis. cu kafke cu ze ja'o'o lo nu la .alis. cu bilma",
   "needs": "proto",
   "gloss": "the event of Alice coughing | is-7-dB-evidence | for Alice being sick",
   "english": "Alice coughing is 7 dB (about 5 to 1) evidence that she's sick.",
   "formal": "10 log10 [P(cough | sick) / P(cough | not sick)] = +7",
-  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:kafke>}]¹)>} CU:cu] [{SELBRI: <PA:ze MOI:jei'e>} {SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:bilma>}]¹)>}])"
+  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:kafke>}]¹)>} CU:cu] [{SELBRI: <PA:ze MOI:ja'o'o>} {SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:bilma>}]¹)>}])"
  },
  {
   "id": "overlap-1",
-  "text": "lo nu la .alis. cu kafke cu ci nu'ei lo nu la .alis. cu tatpi kei lo nu la .alis. cu bilma",
+  "text": "lo nu la .alis. cu kafke cu ci ku'a'o lo nu la .alis. cu tatpi kei lo nu la .alis. cu bilma",
   "needs": "proto",
   "gloss": "Alice coughing | overlaps-by-3-dB | with Alice being tired | as evidence for Alice being sick",
   "english": "Her cough and her tiredness overlap by 3 dB as signs she's sick.",
   "formal": "w(cough) + w(tired) - w(cough and tired) = 3",
-  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:kafke>}]¹)>} CU:cu] [{SELBRI: <PA:ci MOI:nu'ei>} {<SUMTI: (¹LE:lo [SELBRI: {NU:nu <BRIDI: (²[SUMTI: {LA:la C:alis}] CU:cu²) (²SELBRI: G:tatpi²)> KEI:kei}]¹)> <SUMTI: (¹LE:lo [SELBRI: {NU:nu <BRIDI: (²[SUMTI: {LA:la C:alis}] CU:cu²) (²SELBRI: G:bilma²)>}]¹)>}])"
+  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:kafke>}]¹)>} CU:cu] [{SELBRI: <PA:ci MOI:ku'a'o>} {<SUMTI: (¹LE:lo [SELBRI: {NU:nu <BRIDI: (²[SUMTI: {LA:la C:alis}] CU:cu²) (²SELBRI: G:tatpi²)> KEI:kei}]¹)> <SUMTI: (¹LE:lo [SELBRI: {NU:nu <BRIDI: (²[SUMTI: {LA:la C:alis}] CU:cu²) (²SELBRI: G:bilma²)>}]¹)>}])"
  },
  {
   "id": "update-1",
-  "text": "ni'u pano lei'a la .alis. cu bilma .i ku'i za'a la .alis. cu kafke .i ja'o ni'uci lei'a la .alis. cu bilma",
+  "text": "ni'u pano la'a'o la .alis. cu bilma .i ku'i za'a la .alis. cu kafke .i ja'o ni'uci la'a'o la .alis. cu bilma",
   "needs": "proto",
   "gloss": "minus-10-dB | Alice is sick. | However I-observe | Alice coughs. | I-conclude | minus-3-dB | Alice is sick.",
   "english": "I'd put Alice being sick at 1 in 11. But I see her coughing. So now I'd say 1 to 2.",
   "formal": "prior dB = -10; evidence +7 (evid-1); posterior = -10 + 7 = -3 dB (33%)",
-  "expect_tree": "([{PA:ni'u <PA:pa PA:no>} MAI:lei'a] [{BRIDI: <(¹SUMTI: [LA:la C:alis]¹) CU:cu> <SELBRI: G:bilma>} {<(¹I:i [UI:ku'i UI:za'a]¹) (¹BRIDI: [{SUMTI: <LA:la C:alis>} CU:cu] [SELBRI: G:kafke]¹)> <(¹I:i UI:ja'o¹) (¹[PA:ni'u PA:ci] MAI:lei'a¹) (¹BRIDI: [{SUMTI: <LA:la C:alis>} CU:cu] [SELBRI: G:bilma]¹)>}])"
+  "expect_tree": "([{PA:ni'u <PA:pa PA:no>} MAI:la'a'o] [{BRIDI: <(¹SUMTI: [LA:la C:alis]¹) CU:cu> <SELBRI: G:bilma>} {<(¹I:i [UI:ku'i UI:za'a]¹) (¹BRIDI: [{SUMTI: <LA:la C:alis>} CU:cu] [SELBRI: G:kafke]¹)> <(¹I:i UI:ja'o¹) (¹[PA:ni'u PA:ci] MAI:la'a'o¹) (¹BRIDI: [{SUMTI: <LA:la C:alis>} CU:cu] [SELBRI: G:bilma]¹)>}])"
  },
  {
   "id": "direct-1",
@@ -127,29 +127,29 @@
  },
  {
   "id": "trap-1",
-  "text": "sei ci cu'o'e carvi",
+  "text": "sei ci cu'o'o carvi",
   "needs": "proto",
   "gloss": "TRAP: parses, but carvi is swallowed into the comment",
   "english": "(not what you meant: 'comment: a 3-dB raining-kind-of-thing')",
   "formal": "n/a: shows why the comment-with-sei route needs se'u",
-  "expect_tree": "(SEI:sei [SELBRI: {<PA:ci MOI:cu'o'e> G:carvi}])"
+  "expect_tree": "(SEI:sei [SELBRI: {<PA:ci MOI:cu'o'o> G:carvi}])"
  },
  {
   "id": "trap-1-fixed",
-  "text": "sei ci cu'o'e se'u carvi",
+  "text": "sei ci cu'o'o se'u carvi",
   "needs": "proto",
   "gloss": "comment: 3-dB | end-comment | rain",
   "english": "(comment: +3 dB) It's raining.",
   "formal": "dB(rain) = +3 via the sei route",
-  "expect_tree": "([SEI:sei {SELBRI: <PA:ci MOI:cu'o'e>} SEhU:se'u] [BRIDI: {SELBRI: G:carvi}])"
+  "expect_tree": "([SEI:sei {SELBRI: <PA:ci MOI:cu'o'o>} SEhU:se'u] [BRIDI: {SELBRI: G:carvi}])"
  },
  {
   "id": "trap-2",
-  "text": "lo nu la .alis. cu kafke cu ci nu'ei lo nu la .alis. cu tatpi lo nu la .alis. cu bilma",
+  "text": "lo nu la .alis. cu kafke cu ci ku'a'o lo nu la .alis. cu tatpi lo nu la .alis. cu bilma",
   "needs": "proto",
   "gloss": "TRAP: without kei, the hypothesis becomes tatpi's x2 (tired BY being sick)",
   "english": "(not what you meant)",
   "formal": "n/a",
-  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:kafke>}]¹)>} CU:cu] [{SELBRI: <PA:ci MOI:nu'ei>} {SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <(²SELBRI: G:tatpi²) (²SUMTI: [LE:lo {SELBRI: <NU:nu (³BRIDI: [{SUMTI: <LA:la C:alis>} CU:cu] [SELBRI: G:bilma]³)>}]²)>}]¹)>}])"
+  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:kafke>}]¹)>} CU:cu] [{SELBRI: <PA:ci MOI:ku'a'o>} {SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <(²SELBRI: G:tatpi²) (²SUMTI: [LE:lo {SELBRI: <NU:nu (³BRIDI: [{SUMTI: <LA:la C:alis>} CU:cu] [SELBRI: G:bilma]³)>}]²)>}]¹)>}])"
  }
 ]

@@ -39,7 +39,8 @@
     "lahaho-nai",
     "lahaho-no-number",
     "lahaho-as-predicate",
-    "trap-lahaho-two-numbers"
+    "trap-lahaho-two-numbers",
+    "trap-laha-mismatch"
    ],
    "notes": [
     "Scope follows Lojban's indicator rules (CLL 13.9): at the start of a sentence, or right after .i, it covers that sentence; after any other word it covers that word only, so at the end of a sentence it covers just the last word. At the start of a text it covers the first sentence only, like the start of any other sentence (decided M3; the CLL's general rule for emotions is that a text-initial indicator colours everything after it).",
@@ -299,7 +300,9 @@
     "laha-sai-rain",
     "lahaho-with-laha"
    ],
-   "pitfalls": [],
+   "pitfalls": [
+    "trap-laha-mismatch"
+   ],
    "notes": [
     "Soft anchor: a usage guide for Lojprob speakers, not a new meaning."
    ],

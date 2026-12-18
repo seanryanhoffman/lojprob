@@ -13,7 +13,7 @@ const v = p => require(path.join(root, p));
 const pre = v('vendor/ilmentufa/camxes_preproc.js'), post = v('vendor/ilmentufa/camxes_postproc.js');
 const std = v('vendor/ilmentufa/camxes.js'), lp = v('build/lojprob.js');
 const cases = JSON.parse(fs.readFileSync(path.join(__dirname, 'cases.json')));
-const words = JSON.parse(fs.readFileSync(path.join(root, 'tools/new_words.json'))).words;
+const words = JSON.parse(fs.readFileSync(path.join(root, 'lexicon/lexicon.json'))).entries.filter(e => e.kind === 'word');
 const verbose = process.argv.includes('-v');
 const problems = [];
 const tryParse = (parser, text) => { try { return parser.parse(pre.preprocessing(text)); } catch (_) { return null; } };

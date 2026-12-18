@@ -1,0 +1,384 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/seanryanhoffman/lojprob/lexicon/schema.json",
+ "title": "Lojprob lexicon",
+ "description": "Every word Lojprob adds, and every convention it puts on existing Lojban words. Built to be imported as a course: each entry has a stable kebab-case id that is never reused, and examples are ids of parsed, tree-checked sentences in the files listed in sentence_sources. tests/lexicon/lexicon.test.js validates lexicon.json against this file and checks the ids.",
+ "type": "object",
+ "required": [
+  "format",
+  "version",
+  "updated",
+  "notation",
+  "sentence_sources",
+  "entries"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "format": {
+   "const": "lojprob-lexicon",
+   "description": "Lets an importer recognise the file."
+  },
+  "version": {
+   "type": "integer",
+   "minimum": 1,
+   "description": "Shape version: raised when a field is added, renamed or removed, not when entries change."
+  },
+  "updated": {
+   "$ref": "#/$defs/date"
+  },
+  "notation": {
+   "type": "string",
+   "minLength": 1,
+   "description": "How to read the formulas in each entry's formal field."
+  },
+  "sentence_sources": {
+   "type": "array",
+   "minItems": 1,
+   "uniqueItems": true,
+   "items": {
+    "type": "string",
+    "pattern": "^[a-z0-9_/.-]+\\.json$"
+   },
+   "description": "Repository paths of the JSON files whose sentence ids examples and pitfalls may name. Each file is a list of objects with id, kind (good, bad or trap), text, gloss and english."
+  },
+  "entries": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "oneOf": [
+     {
+      "$ref": "#/$defs/word"
+     },
+     {
+      "$ref": "#/$defs/convention"
+     }
+    ]
+   }
+  }
+ },
+ "$defs": {
+  "date": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+   "description": "Stable kebab-case id, never reused. Apostrophes are spelled h, as in Lojban's own h-for-apostrophe convention (la'a'o becomes lahaho)."
+  },
+  "lojban": {
+   "type": "string",
+   "pattern": "^[a-z'. ,]+$"
+  },
+  "sentence_ids": {
+   "type": "array",
+   "uniqueItems": true,
+   "items": {
+    "$ref": "#/$defs/id"
+   }
+  },
+  "notes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "approved"
+   ],
+   "description": "approved: Sean approved the form and definition on approved_on. draft: not yet approved; an importer should not teach it."
+  },
+  "place": {
+   "type": "object",
+   "required": [
+    "place",
+    "role",
+    "description",
+    "if_empty"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "place": {
+     "type": "string",
+     "pattern": "^x[1-9]$"
+    },
+    "role": {
+     "type": "string",
+     "pattern": "^[a-z]+( [a-z]+)*$",
+     "description": "One or two plain English words naming the place, for flashcards."
+    },
+    "description": {
+     "type": "string",
+     "minLength": 1
+    },
+    "if_empty": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "What the place means when the speaker leaves it out. null: no default, it is just unspecified (zo'e) as in any Lojban place."
+    }
+   }
+  },
+  "word": {
+   "type": "object",
+   "description": "A new cmavo.",
+   "required": [
+    "id",
+    "kind",
+    "form",
+    "selmaho",
+    "usage",
+    "gloss",
+    "base",
+    "placeholder",
+    "definition",
+    "places",
+    "formal",
+    "examples",
+    "pitfalls",
+    "notes",
+    "status",
+    "approved_on"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "word"
+    },
+    "form": {
+     "$ref": "#/$defs/lojban"
+    },
+    "selmaho": {
+     "enum": [
+      "MAI",
+      "MOI"
+     ],
+     "description": "The existing Lojban word class (selma'o) it joins. MAI: a number before it makes an indicator. MOI: a number before it makes a selbri."
+    },
+    "usage": {
+     "type": "string",
+     "minLength": 1,
+     "description": "How it is said, e.g. 'NUMBER la'a'o'."
+    },
+    "gloss": {
+     "type": "string",
+     "minLength": 1,
+     "description": "A few English words for flashcards."
+    },
+    "base": {
+     "type": "object",
+     "required": [
+      "form",
+      "meaning"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "form": {
+       "$ref": "#/$defs/lojban"
+      },
+      "meaning": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "description": "The existing word it is built on: form + 'o is its deciban version."
+    },
+    "placeholder": {
+     "$ref": "#/$defs/lojban",
+     "description": "The form used in PROPOSAL.md before M1; never valid Lojprob."
+    },
+    "definition": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Plain-language definition."
+    },
+    "places": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/place"
+     },
+     "description": "Place structure, x1 first. Empty for an indicator."
+    },
+    "formal": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Formal meaning, in the notation given at the top of the file."
+    },
+    "examples": {
+     "allOf": [
+      {
+       "$ref": "#/$defs/sentence_ids"
+      },
+      {
+       "minItems": 1
+      }
+     ],
+     "description": "Ids of good sentences that use the word."
+    },
+    "pitfalls": {
+     "$ref": "#/$defs/sentence_ids",
+     "description": "Ids of trap or bad sentences a learner should see."
+    },
+    "notes": {
+     "$ref": "#/$defs/notes"
+    },
+    "status": {
+     "$ref": "#/$defs/status"
+    },
+    "approved_on": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/date"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   }
+  },
+  "convention": {
+   "type": "object",
+   "description": "A Lojprob reading of existing Lojban words, such as a soft number anchor on the la'a scale. It guides Lojprob speakers and changes no Lojban meaning.",
+   "required": [
+    "id",
+    "kind",
+    "form",
+    "scale",
+    "gloss",
+    "definition",
+    "anchor",
+    "formal",
+    "examples",
+    "pitfalls",
+    "notes",
+    "status",
+    "approved_on"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "convention"
+    },
+    "form": {
+     "$ref": "#/$defs/lojban"
+    },
+    "scale": {
+     "enum": [
+      "la'a"
+     ],
+     "description": "The existing word whose strength scale this anchors."
+    },
+    "gloss": {
+     "type": "string",
+     "minLength": 1
+    },
+    "definition": {
+     "type": "string",
+     "minLength": 1
+    },
+    "anchor": {
+     "type": "object",
+     "required": [
+      "comparison",
+      "db",
+      "equivalent",
+      "odds",
+      "probability_percent",
+      "ipcc"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "comparison": {
+       "enum": [
+        "about",
+        "above",
+        "below"
+       ],
+       "description": "about: roughly db (ji'i). above / below: more / less than db, size not stated."
+      },
+      "db": {
+       "type": "number",
+       "description": "Log-odds in decibans."
+      },
+      "equivalent": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "pattern": "^[a-z' ]+ la'a'o$",
+       "description": "The exact la'a'o phrase this anchor stands for, e.g. ji'i pano la'a'o; null unless comparison is about. The lexicon test parses it and checks its number equals db."
+      },
+      "odds": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "pattern": "^\\d+ : \\d+$",
+       "description": "db as odds for:against, rounded; null unless comparison is about."
+      },
+      "probability_percent": {
+       "type": [
+        "integer",
+        "null"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "description": "db as a probability, rounded to a whole percent; null unless comparison is about."
+      },
+      "ipcc": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "The IPCC calibrated term this matches, if any."
+      }
+     }
+    },
+    "formal": {
+     "type": "string",
+     "minLength": 1
+    },
+    "examples": {
+     "allOf": [
+      {
+       "$ref": "#/$defs/sentence_ids"
+      },
+      {
+       "minItems": 1
+      }
+     ]
+    },
+    "pitfalls": {
+     "$ref": "#/$defs/sentence_ids"
+    },
+    "notes": {
+     "$ref": "#/$defs/notes"
+    },
+    "status": {
+     "$ref": "#/$defs/status"
+    },
+    "approved_on": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/date"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -2,7 +2,7 @@
 """Check that Lojprob's new words (or candidate words) are free and don't sound like existing words.
 
 Usage:
-  python3 tools/check_words.py                       check the approved words in tools/new_words.json
+  python3 tools/check_words.py                       check the approved words in lexicon/lexicon.json
   python3 tools/check_words.py WORD... --slot MOI    check candidates for a word class (selma'o)
 Options:
   --live      also look each word up in the live dictionary (lensisku); needs network
@@ -32,7 +32,7 @@ import xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__))
 SNAPSHOT = os.path.join(HERE, 'data', 'cmavo-snapshot.json')
 LIVE_RECORD = os.path.join(HERE, 'data', 'live-check.json')
-NEW_WORDS = os.path.join(HERE, 'new_words.json')
+LEXICON = os.path.join(HERE, '..', 'lexicon', 'lexicon.json')  # the single source of the word list
 API = 'https://lensisku.lojban.org/api/jbovlaste/valsi/{}/definitions'
 EXPORT = 'https://lensisku.lojban.org/api/export/cached/en/xml?positive_scores_only=false'
 USER_AGENT = 'lojprob-word-check/1.0'  # lensisku refuses Python's default user agent
@@ -78,9 +78,10 @@ def load_snapshot():
         return json.load(f)
 
 
-def load_new_words():
-    with open(NEW_WORDS, encoding='utf8') as f:
-        return json.load(f)['words']
+def load_words():
+    """The Lojprob words (entries of kind "word") from lexicon/lexicon.json."""
+    with open(LEXICON, encoding='utf8') as f:
+        return [e for e in json.load(f)['entries'] if e['kind'] == 'word']
 
 
 def check(word, slot, snapshot, others=()):
@@ -169,7 +170,7 @@ def main(argv=None):
     if a.refresh:
         refresh()
     snapshot = load_snapshot()
-    approved = load_new_words()
+    approved = load_words()
     if a.words:
         if not a.slot:
             ap.error('--slot is needed with candidate words')

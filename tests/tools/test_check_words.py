@@ -7,7 +7,7 @@ spec = importlib.util.spec_from_file_location('check_words', os.path.join(ROOT, 
 cw = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(cw)
 SNAP = cw.load_snapshot()
-APPROVED = cw.load_new_words()
+APPROVED = cw.load_words()
 OTHERS = [w['form'] for w in APPROVED]
 
 

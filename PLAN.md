@@ -15,9 +15,9 @@ Lojprob v1, built one milestone per Claude Code session. A separate fresh sessio
 | Path | Holds |
 | --- | --- |
 | grammar/lojprob.peg | camxes.peg plus Lojprob's additions; the only grammar source |
-| tools/ | check_words.py (word availability and sound-alikes), new_words.json (the four words until the lexicon exists), data/ (dictionary snapshot, last live check) |
+| tools/ | check_words.py (word availability and sound-alikes; reads the word list from the lexicon), data/ (dictionary snapshot, last live check) |
 | build/ | built parser (git-ignored; scripts/build-parser.sh makes it) |
-| lexicon/lexicon.json | every new or changed word (schema in lexicon/schema.json) |
+| lexicon/lexicon.json | every new word and every convention on existing words (schema in lexicon/schema.json); the single source of the word list |
 | SPEC.md | the plain-language specification |
 | semantics/ | translation rules and the Python translator |
 | corpus/corpus.json | the example corpus (100+ sentences) |
@@ -35,7 +35,7 @@ Needs Sean: the final forms of the four words (placeholders `lei'a`, `cu'o'e`, `
 
 ### M2 Lexicon
 Deliver: lexicon/schema.json and lexicon/lexicon.json: for each word its form, selma'o, place structure, plain definition, formal meaning, examples (ids), and notes. Make the lexicon the single source of the word list: point tools/check_words.py and tests/grammar/cases.test.js at it and retire tools/new_words.json. Include the soft anchors for the `la'a` scale as entries of kind "convention". check.sh validates the schema and that every example id exists.
-Needs Sean: approve the definitions.
+Needs Sean: approve the definitions. Done 18 Dec 2026: definitions approved, with x3 of `cu'o'o` = speaker in statements and listener in questions, `ku'a'o` chained for three or more clues, and bare `la'a` / `la'anai` as above / below 0 dB with no number.
 
 ### M3 Spec
 Deliver: SPEC.md in plain language: every addition, its formal meaning, how it meets existing grammar (scope of indicators, interaction with negation, tense, questions, `sei`, abstractions), the deciban rules (adding, overlap, conditioning), and the open questions from PROPOSAL.md with what was decided.

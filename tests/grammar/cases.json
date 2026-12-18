@@ -57,7 +57,7 @@
   "text": "xo la'a'o ba carvi",
   "gloss": "how-many dB | will | rain",
   "english": "How many decibans do you give rain?",
-  "note": "Indicator question, like pei; exact meaning is settled in M3 (SPEC).",
+  "note": "Indicator question, like pei: asks the listener's number (approved M2).",
   "expect_tree": "([PA:xo MAI:la'a'o] [BRIDI: {SELBRI PU:ba G:carvi}])"
  },
  {
@@ -295,6 +295,122 @@
   "expect_tree": "([{PA:ni'u <PA:pa PA:no>} MAI:la'a'o] [{BRIDI: <(¹SUMTI: [LA:la C:alis]¹) CU:cu> <SELBRI: G:bilma>} {<I:i (¹BRIDI: [{SUMTI: <LE:lo (²SELBRI: [NU:nu {BRIDI: <(³SUMTI: [LA:la C:alis]³) CU:cu> <SELBRI: G:kafke>}]²)>} CU:cu] [{SELBRI: <PA:ze MOI:ja'o'o>} {SUMTI: <LE:lo (²SELBRI: [NU:nu {BRIDI: <(³SUMTI: [LA:la C:alis]³) CU:cu> <SELBRI: G:bilma>}]²)>}]¹)> <I:i (¹BRIDI: [{SUMTI: <LE:lo (²SELBRI: [NU:nu {BRIDI: <(³SUMTI: [LA:la C:alis]³) CU:cu> <SELBRI: G:tatpi>}]²)>} CU:cu] [{SELBRI: <PA:vo MOI:ja'o'o>} {SUMTI: <LE:lo (²SELBRI: [NU:nu {BRIDI: <(³SUMTI: [LA:la C:alis]³) CU:cu> <SELBRI: G:bilma>}]²)>}]¹)> <I:i (¹BRIDI: [{SUMTI: <LE:lo (²SELBRI: [NU:nu {BRIDI: <(³SUMTI: [LA:la C:alis]³) CU:cu> <SELBRI: G:kafke>}]²)>} CU:cu] [{SELBRI: <PA:ci MOI:ku'a'o>} {<SUMTI: (²LE:lo [SELBRI: {NU:nu <BRIDI: (³[SUMTI: {LA:la C:alis}] CU:cu³) (³SELBRI: G:tatpi³)> KEI:kei}]²)> <SUMTI: (²LE:lo [SELBRI: {NU:nu <BRIDI: (³[SUMTI: {LA:la C:alis}] CU:cu³) (³SELBRI: G:bilma³)>}]²)>}]¹)> <(¹I:i UI:ja'o¹) (¹[PA:ni'u PA:re] MAI:la'a'o¹) (¹BRIDI: [{SUMTI: <LA:la C:alis>} CU:cu] [SELBRI: G:bilma]¹)>}])"
  },
  {
+  "id": "laha-cai-rain",
+  "kind": "good",
+  "text": "la'acai ba carvi",
+  "gloss": "probably-extremely | will | rain",
+  "english": "Rain is virtually certain (about 100 to 1, 99%).",
+  "note": "Soft anchor: la'acai is about +20 dB.",
+  "expect_tree": "([UI:la'a CAI:cai] [BRIDI: {SELBRI PU:ba G:carvi}])"
+ },
+ {
+  "id": "laha-sai-rain",
+  "kind": "good",
+  "text": "la'asai ba carvi",
+  "gloss": "probably-strongly | will | rain",
+  "english": "Rain is very likely (about 10 to 1, 91%).",
+  "note": "Soft anchor: la'asai is about +10 dB.",
+  "expect_tree": "([UI:la'a CAI:sai] [BRIDI: {SELBRI PU:ba G:carvi}])"
+ },
+ {
+  "id": "laha-ruhe-rain",
+  "kind": "good",
+  "text": "la'aru'e ba carvi",
+  "gloss": "probably-weakly | will | rain",
+  "english": "Rain is likely (about 2 to 1, 67%).",
+  "note": "Soft anchor: la'aru'e is about +3 dB.",
+  "expect_tree": "([UI:la'a CAI:ru'e] [BRIDI: {SELBRI PU:ba G:carvi}])"
+ },
+ {
+  "id": "laha-cuhi-coin",
+  "kind": "good",
+  "text": "la'acu'i lo sicni cu sedja'o",
+  "gloss": "probably-neutral | the coin | lands heads",
+  "english": "It's even odds the coin lands heads.",
+  "note": "Soft anchor: la'acu'i is 0 dB.",
+  "expect_tree": "([UI:la'a CAI:cu'i] [BRIDI: {<SUMTI: (¹LE:lo [SELBRI: G:sicni]¹)> CU:cu} {SELBRI: L:sedja'o}])"
+ },
+ {
+  "id": "laha-rain",
+  "kind": "good",
+  "text": "la'a ba carvi",
+  "gloss": "probably | will | rain",
+  "english": "It'll probably rain.",
+  "note": "Bare la'a: above 0 dB, size not said.",
+  "expect_tree": "(UI:la'a [BRIDI: {SELBRI PU:ba G:carvi}])"
+ },
+ {
+  "id": "laha-nai-rain",
+  "kind": "good",
+  "text": "la'anai ba carvi",
+  "gloss": "improbably | will | rain",
+  "english": "It probably won't rain.",
+  "note": "Bare la'anai: below 0 dB, size not said.",
+  "expect_tree": "([UI:la'a NAI:nai] [BRIDI: {SELBRI PU:ba G:carvi}])"
+ },
+ {
+  "id": "laha-nai-ruhe-rain",
+  "kind": "good",
+  "text": "la'anairu'e ba carvi",
+  "gloss": "improbably-weakly | will | rain",
+  "english": "Rain is unlikely (about 1 to 2, 33%).",
+  "note": "Soft anchor: la'anairu'e is about -3 dB. The parser groups la'a with nai, then ru'e, as the CLL scale chart spells it.",
+  "expect_tree": "([UI:la'a {NAI:nai CAI:ru'e}] [BRIDI: {SELBRI PU:ba G:carvi}])"
+ },
+ {
+  "id": "laha-nai-sai-rain",
+  "kind": "good",
+  "text": "la'anaisai ba carvi",
+  "gloss": "improbably-strongly | will | rain",
+  "english": "Rain is very unlikely (about 1 to 10, 9%).",
+  "note": "Soft anchor: la'anaisai is about -10 dB.",
+  "expect_tree": "([UI:la'a {NAI:nai CAI:sai}] [BRIDI: {SELBRI PU:ba G:carvi}])"
+ },
+ {
+  "id": "laha-nai-cai-rain",
+  "kind": "good",
+  "text": "la'anaicai ba carvi",
+  "gloss": "improbably-extremely | will | rain",
+  "english": "Rain is almost impossible (about 1 to 100, 1%).",
+  "note": "Soft anchor: la'anaicai is about -20 dB.",
+  "expect_tree": "([UI:la'a {NAI:nai CAI:cai}] [BRIDI: {SELBRI PU:ba G:carvi}])"
+ },
+ {
+  "id": "cuhoho-question",
+  "kind": "good",
+  "text": "lo nu ba carvi cu xo cu'o'o",
+  "gloss": "rain later | is how-many dB",
+  "english": "How many decibans do you give rain?",
+  "note": "With x3 empty, a question asks the listener's belief (approved M2).",
+  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <SELBRI PU:ba G:carvi>}]¹)>} CU:cu] [SELBRI: {PA:xo MOI:cu'o'o}])"
+ },
+ {
+  "id": "jahoho-fever",
+  "kind": "good",
+  "text": "lo nu la .alis. cu glare cu xa ja'o'o lo nu la .alis. cu bilma",
+  "gloss": "Alice being hot | is +6 dB evidence | for Alice being sick",
+  "english": "Alice's fever is 6 dB (about 4 to 1) evidence that she's sick.",
+  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:glare>}]¹)>} CU:cu] [{SELBRI: <PA:xa MOI:ja'o'o>} {SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:bilma>}]¹)>}])"
+ },
+ {
+  "id": "kuhaho-chain",
+  "kind": "good",
+  "text": "lo nu la .alis. cu glare cu re ku'a'o lo nu la .alis. cu kafke gi'e tatpi kei lo nu la .alis. cu bilma",
+  "gloss": "Alice being hot | overlaps by 2 dB | with Alice coughing and being tired | as evidence for Alice being sick",
+  "english": "Her fever overlaps by 2 dB with her cough-and-tiredness as signs she's sick.",
+  "note": "Chaining (approved M2): a new clue's overlap is with all clues already counted, said as ONE event in x2 (gi'e inside one nu).",
+  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:glare>}]¹)>} CU:cu] [{SELBRI: <PA:re MOI:ku'a'o>} {<SUMTI: (¹LE:lo [SELBRI: {NU:nu <BRIDI: (²[SUMTI: {LA:la C:alis}] CU:cu²) (²[SELBRI: G:kafke] [GIhA:gi'e {SELBRI: G:tatpi}]²)> KEI:kei}]¹)> <SUMTI: (¹LE:lo [SELBRI: {NU:nu <BRIDI: (²[SUMTI: {LA:la C:alis}] CU:cu²) (²SELBRI: G:bilma²)>}]¹)>}])"
+ },
+ {
+  "id": "update-chain-three",
+  "kind": "good",
+  "text": ".i ni'u re la'a'o la .alis. cu bilma .i lo nu la .alis. cu glare cu xa ja'o'o lo nu la .alis. cu bilma .i lo nu la .alis. cu glare cu re ku'a'o lo nu la .alis. cu kafke gi'e tatpi kei lo nu la .alis. cu bilma .i ja'o re la'a'o la .alis. cu bilma",
+  "gloss": "-2 dB | Alice is sick. | Being hot is +6 dB evidence. | It overlaps by 2 with coughing-and-tired. | I-conclude | +2 dB | Alice is sick.",
+  "english": "So far I'd put Alice being sick at -2 dB. Her fever is worth +6, but it overlaps by 2 with her cough and tiredness, so now I'd say +2 dB (61%).",
+  "note": "Continues update-chain: -2 + 6 - 2 = +2 dB; odds 1.585, probability 61.3%. The leading .i makes the first la'a'o cover only the first sentence (at the very start of a text an indicator covers everything after it, CLL 13.9).",
+  "expect_tree": "(I:i [{PA:ni'u PA:re} MAI:la'a'o] [{BRIDI: <(¹SUMTI: [LA:la C:alis]¹) CU:cu> <SELBRI: G:bilma>} {<I:i (¹BRIDI: [{SUMTI: <LE:lo (²SELBRI: [NU:nu {BRIDI: <(³SUMTI: [LA:la C:alis]³) CU:cu> <SELBRI: G:glare>}]²)>} CU:cu] [{SELBRI: <PA:xa MOI:ja'o'o>} {SUMTI: <LE:lo (²SELBRI: [NU:nu {BRIDI: <(³SUMTI: [LA:la C:alis]³) CU:cu> <SELBRI: G:bilma>}]²)>}]¹)> <I:i (¹BRIDI: [{SUMTI: <LE:lo (²SELBRI: [NU:nu {BRIDI: <(³SUMTI: [LA:la C:alis]³) CU:cu> <SELBRI: G:glare>}]²)>} CU:cu] [{SELBRI: <PA:re MOI:ku'a'o>} {<SUMTI: (²LE:lo [SELBRI: {NU:nu <BRIDI: (³[SUMTI: {LA:la C:alis}] CU:cu³) (³[SELBRI: G:kafke] [GIhA:gi'e {SELBRI: G:tatpi}]³)> KEI:kei}]²)> <SUMTI: (²LE:lo [SELBRI: {NU:nu <BRIDI: (³[SUMTI: {LA:la C:alis}] CU:cu³) (³SELBRI: G:bilma³)>}]²)>}]¹)> <(¹I:i UI:ja'o¹) (¹PA:re MAI:la'a'o¹) (¹BRIDI: [{SUMTI: <LA:la C:alis>} CU:cu] [SELBRI: G:bilma]¹)>}])"
+ },
+ {
   "id": "lahaho-no-number",
   "kind": "bad",
   "text": "la'a'o ba carvi",
@@ -437,5 +553,14 @@
   "english": "(Wrong) Dropping the 'o of cu'o'o gives probability 3, which is impossible: a number above 1 before cu'o signals the slip.",
   "note": "A slip of the 'o pattern. Standard camxes parses this too.",
   "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <SELBRI PU:ba G:carvi>}]¹)>} CU:cu] [SELBRI: {PA:ci MOI:cu'o}])"
+ },
+ {
+  "id": "trap-kuhaho-chain-e",
+  "kind": "trap",
+  "text": "lo nu la .alis. cu glare cu re ku'a'o lo nu la .alis. cu kafke kei .e lo nu la .alis. cu tatpi kei lo nu la .alis. cu bilma",
+  "gloss": "Alice being hot | overlaps by 2 dB | with Alice coughing AND with Alice being tired | as evidence for Alice being sick",
+  "english": "(Wrong) Two separate overlap claims, not one overlap with both clues together.",
+  "note": "Put the counted clues inside one nu: lo nu la .alis. cu kafke gi'e tatpi kei.",
+  "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:alis]²) CU:cu> <SELBRI: G:glare>}]¹)>} CU:cu] [{SELBRI: <PA:re MOI:ku'a'o>} {<SUMTI: (¹[LE:lo {SELBRI: <NU:nu (²BRIDI: [{SUMTI: <LA:la C:alis>} CU:cu] [SELBRI: G:kafke]²) KEI:kei>}] [A:e {LE:lo <SELBRI: (²NU:nu [BRIDI: {<SUMTI: (³LA:la C:alis³)> CU:cu} {SELBRI: G:tatpi}] KEI:kei²)>}]¹)> <SUMTI: (¹LE:lo [SELBRI: {NU:nu <BRIDI: (²[SUMTI: {LA:la C:alis}] CU:cu²) (²SELBRI: G:bilma²)>}]¹)>}])"
  }
 ]

@@ -7,12 +7,13 @@ A probabilistic branch of Lojban: degrees of belief, evidence and updating, prec
 - PLAN.md / PROGRESS.md: the milestones and where they stand.
 - docs/research-notes.md: verified facts, sources and known traps.
 - grammar/lojprob.peg: the grammar (camxes.peg plus two changed lines); tests/grammar/cases.json: grammatical, ungrammatical and trap sentences.
+- lexicon/lexicon.json: every new word and `la'a` scale anchor, with definitions, places, formal meaning and example sentence ids, in a course-importable shape (lexicon/schema.json). The single source of the word list.
 
 Check everything: `bash scripts/check.sh` (needs Node.js).
 
 Parse a sentence: `bash scripts/build-parser.sh && node vendor/ilmentufa/run_camxes.js -p "$PWD/build/lojprob.js" -m CN "ci la'a'o ba carvi"` (the parser path must be absolute).
 
-Check a word: `python3 tools/check_words.py` checks the four Lojprob words against a dictionary snapshot; add `--live` to ask the live dictionary, or pass candidates with `--slot MOI`.
+Check a word: `python3 tools/check_words.py` checks the Lojprob words in the lexicon against a dictionary snapshot; add `--live` to ask the live dictionary, or pass candidates with `--slot MOI`.
 
 The four new words: `la'a'o` (I give this n decibans), `cu'o'o` (has log-odds n dB), `ja'o'o` (is n dB of evidence), `ku'a'o` (two clues overlap by n dB). Each is an existing Lojban word plus `'o`.
 

@@ -4,7 +4,8 @@
  "updated": "2026-12-18",
  "notation": "P[h,t](A | C) is the probability holder h gives A, given C, at time t. dB[h,t](A | C) = 10·log10( P[h,t](A | C) / P[h,t](not A | C) ) is that belief as log-odds in decibans: 0 is even odds, +10 is 10 to 1, -10 is 1 to 10. s is the speaker. With a comparison prefix on the number, = becomes ≥ (su'o), ≤ (su'e), > (za'u), < (me'i) or ≈ (ji'i); xo asks for the number. Following Halpern's first-order probability logic, beliefs are probabilities over possible worlds; counts and shares stay with Lojban's quantifiers.",
  "sentence_sources": [
-  "tests/grammar/cases.json"
+  "tests/grammar/cases.json",
+  "corpus/corpus.json"
  ],
  "entries": [
   {
@@ -31,7 +32,9 @@
     "lahaho-after-sumti",
     "update-chain",
     "lahaho-range",
-    "lahaho-first-sentence"
+    "lahaho-first-sentence",
+    "fever-update",
+    "count-to-belief"
    ],
    "pitfalls": [
     "trap-lahaho-at-end",
@@ -102,7 +105,9 @@
     "cuhoho-inner-tense",
     "cuhoho-holder-named",
     "cuhoho-duhu",
-    "sei-cuhoho"
+    "sei-cuhoho",
+    "bob-gives-snow",
+    "prior-posterior-claims"
    ],
    "pitfalls": [
     "trap-cuhoho-holder-no-kei",
@@ -166,6 +171,8 @@
     "jahoho-background",
     "jahoho-question",
     "jahoho-fever",
+    "talked-not-asleep",
+    "cough-given-fever",
     "update-chain"
    ],
    "pitfalls": [
@@ -230,7 +237,9 @@
     "kuhaho-rival",
     "kuhaho-chain",
     "update-chain",
-    "update-chain-three"
+    "update-chain-three",
+    "three-clue-chain-update",
+    "overlap-from-background"
    ],
    "pitfalls": [
     "trap-kuhaho-chain-e",

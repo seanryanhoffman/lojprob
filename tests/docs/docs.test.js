@@ -18,7 +18,7 @@ const tree = t => { try { return post.postprocessing(lp.parse(pre.preprocessing(
 
 const sentences = new Map();
 for (const src of read('lexicon/lexicon.json').sentence_sources)
-  for (const s of read(src)) sentences.set(s.id, s);
+  for (const s of [].concat(read(src).sentences || read(src))) sentences.set(s.id, s);
 
 const problems = [];
 let tagged = 0;

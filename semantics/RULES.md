@@ -64,7 +64,7 @@ Empty places are left out of the formula: no condition, the rival ¬H, no backgr
 5. `xu` gives ASK φ, with listener as the default holder inside φ.
 6. `ju'o` gives ASSERT φ plus ATT dB[speaker](φ) = ∞.
 7. An evidential gives EVID k: φ, and φ is still asserted unless rule 2 or 3 applies. `ku'i` and `ji'a` add no truth-conditional content and are dropped.
-8. Start of a text: `la'a`, `la'a'o` and `xu` cover the first sentence only (SPEC.md section 5). An evidential there colours every sentence of the text, as the CLL says of text-initial indicators.
+8. Start of a text: `la'a`, `la'a'o` and `xu` cover the first sentence only (SPEC.md section 5). An evidential there colours every sentence of the text, as the CLL says of text-initial indicators; after a leading `.i` it covers the first sentence only.
 9. An indicator after a sumti or selbri gives the same ATT, ending with {focus: X}.
 10. `n cu'o` with n outside 0 to 1 is a slip: most likely `cu'o'o` with its `'o` dropped.
 

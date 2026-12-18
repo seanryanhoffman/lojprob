@@ -653,12 +653,16 @@ def clauses(tree):
     """A JCN parse tree (nested lists) -> list of Clause."""
     if tree is None:
         raise Unsupported('does not parse')
-    sentences = split_sentences(build(tree))
+    top = build(tree)
+    items = flat(top)
+    leading_i = bool(items) and isinstance(items[0], Leaf) and items[0].cls == 'I'
+    sentences = split_sentences(top)
     out, prevailing = [], []
     for n, (leaves, b) in enumerate(sentences):
-        if n == 0:
+        if n == 0 and not leading_i:
             # SPEC 5: la'a and la'a'o (and xu) at the start of a text cover the first sentence only;
             # evidentials there colour the whole text, as the CLL says of text-initial indicators.
+            # After a leading .i they are ordinary sentence indicators.
             prevailing = [EVIDENTIALS[l.word] for l in leaves if l.cls == 'UI' and l.word in EVIDENTIALS]
         ind = read_indicators(leaves, Indicators())
         if n > 0:

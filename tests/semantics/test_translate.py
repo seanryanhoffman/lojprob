@@ -99,6 +99,16 @@ class Translation(unittest.TestCase):
             with self.subTest(cid):
                 self.assertEqual(case(cid), want)
 
+    def test_text_initial_evidential(self):
+        # At the very start of a text an evidential covers every sentence; after a leading .i
+        # it covers the first sentence only (RULES.md rule 8).
+        spread = lines("za'a lo tsani cu grusi .i ja'o la'aru'e ba carvi")
+        kept = lines(".i za'a lo tsani cu grusi .i ja'o la'aru'e ba carvi")
+        self.assertIn('EVID observe: FUT carvi', spread)
+        self.assertNotIn('EVID observe: FUT carvi', kept)
+        self.assertIn('EVID observe: grusi(lo tsani)', kept)
+        self.assertIn('EVID conclude: FUT carvi', kept)
+
     def test_slips(self):
         for cid in SLIPS:
             with self.subTest(cid):

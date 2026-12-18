@@ -8,10 +8,12 @@ A probabilistic branch of Lojban: degrees of belief, evidence and updating, prec
 - docs/research-notes.md: verified facts, sources and known traps.
 - grammar/lojprob.peg: the grammar (camxes.peg plus two changed lines); tests/grammar/cases.json: grammatical, ungrammatical and trap sentences.
 - lexicon/lexicon.json: every new word and `la'a` scale anchor, with definitions, places, formal meaning and example sentence ids, in a course-importable shape (lexicon/schema.json). The single source of the word list.
+- SPEC.md: what the words mean and how they combine with the rest of Lojban; semantics/RULES.md and semantics/translate.py: the translation into probability logic.
+- corpus/corpus.json: 119 example sentences (everyday, reasoning, updating, mistakes), each with a gloss, English, formal meaning and parse tree.
 
 Check everything: `bash scripts/check.sh` (needs Node.js).
 
-Parse a sentence: `bash scripts/build-parser.sh && node vendor/ilmentufa/run_camxes.js -p "$PWD/build/lojprob.js" -m CN "ci la'a'o ba carvi"` (the parser path must be absolute).
+Parse a sentence: `bash scripts/build-parser.sh` once, then `node tools/parse.js "ci la'a'o ba carvi"` prints the tree and whether standard Lojban agrees. Translate one: `python3 semantics/translate.py "ci la'a'o ba carvi"`.
 
 Check a word: `python3 tools/check_words.py` checks the Lojprob words in the lexicon against a dictionary snapshot; add `--live` to ask the live dictionary, or pass candidates with `--slot MOI`.
 

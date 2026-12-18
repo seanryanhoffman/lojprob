@@ -103,7 +103,8 @@ for (const e of validate(lex, schema, schema)) fail(`schema: ${e}`);
 const sentences = new Map();
 for (const src of lex.sentence_sources || []) {
   if (!fs.existsSync(path.join(root, src))) { fail(`sentence source ${src} does not exist`); continue; }
-  for (const s of read(src)) {
+  const data = read(src);
+  for (const s of Array.isArray(data) ? data : data.sentences) {
     if (sentences.has(s.id)) fail(`sentence id ${s.id} appears twice across sentence_sources`);
     sentences.set(s.id, { ...s, src });
   }

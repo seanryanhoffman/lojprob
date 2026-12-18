@@ -15,7 +15,7 @@ Lojprob v1, built one milestone per Claude Code session. A separate fresh sessio
 | Path | Holds |
 | --- | --- |
 | grammar/lojprob.peg | camxes.peg plus Lojprob's additions; the only grammar source |
-| tools/ | check_words.py (word availability and sound-alikes; reads the word list from the lexicon), data/ (dictionary snapshot, last live check) |
+| tools/ | check_words.py (word availability and sound-alikes; reads the word list from the lexicon), parse.js (parse tree of a sentence, and whether standard camxes agrees), data/ (dictionary snapshot, last live check) |
 | build/ | built parser (git-ignored; scripts/build-parser.sh makes it) |
 | lexicon/lexicon.json | every new word and every convention on existing words (schema in lexicon/schema.json); the single source of the word list |
 | SPEC.md | the plain-language specification |
@@ -49,7 +49,7 @@ Needs Sean: nothing unless a rule changes a decision.
 
 ### M5 Corpus
 Deliver: corpus/corpus.json with at least 100 sentences across everyday speech, reasoning out loud and updating beliefs, each with id, text, word-by-word gloss, English, formal meaning, expected tree, and translator output check; plus ungrammatical and "parses but wrong" cases (see the traps in docs/research-notes.md). Every sentence must parse and match its expected tree and formal meaning. Read every tree before accepting it.
-Needs Sean: a spot-check of ten sentences.
+Needs Sean: a spot-check of ten sentences. Done 18 Dec 2026, spot-check delegated; the ten picked for Sean are listed in PROGRESS.md.
 
 ### M6 Learner's introduction
 Deliver: course/intro.md for someone who knows basic Lojban, short lessons with drills (the anchor table, adding evidence, the overlap habit, counts as natural frequencies), and course/course.json referencing lexicon and corpus ids.

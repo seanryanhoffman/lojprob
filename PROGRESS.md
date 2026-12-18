@@ -75,10 +75,22 @@
 
 *Decided by Claude:* Python standard library; the translator reads JCN trees, so it works on exactly the grouping a person checked; facts in models are the translator's own atom strings; "= n" for whole decibans is true within 0.5 dB (rounding), "≈ n" within max(1, 0.2·|n|) dB.
 
+## M5 Corpus: done (18 Dec 2026, Claude Code, same session)
+
+*Delivered:*
+- corpus/corpus.json: 119 sentences. 106 good (42 everyday, 38 reasoning, 26 updating passages) and 13 mistakes (6 that don't parse, 7 traps). Each good sentence has id, text, word-by-word gloss, English, the lexicon ids it uses, its formal meaning (the translator's lines), whether the translator covers it, and its parse tree. All 106 good sentences are inside the translator's core. Every tree was read.
+- tests/corpus/corpus.test.js: shape and ids (unique across all sentence sources), trees, standard camxes rejects every sentence with a new word and gives the identical tree for the rest, bad ones don't parse, `uses` matches the text, and every updating passage adds up: start + evidence − overlap equals the conclusion or lands in its band (23 passages checked). tests/semantics/test_translate.py checks every formal meaning.
+- tools/parse.js: prints a sentence's tree and whether standard camxes agrees, for adding sentences later.
+- The lexicon lists corpus/corpus.json as a sentence source; each word now also cites two corpus sentences as examples.
+
+*Found and fixed:* the arithmetic check caught `late-rain-update`, whose evidence was about Bob being late (no tense) while the beliefs were about him being late in future; the evidence now has `ba`. The translator spread an evidential at the start of a text over every sentence even after a leading `.i`, which the research notes say limits it to the first sentence; fixed, with a test and corpus sentence `see-grey-then-conclude`.
+
+*For Sean's spot-check (delegated, do when convenient):* `rain-plus-three`, `bob-gives-snow`, `late-given-rain`, `cough-vs-tired`, `grey-given-hot`, `cough-fever-rival`, `robin-flies`, `see-grey-then-conclude`, `three-clue-chain-update`, `count-to-belief`. Read the English and the gloss; say if any reads wrong.
+
 ## Next
 
-M5 Corpus (see PLAN.md): corpus/corpus.json with 100+ sentences; add it to the lexicon's sentence_sources.
+M6 Learner's introduction (see PLAN.md): course/intro.md and course/course.json.
 
 ## Waiting on Sean
 
-Nothing blocking. When he has time: review the "Claude (delegated)" rows in SPEC.md section 8.
+Nothing blocking. When he has time: review the "Claude (delegated)" rows in SPEC.md section 8, and spot-check the ten corpus sentences listed under M5.

@@ -9,7 +9,8 @@ A probabilistic branch of Lojban: degrees of belief, evidence and updating, prec
 - grammar/lojprob.peg: the grammar (camxes.peg plus two changed lines); tests/grammar/cases.json: grammatical, ungrammatical and trap sentences.
 - lexicon/lexicon.json: every new word and `la'a` scale anchor, with definitions, places, formal meaning and example sentence ids, in a course-importable shape (lexicon/schema.json). The single source of the word list.
 - SPEC.md: what the words mean and how they combine with the rest of Lojban; semantics/RULES.md and semantics/translate.py: the translation into probability logic.
-- corpus/corpus.json: 119 example sentences (everyday, reasoning, updating, mistakes), each with a gloss, English, formal meaning and parse tree.
+- corpus/corpus.json: 125 example sentences (everyday, reasoning, updating, mistakes), each with a gloss, English, formal meaning and parse tree.
+- course/intro.md: a six-lesson introduction with drills for someone who knows basic Lojban; course/course.json: the same lessons and drills with ids, for a learning app.
 
 Check everything: `bash scripts/check.sh` (needs Node.js).
 

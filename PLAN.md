@@ -53,7 +53,7 @@ Needs Sean: a spot-check of ten sentences. Done 18 Dec 2026, spot-check delegate
 
 ### M6 Learner's introduction
 Deliver: course/intro.md for someone who knows basic Lojban, short lessons with drills (the anchor table, adding evidence, the overlap habit, counts as natural frequencies), and course/course.json referencing lexicon and corpus ids.
-Needs Sean: review.
+Needs Sean: review. Done 18 Dec 2026, review delegated; Sean can read course/intro.md when convenient.
 
 ### M7 Wrap-up
 Deliver: OPEN-QUESTIONS.md (open questions, weak spots, next steps), README updated, and scripts/check.sh running every test above.

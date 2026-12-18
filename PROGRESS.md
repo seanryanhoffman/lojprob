@@ -50,10 +50,22 @@
 - Joining counted clues with `.e` in `ku'a'o`'s x2 splits the claim in two (trap 10).
 - `la'anairu'e` parses as `la'a` + `nai`, then `ru'e`, matching the CLL chart's spelling.
 
+## M3 Spec: done (18 Dec 2026, Claude Code, same session as M2)
+
+*How this milestone ran:* after approving M2, Sean merged M1 and M2 into `main` ([seanryanhoffman/lojprob#1](https://github.com/seanryanhoffman/lojprob/pull/1)) and asked Claude to finish M3 to M7 in this session, taking its recommended option wherever PLAN.md says "Needs Sean". Each such decision is marked "Claude (delegated)" in SPEC.md section 8 so he can revisit it. No fresh-session review has run on M3 to M7 yet.
+
+*Delivered:*
+- SPEC.md: what stays the same, decibans and conversions, the four words, the `la'a` scale with bands, how the words meet Lojban grammar (scope, start of text, ranges and stacking, rough plus exact, negation, tense, questions, `sei`, abstractions, nesting, descriptions, dropped `'o`), the deciban rules (one clue, several, chaining, conditioning, rivals, statistics to beliefs), formal meaning in brief, decisions on every open question, known traps.
+- tests/docs/docs.test.js: every example in the docs written as `sentence` [id] must exist with exactly that text in the lexicon's sentence_sources; any untagged code span that parses as a whole sentence fails. Runs over SPEC.md, semantics/RULES.md, course/intro.md, OPEN-QUESTIONS.md and README.md when they exist.
+- 12 new grammar cases, trees read: `lahaho-range`, `lahaho-first-sentence`, `sei-cuhoho`, `cuhoho-inner-negation`, `cuhoho-inner-tense`, `cuhoho-holder-named`, `cuhoho-duhu`, `cuho-percent`, `kuhaho-basic`, `quant-most`, traps `trap-lahaho-two-numbers`, `trap-sei-no-sehu`. Now 57 good, 15 bad, 9 trap.
+- Lexicon version 2: anchors carry a band (edges halfway between anchors at 1.5, 6.5, 15.5 dB); the lexicon test checks each anchor sits inside its band, edges aren't whole numbers and the bands tile the scale. `la'a'o`'s notes now give the M3 scope and stacking decisions.
+
+*Decided by Claude (delegated):* ranges (stacked `la'a'o` with `su'o`/`su'e`; `gi'e` for `cu'o'o`); text-initial `la'a'o`/`la'a` covers the first sentence only; with rough and exact together the exact number wins and a mismatch is a slip; band edges; `so'a`/`so'i`/`so'u` stay vague; no `mu'ei` in v1. Reasons are in SPEC.md.
+
 ## Next
 
-M3 Spec (see PLAN.md). Use lexicon/lexicon.json for definitions (don't restate them differently) and settle the M1 and M2 "Found" items above: `xo la'a'o` is settled (listener); still open are how `la'asai ci la'a'o` combines, stacked indicators, and text-initial scope.
+M4 Semantics (see PLAN.md): semantics/RULES.md and the Python translator.
 
 ## Waiting on Sean
 
-Nothing for M2. Whether to merge the milestone branches into `main` (M1 and M2 are on `claude/gallant-sagan-azqfrj`).
+Nothing blocking. When he has time: review the "Claude (delegated)" rows in SPEC.md section 8.

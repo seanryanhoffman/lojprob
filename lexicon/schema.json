@@ -21,7 +21,7 @@
   "version": {
    "type": "integer",
    "minimum": 1,
-   "description": "Shape version: raised when a field is added, renamed or removed, not when entries change."
+   "description": "Shape version: raised when a field is added, renamed or removed, not when entries change. Version 2 (M3) added anchor.band."
   },
   "updated": {
    "$ref": "#/$defs/date"
@@ -295,7 +295,8 @@
       "equivalent",
       "odds",
       "probability_percent",
-      "ipcc"
+      "ipcc",
+      "band"
      ],
      "additionalProperties": false,
      "properties": {
@@ -342,6 +343,29 @@
         "null"
        ],
        "description": "The IPCC calibrated term this matches, if any."
+      },
+      "band": {
+       "type": "object",
+       "required": [
+        "min",
+        "max"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "min": {
+         "type": [
+          "number",
+          "null"
+         ]
+        },
+        "max": {
+         "type": [
+          "number",
+          "null"
+         ]
+        }
+       },
+       "description": "The decibans this rough word stands for when going from a number to a word, and what the model checker counts as true: min < dB < max, null for no limit. Edges of neighbouring anchors meet halfway between them, at half-dB points, so a whole number never falls on an edge (SPEC.md section 4)."
       }
      }
     },

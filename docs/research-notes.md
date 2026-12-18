@@ -59,7 +59,7 @@ How to check a word: the lensisku API `https://lensisku.lojban.org/api/jbovlaste
 8. An indicator covers the word before it: `mi klama lo zarci ci la'a'o` puts the +3 dB on `zarci` only. To cover the sentence, put `la'a'o` at the start.
 9. Dropped final `'o` (see Word-form availability): `ci la'a ...` and `ci cu'o` are valid Lojban with other meanings.
 10. Chaining `ku'a'o` (M2): the clues already counted must be ONE event in x2 (`lo nu la .alis. cu kafke gi'e tatpi kei`). Joining them with `.e` (`lo nu ... kafke kei .e lo nu ... tatpi kei`) parses, but a sumti connective splits the sentence into two separate overlap claims.
-11. At the very start of a text an indicator covers everything after it, not just the first sentence (CLL ch. 13, "At the beginning of a text, indicators modify everything following them indefinitely"). Elsewhere it covers the word before it; after `.i` that is the sentence. So a passage whose first `la'a'o` is meant for the first sentence only can start with `.i` (`update-chain-three`). How a later `la'a'o` replaces a text-initial one is for SPEC (M3).
+11. At the very start of a text an indicator covers everything after it, not just the first sentence (CLL ch. 13, "At the beginning of a text, indicators modify everything following them indefinitely"). Elsewhere it covers the word before it; after `.i` that is the sentence. So a passage whose first `la'a'o` is meant for the first sentence only can start with `.i` (`update-chain-three`). Decided in M3 (SPEC.md section 5): for `la'a'o` and `la'a`, a text-initial indicator covers the first sentence only, so the leading `.i` is optional.
 
 ## Probability, cognition, other languages
 

@@ -38,6 +38,7 @@ Deliver: lexicon/schema.json and lexicon/lexicon.json: for each word its form, s
 Needs Sean: approve the definitions. Done 18 Dec 2026: definitions approved, with x3 of `cu'o'o` = speaker in statements and listener in questions, `ku'a'o` chained for three or more clues, and bare `la'a` / `la'anai` as above / below 0 dB with no number.
 
 ### M3 Spec
+Done 18 Dec 2026 (Sean delegated the review).
 Deliver: SPEC.md in plain language: every addition, its formal meaning, how it meets existing grammar (scope of indicators, interaction with negation, tense, questions, `sei`, abstractions), the deciban rules (adding, overlap, conditioning), and the open questions from PROPOSAL.md with what was decided.
 Needs Sean: review.
 

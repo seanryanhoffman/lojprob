@@ -1,6 +1,6 @@
 {
  "format": "lojprob-lexicon",
- "version": 1,
+ "version": 2,
  "updated": "2026-12-18",
  "notation": "P[h,t](A | C) is the probability holder h gives A, given C, at time t. dB[h,t](A | C) = 10·log10( P[h,t](A | C) / P[h,t](not A | C) ) is that belief as log-odds in decibans: 0 is even odds, +10 is 10 to 1, -10 is 1 to 10. s is the speaker. With a comparison prefix on the number, = becomes ≥ (su'o), ≤ (su'e), > (za'u), < (me'i) or ≈ (ji'i); xo asks for the number. Following Halpern's first-order probability logic, beliefs are probabilities over possible worlds; counts and shares stay with Lojban's quantifiers.",
  "sentence_sources": [
@@ -29,17 +29,21 @@
     "lahaho-at-least",
     "lahaho-question",
     "lahaho-after-sumti",
-    "update-chain"
+    "update-chain",
+    "lahaho-range",
+    "lahaho-first-sentence"
    ],
    "pitfalls": [
     "trap-lahaho-at-end",
     "trap-dropped-o-lahao",
     "lahaho-nai",
     "lahaho-no-number",
-    "lahaho-as-predicate"
+    "lahaho-as-predicate",
+    "trap-lahaho-two-numbers"
    ],
    "notes": [
-    "Scope follows Lojban's indicator rules (CLL 13.9): at the start of a sentence, or right after .i, it covers that sentence; after any other word it covers that word only, so at the end of a sentence it covers just the last word. At the very start of a text an indicator covers everything after it; how a later la'a'o replaces it is for SPEC (M3). Start a passage with .i if the first number is for the first sentence only.",
+    "Scope follows Lojban's indicator rules (CLL 13.9): at the start of a sentence, or right after .i, it covers that sentence; after any other word it covers that word only, so at the end of a sentence it covers just the last word. At the start of a text it covers the first sentence only, like the start of any other sentence (decided M3; the CLL's general rule for emotions is that a text-initial indicator colours everything after it).",
+    "Several la'a'o on one scope all hold at once, so su'o and su'e make a range; two different exact numbers contradict. With la'a + scale on the same scope, the exact number is the meaning (decided M3).",
     "It takes no nai: odds against are a negative number (ni'u ci la'a'o).",
     "xo la'a'o asks the listener's number, like pei (approved M2).",
     "Whole numbers are the default; decimals are allowed. Certainty is infinitely many decibans and can't be said this way: use ju'o.",
@@ -92,13 +96,19 @@
     "cuhoho-negated",
     "cuhoho-tense",
     "cuhoho-yes-no",
-    "cuhoho-nested"
+    "cuhoho-nested",
+    "cuhoho-inner-negation",
+    "cuhoho-inner-tense",
+    "cuhoho-holder-named",
+    "cuhoho-duhu",
+    "sei-cuhoho"
    ],
    "pitfalls": [
     "trap-cuhoho-holder-no-kei",
     "trap-dropped-o-cuhoo",
     "cuhoho-as-indicator",
-    "cuhoho-no-number"
+    "cuhoho-no-number",
+    "trap-sei-no-sehu"
    ],
    "notes": [
     "Tense moves the time of the belief: pu ci cu'o'o means it was 2 to 1 earlier.",
@@ -213,6 +223,7 @@
    ],
    "formal": "W(x1) + W(x2) − W(x1 and x2) = n, where W(E) = 10·log10( P[h,t](E | x3) / P[h,t](E | x4) ) and h and t are as for ja'o'o. Equivalently n = W(x2) − W(x2 given x1): how much x2's weight drops once x1 is known.",
    "examples": [
+    "kuhaho-basic",
     "kuhaho-zero",
     "kuhaho-negative",
     "kuhaho-rival",
@@ -247,9 +258,13 @@
     "equivalent": "ji'i reno la'a'o",
     "odds": "100 : 1",
     "probability_percent": 99,
-    "ipcc": "virtually certain (99% or more)"
+    "ipcc": "virtually certain (99% or more)",
+    "band": {
+     "min": 15.5,
+     "max": null
+    }
    },
-   "formal": "dB[s,t](φ) ≈ 20.",
+   "formal": "dB[s,t](φ) ≈ 20; counted true when dB[s,t](φ) is in its band (above 15.5 dB).",
    "examples": [
     "laha-cai-rain"
    ],
@@ -273,9 +288,13 @@
     "equivalent": "ji'i pano la'a'o",
     "odds": "10 : 1",
     "probability_percent": 91,
-    "ipcc": "very likely (90% or more)"
+    "ipcc": "very likely (90% or more)",
+    "band": {
+     "min": 6.5,
+     "max": 15.5
+    }
    },
-   "formal": "dB[s,t](φ) ≈ 10.",
+   "formal": "dB[s,t](φ) ≈ 10; counted true when dB[s,t](φ) is in its band (6.5 to 15.5 dB).",
    "examples": [
     "laha-sai-rain",
     "lahaho-with-laha"
@@ -300,9 +319,13 @@
     "equivalent": "ji'i ci la'a'o",
     "odds": "2 : 1",
     "probability_percent": 67,
-    "ipcc": "likely (66% or more)"
+    "ipcc": "likely (66% or more)",
+    "band": {
+     "min": 1.5,
+     "max": 6.5
+    }
    },
-   "formal": "dB[s,t](φ) ≈ 3.",
+   "formal": "dB[s,t](φ) ≈ 3; counted true when dB[s,t](φ) is in its band (1.5 to 6.5 dB).",
    "examples": [
     "laha-ruhe-rain"
    ],
@@ -326,9 +349,13 @@
     "equivalent": "ji'i no la'a'o",
     "odds": "1 : 1",
     "probability_percent": 50,
-    "ipcc": "about as likely as not (33% to 66%)"
+    "ipcc": "about as likely as not (33% to 66%)",
+    "band": {
+     "min": -1.5,
+     "max": 1.5
+    }
    },
-   "formal": "dB[s,t](φ) ≈ 0.",
+   "formal": "dB[s,t](φ) ≈ 0; counted true when dB[s,t](φ) is in its band (-1.5 to 1.5 dB).",
    "examples": [
     "laha-cuhi-coin"
    ],
@@ -352,7 +379,11 @@
     "equivalent": null,
     "odds": null,
     "probability_percent": null,
-    "ipcc": null
+    "ipcc": null,
+    "band": {
+     "min": 0,
+     "max": null
+    }
    },
    "formal": "dB[s,t](φ) > 0.",
    "examples": [
@@ -380,7 +411,11 @@
     "equivalent": null,
     "odds": null,
     "probability_percent": null,
-    "ipcc": null
+    "ipcc": null,
+    "band": {
+     "min": null,
+     "max": 0
+    }
    },
    "formal": "dB[s,t](φ) < 0.",
    "examples": [
@@ -406,9 +441,13 @@
     "equivalent": "ji'i ni'u ci la'a'o",
     "odds": "1 : 2",
     "probability_percent": 33,
-    "ipcc": "unlikely (33% or less)"
+    "ipcc": "unlikely (33% or less)",
+    "band": {
+     "min": -6.5,
+     "max": -1.5
+    }
    },
-   "formal": "dB[s,t](φ) ≈ -3.",
+   "formal": "dB[s,t](φ) ≈ -3; counted true when dB[s,t](φ) is in its band (-6.5 to -1.5 dB).",
    "examples": [
     "laha-nai-ruhe-rain"
    ],
@@ -432,9 +471,13 @@
     "equivalent": "ji'i ni'u pano la'a'o",
     "odds": "1 : 10",
     "probability_percent": 9,
-    "ipcc": "very unlikely (10% or less)"
+    "ipcc": "very unlikely (10% or less)",
+    "band": {
+     "min": -15.5,
+     "max": -6.5
+    }
    },
-   "formal": "dB[s,t](φ) ≈ -10.",
+   "formal": "dB[s,t](φ) ≈ -10; counted true when dB[s,t](φ) is in its band (-15.5 to -6.5 dB).",
    "examples": [
     "laha-nai-sai-rain"
    ],
@@ -458,9 +501,13 @@
     "equivalent": "ji'i ni'u reno la'a'o",
     "odds": "1 : 100",
     "probability_percent": 1,
-    "ipcc": "exceptionally unlikely (1% or less)"
+    "ipcc": "exceptionally unlikely (1% or less)",
+    "band": {
+     "min": null,
+     "max": -15.5
+    }
    },
-   "formal": "dB[s,t](φ) ≈ -20.",
+   "formal": "dB[s,t](φ) ≈ -20; counted true when dB[s,t](φ) is in its band (below -15.5 dB).",
    "examples": [
     "laha-nai-cai-rain"
    ],

@@ -87,10 +87,28 @@
 
 *For Sean's spot-check (delegated, do when convenient):* `rain-plus-three`, `bob-gives-snow`, `late-given-rain`, `cough-vs-tired`, `grey-given-hot`, `cough-fever-rival`, `robin-flies`, `see-grey-then-conclude`, `three-clue-chain-update`, `count-to-belief`. Read the English and the gloss; say if any reads wrong.
 
+## M6 Learner's introduction: done (18 Dec 2026, Claude Code, same session)
+
+*Delivered:*
+- course/intro.md: six short lessons for someone who knows basic Lojban, each with drills and answers: the anchor table, saying the exact number, adding evidence, the overlap habit, counts as natural frequencies, traps. Every Lojban sentence in it is a tagged corpus or grammar-case sentence (the docs test enforces this).
+- course/course.json: the same lessons with ids (`lesson-anchors` ... `lesson-traps`), the lexicon ids each teaches, the sentence ids each shows, and 25 drills (number, choose, fix). Number drills carry a check that recomputes the answer.
+- tests/course/course.test.js: lessons match intro.md's headings in order; each lesson's sentences are exactly the ones its section shows; every lexicon entry is taught; drill counts match intro.md; every answer is recomputed (updates, odds to decibans, percent, rough-word bands); a wrong choice that is also right fails.
+- Corpus: 6 new sentences for the counts lesson (a cough problem told once as counts and once in decibans, both landing on −3.5 dB) and trap `trap-zo-for-zero`. Now 125 sentences.
+
+*Found and fixed:* I first wrote ninety as `sozo`. It parses, because `zo` quotes the next word, so the parser read "eighteen of the nine 'kanro'". Caught by reading the tree. Ninety is `sono`; the slip is now trap 12 in docs/research-notes.md and a trap sentence in the course.
+
+*Decided by Claude (delegated review):* six lessons instead of the plan's four topics (an exact-number lesson is needed before evidence, and a traps lesson collects the parse-but-wrong cases); answers right after each lesson's drills.
+
+## M7 Wrap-up: done (18 Dec 2026, Claude Code, same session)
+
+*Delivered:* OPEN-QUESTIONS.md (decisions to confirm, registering the words, weak spots, next steps in recommended order); README lists every part of the project and how to parse, translate and check; RULES.md corrected on out-of-core corpus sentences. scripts/check.sh already runs every test: the CLL regression, grammar cases, lexicon, docs, corpus, course, prototype, translator and word-check tests.
+
+*Verified (verify skill, M5 to M7):* check.sh passes; tools/parse.js gives the same trees as run_camxes; every corpus tree, including the six added in M6, was read against its gloss; the known traps tried on the new decimal and count sentences (dropped `'o`, indicator at the end) behave like the recorded traps, with no new kind; every deciban and percent figure in the corpus English, course/intro.md, course/course.json and OPEN-QUESTIONS.md was recomputed and matches. The surprises were the two slips already noted under M5 and M6 (a missing tense, and `sozo`). The `zo` trap is recorded in corpus/corpus.json rather than tests/grammar/cases.json; both are sentence sources and ids are unique across them.
+
 ## Next
 
-M6 Learner's introduction (see PLAN.md): course/intro.md and course/course.json.
+All seven milestones are done. What to do next is in OPEN-QUESTIONS.md, Next steps: first Sean's decisions and reads, then registering the words, then importing into the learning app.
 
 ## Waiting on Sean
 
-Nothing blocking. When he has time: review the "Claude (delegated)" rows in SPEC.md section 8, and spot-check the ten corpus sentences listed under M5.
+Nothing blocking. When he has time, in this order: confirm or change the seven delegated decisions (OPEN-QUESTIONS.md, first section), spot-check the ten corpus sentences listed under M5, read course/intro.md, and decide whether to register the four words in the dictionary.

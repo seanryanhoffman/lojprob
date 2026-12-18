@@ -2006,6 +2006,101 @@
         "kuhaho"
       ],
       "expect_tree": "(BRIDI: [{SUMTI: <LE:lo (¹SELBRI: [NU:nu {BRIDI: <(²SUMTI: [LA:la C:bob]²) CU:cu> <SELBRI: G:glare>}]¹)>} CU:cu] [{SELBRI: <PA:re MOI:ku'a'o>} {<SUMTI: (¹[LE:lo {SELBRI: <NU:nu (²BRIDI: [{SUMTI: <LA:la C:bob>} CU:cu] [SELBRI: G:kafke]²) KEI:kei>}] [A:e {LE:lo <SELBRI: (²NU:nu [BRIDI: {<SUMTI: (³LA:la C:bob³)> CU:cu} {SELBRI: G:tatpi}] KEI:kei²)>}]¹)> <SUMTI: (¹LE:lo [SELBRI: {NU:nu <BRIDI: (²[SUMTI: {LA:la C:bob}] CU:cu²) (²SELBRI: G:bilma²)>}]¹)>}])"
+    },
+    {
+      "id": "ten-of-hundred-sick",
+      "kind": "good",
+      "category": "reasoning",
+      "text": "pano lo panono prenu cu bilma",
+      "gloss": "ten-of | the hundred people | are sick",
+      "english": "Ten of the hundred people are sick.",
+      "uses": [],
+      "formal": [
+        "ASSERT EXACTLY 10 x ∈ lo[100] prenu: bilma(x)"
+      ],
+      "translator": true,
+      "expect_tree": "(BRIDI: [{SUMTI: <(¹PA:pa PA:no¹) (¹LE:lo [{PA:pa <PA:no PA:no>} {SELBRI: G:prenu}]¹)>} CU:cu] [SELBRI: G:bilma])"
+    },
+    {
+      "id": "eight-of-ten-sick-cough",
+      "kind": "good",
+      "category": "reasoning",
+      "text": "bi lo pano bilma cu kafke",
+      "gloss": "eight-of | the ten sick-ones | cough",
+      "english": "Eight of the ten sick ones cough.",
+      "uses": [],
+      "formal": [
+        "ASSERT EXACTLY 8 x ∈ lo[10] bilma: kafke(x)"
+      ],
+      "translator": true,
+      "expect_tree": "(BRIDI: [{SUMTI: <PA:bi (¹LE:lo [{PA:pa PA:no} {SELBRI: G:bilma}]¹)>} CU:cu] [SELBRI: G:kafke])"
+    },
+    {
+      "id": "eighteen-of-ninety-well-cough",
+      "kind": "good",
+      "category": "reasoning",
+      "text": "pabi lo sono kanro cu kafke",
+      "gloss": "eighteen-of | the ninety healthy-ones | cough",
+      "english": "Eighteen of the ninety healthy ones cough.",
+      "uses": [],
+      "formal": [
+        "ASSERT EXACTLY 18 x ∈ lo[90] kanro: kafke(x)"
+      ],
+      "translator": true,
+      "expect_tree": "(BRIDI: [{SUMTI: <(¹PA:pa PA:bi¹) (¹LE:lo [{PA:so PA:no} {SELBRI: G:kanro}]¹)>} CU:cu] [SELBRI: G:kafke])"
+    },
+    {
+      "id": "cough-counts-update",
+      "kind": "good",
+      "category": "updating",
+      "text": "pano lo panono prenu cu bilma .i bi lo pano bilma cu kafke .i pabi lo sono kanro cu kafke .i la .bob. cu prenu gi'e kafke .i ja'o ni'u ci pi mu la'a'o la .bob. cu bilma",
+      "gloss": "ten-of | the hundred people | are sick. | eight-of | the ten sick-ones | cough. | eighteen-of | the ninety healthy-ones | cough. | Bob | is a person and coughs. | I-conclude | -3.5 dB | Bob | is sick",
+      "english": "Ten in a hundred people are sick; eight of those ten cough, and eighteen of the ninety healthy ones cough. Bob coughs. So Bob being sick is 8 to 18, about -3.5 dB (31%).",
+      "note": "The coughers are 8 sick and 18 healthy, so the odds are 8 to 18. Same answer as cough-decibans-update, reached by counting.",
+      "uses": [
+        "lahaho"
+      ],
+      "formal": [
+        "ASSERT EXACTLY 10 x ∈ lo[100] prenu: bilma(x)",
+        "ASSERT EXACTLY 8 x ∈ lo[10] bilma: kafke(x)",
+        "ASSERT EXACTLY 18 x ∈ lo[90] kanro: kafke(x)",
+        "ASSERT prenu(bob) ∧ kafke(bob)",
+        "ATT dB[speaker](bilma(bob)) = -3.5",
+        "EVID conclude: bilma(bob)"
+      ],
+      "translator": true,
+      "expect_tree": "([BRIDI: {<SUMTI: (¹[PA:pa PA:no] [LE:lo {<PA:pa (²PA:no PA:no²)> <SELBRI: G:prenu>}]¹)> CU:cu} {SELBRI: G:bilma}] [{I:i <BRIDI: (¹[SUMTI: {PA:bi <LE:lo (²[PA:pa PA:no] [SELBRI: G:bilma]²)>}] CU:cu¹) (¹SELBRI: G:kafke¹)>} {I:i <BRIDI: (¹[SUMTI: {<PA:pa PA:bi> <LE:lo (²[PA:so PA:no] [SELBRI: G:kanro]²)>}] CU:cu¹) (¹SELBRI: G:kafke¹)>} {I:i <BRIDI: (¹[SUMTI: {LA:la C:bob}] CU:cu¹) (¹[SELBRI: G:prenu] [GIhA:gi'e {SELBRI: G:kafke}]¹)>} {<I:i UI:ja'o> <(¹PA:ni'u [PA:ci PA:pi PA:mu]¹) MAI:la'a'o> <BRIDI: (¹[SUMTI: {LA:la C:bob}] CU:cu¹) (¹SELBRI: G:bilma¹)>}])"
+    },
+    {
+      "id": "cough-decibans-update",
+      "kind": "good",
+      "category": "updating",
+      "text": "ni'u so pi mu la'a'o la .bob. cu bilma .i lo nu la .bob. cu kafke cu xa ja'o'o lo nu la .bob. cu bilma .i ja'o ni'u ci pi mu la'a'o la .bob. cu bilma",
+      "gloss": "-9.5 dB | Bob | is sick. | Bob coughing | is +6 dB evidence for | Bob being sick. | I-conclude | -3.5 dB | Bob | is sick",
+      "english": "Bob being sick starts at 10 to 90 (-9.5 dB). A cough is 80% vs 20%, four times likelier if sick: +6 dB. So now -3.5 dB (31%).",
+      "note": "The decibans version of cough-counts-update: 10 to 90 is -9.5 dB, 80% / 20% = 4 is +6 dB.",
+      "uses": [
+        "lahaho",
+        "jahoho"
+      ],
+      "formal": [
+        "ATT dB[speaker](bilma(bob)) = -9.5",
+        "ASSERT W[speaker](kafke(bob) ⇒ bilma(bob)) = 6",
+        "ATT dB[speaker](bilma(bob)) = -3.5",
+        "EVID conclude: bilma(bob)"
+      ],
+      "translator": true,
+      "expect_tree": "([{PA:ni'u <PA:so PA:pi PA:mu>} MAI:la'a'o] [{BRIDI: <(¹SUMTI: [LA:la C:bob]¹) CU:cu> <SELBRI: G:bilma>} {<I:i (¹BRIDI: [{SUMTI: <LE:lo (²SELBRI: [NU:nu {BRIDI: <(³SUMTI: [LA:la C:bob]³) CU:cu> <SELBRI: G:kafke>}]²)>} CU:cu] [{SELBRI: <PA:xa MOI:ja'o'o>} {SUMTI: <LE:lo (²SELBRI: [NU:nu {BRIDI: <(³SUMTI: [LA:la C:bob]³) CU:cu> <SELBRI: G:bilma>}]²)>}]¹)> <(¹I:i UI:ja'o¹) (¹[PA:ni'u {PA:ci PA:pi PA:mu}] MAI:la'a'o¹) (¹BRIDI: [{SUMTI: <LA:la C:bob>} CU:cu] [SELBRI: G:bilma]¹)>}])"
+    },
+    {
+      "id": "trap-zo-for-zero",
+      "kind": "trap",
+      "category": "mistakes",
+      "text": "pabi lo sozo kanro cu kafke",
+      "english": "Meant: eighteen of the ninety healthy ones cough.",
+      "note": "zo is not zero (that is no): zo quotes the next word. The parser hears 'eighteen of the nine \"kanro\"', with kanro as a quoted word. Ninety is sono.",
+      "uses": [],
+      "expect_tree": "(BRIDI: [{SUMTI: <(¹PA:pa PA:bi¹) (¹LE:lo [PA:so {SUMTI: <ZO:zo G:kanro>}]¹)>} CU:cu] [SELBRI: G:kafke])"
     }
   ]
 }

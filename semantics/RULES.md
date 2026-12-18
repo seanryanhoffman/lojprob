@@ -100,4 +100,4 @@ The test builds a model for Alice: sick at −10 dB; cough and tiredness with li
 
 ## 7. OUTSIDE THE CORE
 
-The translator raises Unsupported, naming the construction, for: tanru (two brivla in one selbri), descriptions made from a probability word (`lo ci cu'o'o`), `sei` comments, more than one quantified sumti in a bridi, abstractions other than `nu` and `du'u`, non-logical connectives, and indicators other than `la'a`, `ju'o`, `xu`, `ku'i`, `ji'a` and the evidentials. Corpus sentences outside the core still carry a hand-written formal meaning, marked `"translator": false`.
+The translator raises Unsupported, naming the construction, for: tanru (two brivla in one selbri), descriptions made from a probability word (`lo ci cu'o'o`), `sei` comments, more than one quantified sumti in a bridi, abstractions other than `nu` and `du'u`, non-logical connectives, and indicators other than `la'a`, `ju'o`, `xu`, `ku'i`, `ji'a` and the evidentials. A corpus sentence outside the core would be marked `"translator": false` with an empty formal meaning, and the test then checks that the translator refuses it; all 111 good corpus sentences are inside the core.

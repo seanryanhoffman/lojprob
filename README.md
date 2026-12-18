@@ -4,7 +4,7 @@ A probabilistic branch of Lojban: degrees of belief, evidence and updating, prec
 
 - BRIEF.md: what Sean wants and why.
 - PROPOSAL.md: the approved design (approach, new words, examples, risks).
-- PLAN.md / PROGRESS.md: the milestones and where they stand.
+- PLAN.md / PROGRESS.md: the milestones and where they stand. OPEN-QUESTIONS.md: what is still open, weak spots, next steps.
 - docs/research-notes.md: verified facts, sources and known traps.
 - grammar/lojprob.peg: the grammar (camxes.peg plus two changed lines); tests/grammar/cases.json: grammatical, ungrammatical and trap sentences.
 - lexicon/lexicon.json: every new word and `la'a` scale anchor, with definitions, places, formal meaning and example sentence ids, in a course-importable shape (lexicon/schema.json). The single source of the word list.
@@ -12,7 +12,7 @@ A probabilistic branch of Lojban: degrees of belief, evidence and updating, prec
 - corpus/corpus.json: 125 example sentences (everyday, reasoning, updating, mistakes), each with a gloss, English, formal meaning and parse tree.
 - course/intro.md: a six-lesson introduction with drills for someone who knows basic Lojban; course/course.json: the same lessons and drills with ids, for a learning app.
 
-Check everything: `bash scripts/check.sh` (needs Node.js).
+Check everything: `bash scripts/check.sh` (needs Node.js and Python 3).
 
 Parse a sentence: `bash scripts/build-parser.sh` once, then `node tools/parse.js "ci la'a'o ba carvi"` prints the tree and whether standard Lojban agrees. Translate one: `python3 semantics/translate.py "ci la'a'o ba carvi"`.
 

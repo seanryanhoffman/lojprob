@@ -57,4 +57,4 @@ Needs Sean: review. Done 18 Dec 2026, review delegated; Sean can read course/int
 
 ### M7 Wrap-up
 Deliver: OPEN-QUESTIONS.md (open questions, weak spots, next steps), README updated, and scripts/check.sh running every test above.
-Needs Sean: nothing.
+Needs Sean: nothing. Done 18 Dec 2026.

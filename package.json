@@ -1,0 +1,12 @@
+{
+  "name": "lojprob",
+  "private": true,
+  "description": "Lojprob: a probabilistic branch of Lojban",
+  "license": "UNLICENSED",
+  "scripts": {
+    "check": "bash scripts/check.sh"
+  },
+  "devDependencies": {
+    "pegjs": "0.8.0"
+  }
+}

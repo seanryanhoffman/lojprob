@@ -15,7 +15,7 @@ Lojprob v1, built one milestone per Claude Code session. A separate fresh sessio
 | Path | Holds |
 | --- | --- |
 | grammar/lojprob.peg | camxes.peg plus Lojprob's additions; the only grammar source |
-| tools/ | check_words.py (word availability and sound-alikes; reads the word list from the lexicon), parse.js (parse tree of a sentence, and whether standard camxes agrees), data/ (dictionary snapshot, last live check) |
+| tools/ | check_words.py (word availability and sound-alikes; reads the word list from the lexicon), parse.js (parse tree of a sentence, and whether standard camxes agrees), lint.py (trap checker), dictionary_entries.py (paste-ready dictionary entries), data/ (dictionary snapshot, last live check) |
 | build/ | built parser (git-ignored; scripts/build-parser.sh makes it) |
 | lexicon/lexicon.json | every new word and every convention on existing words (schema in lexicon/schema.json); the single source of the word list |
 | SPEC.md | the plain-language specification |

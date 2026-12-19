@@ -198,12 +198,12 @@ The proposal left these open. "Sean" means he decided. "Claude (delegated)" mean
 | Whose belief an empty x3 of `cu'o'o` means | The speaker in a statement, the listener in a question, at the time the tense points to | Sean (M2) |
 | Overlap of three or more clues | Chain: each new clue against all clues already counted, as one event | Sean (M2) |
 | Bare `la'a` and `la'anai` | Above / below 0 dB, no number | Sean (M2) |
-| Ranges | Stacked `la'a'o` with `su'o` / `su'e`; for `cu'o'o`, two claims joined with `gi'e` | Claude (delegated, M3) |
-| `la'a'o` at the start of a text | Covers the first sentence only | Claude (delegated, M3) |
-| Rough word and exact number together | The exact number is the meaning; a mismatch is a slip | Claude (delegated, M3) |
-| Bands for the rough words | Edges halfway between anchors: 1.5, 6.5, 15.5 dB | Claude (delegated, M3) |
-| Number thresholds for `so'a`, `so'i`, `so'u` | Left vague, as in Lojban; `so'e` stays "more than half" | Claude (delegated, M3) |
-| camxes-beta's `mu'ei` (in n possible worlds) | Not in v1; Lojprob stays based on standard camxes | Claude (delegated, M3) |
+| Ranges | Stacked `la'a'o` with `su'o` / `su'e`; for `cu'o'o`, two claims joined with `gi'e` | Claude (delegated, M3); kept by Sean, 19 Dec |
+| `la'a'o` at the start of a text | Covers the first sentence only | Claude (delegated, M3); kept by Sean, 19 Dec |
+| Rough word and exact number together | The exact number is the meaning; a mismatch is a slip | Claude (delegated, M3); kept by Sean, 19 Dec |
+| Bands for the rough words | Edges halfway between anchors: 1.5, 6.5, 15.5 dB | Claude (delegated, M3); kept by Sean, 19 Dec |
+| Number thresholds for `so'a`, `so'i`, `so'u` | Left vague, as in Lojban; `so'e` stays "more than half" | Claude (delegated, M3); kept by Sean, 19 Dec |
+| camxes-beta's `mu'ei` (in n possible worlds) | Not in v1; Lojprob stays based on standard camxes | Claude (delegated, M3); kept by Sean, 19 Dec |
 | Translator language and model checker | Python (standard library), small finite models | Claude (M4) |
 
 ## 9. KNOWN TRAPS

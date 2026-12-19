@@ -1,26 +1,16 @@
 # Open questions, weak spots and next steps
 
-Written at the end of M7 (18 Dec 2026). Everything in PLAN.md is built and `bash scripts/check.sh` checks it on every push. This file is what is still open, what is weak, and what to do next, recommendation first.
+Written at the end of M7 (18 Dec 2026), updated 19 Dec. Everything in PLAN.md is built and `bash scripts/check.sh` checks it on every push. This file is what is still open, what is weak, and what to do next, recommendation first.
 
 ## OPEN QUESTIONS FOR SEAN
 
-*Decisions Claude took on your behalf*
+*Decisions taken on your behalf: settled*
 
-On 18 Dec you asked Claude to finish M3 to M7 without stopping for approval, so these were decided by Claude with its recommended option. Each is easy to change now and harder once people learn the language. Recommendation: read them in this order and say "keep" or "change" to each.
+On 18 Dec Sean asked Claude to finish M3 to M7 without stopping for approval, and on 19 Dec he said to go with the recommended option on everything, so all seven are kept as decided: text-initial `la'a'o` and `la'a` cover the first sentence only while text-initial evidentials cover the whole text; a rough word and an exact number must agree, the exact number being the meaning; band edges at 1.5, 6.5 and 15.5 dB; ranges as two stacked bounds; `so'a`, `so'i`, `so'u` left vague; no `mu'ei` in v1; six course lessons. The corpus spot-check and the read of course/intro.md were waived. All remain changeable; SPEC.md section 8 records who decided each.
 
-1. Text-initial `la'a'o` and `la'a` cover the first sentence only, while text-initial evidentials such as `za'a` cover the whole text, as the CLL says (SPEC.md section 5). The split is principled (a degree of belief belongs to one claim; a source of knowledge can colour a passage) but it is one more thing to learn.
-2. A rough word and an exact number on one claim must agree, or it is a slip; the exact number is the meaning (SPEC.md section 5).
-3. The bands of the rough words have edges halfway between anchors: 1.5, 6.5 and 15.5 dB (SPEC.md section 4).
-4. Ranges are two stacked bounds, `su'o ci la'a'o su'e pano la'a'o`, rather than a new range form.
-5. `so'a`, `so'i` and `so'u` stay vague, as in Lojban.
-6. No `mu'ei` (camxes-beta's possible-worlds word) in v1.
-7. The course has six lessons, not the plan's four topics: it adds an exact-number lesson before evidence and a traps lesson at the end.
+*Register the four words in the dictionary: ready, needs Sean's login*
 
-Also waiting on you, not blocking: the ten-sentence corpus spot-check listed in PROGRESS.md under M5, and a read of course/intro.md.
-
-*Register the four words in the dictionary*
-
-The experimental cmavo space fills fast: three of the first candidates in the proposal had been taken since 2024. `la'a'o`, `cu'o'o`, `ja'o'o` and `ku'a'o` were free when M1 checked them, and `python3 tools/check_words.py --live` re-checks them. Recommendation: add them to the Lojban dictionary (lensisku / jbovlaste) under your account soon, with the plain definitions from lexicon/lexicon.json. That is a public action, so it is yours to take.
+The experimental cmavo space fills fast: three of the first candidates in the proposal had been taken since 2024. `la'a'o`, `cu'o'o`, `ja'o'o` and `ku'a'o` were still free in a live check on 19 Dec (`python3 tools/check_words.py --live`). Adding them means signing in to the Lojban dictionary (lensisku / jbovlaste) under your own account, which Claude can't and shouldn't do for you. `python3 tools/dictionary_entries.py` prints the four entries ready to paste (word, type, selma'o, definition in dictionary notation, notes, gloss words), built from the approved lexicon. Recommendation: do it soon.
 
 *`cu'o'o` sounds a little like `su'o'o`*
 
@@ -36,9 +26,9 @@ The community once added probability words to MAI and later marked one deprecate
 
 Every sentence parses, every tree was read, every formal meaning is machine-checked and every update adds up. None of that shows the Lojban sounds natural. One small example: the corpus uses `ba snime` for "it will snow", but `snime` means "x1 is snow", so strictly it says "something will be snow". It is common loose usage; a careful speaker might prefer another phrasing.
 
-*Parse-but-wrong sentences are caught only by reading trees*
+*Parse-but-wrong sentences need a checker, and the checker knows only the recorded traps*
 
-Twelve traps are recorded (docs/research-notes.md). Two slips of Claude's own were caught late in this project: ninety written as `sozo`, which parses because `zo` quotes the next word, was caught only by reading the tree; evidence missing a tense was caught by the test that adds up updates. The tests catch such slips in sentences already in the files, not in new text a learner writes.
+Twelve traps are recorded (docs/research-notes.md). Two slips of Claude's own were caught late in this project: ninety written as `sozo`, which parses because `zo` quotes the next word, was caught only by reading the tree; evidence missing a tense was caught by the test that adds up updates. `python3 tools/lint.py` now flags every recorded trap in new text, and is silent on all correct sentences in the project, but a new kind of trap will still only be found by reading a tree.
 
 *The translator covers a core, not the whole language*
 
@@ -60,10 +50,10 @@ It checks formulas on hand-built finite models. Vague quantifiers are left undec
 
 Recommended order:
 
-1. Sean: the decisions and reads above.
-2. Sean: register the four words in the dictionary.
+1. Done 19 Dec: the decisions above, kept as recommended.
+2. Sean: register the four words in the dictionary, pasting from `python3 tools/dictionary_entries.py`.
 3. Import lexicon/lexicon.json, corpus/corpus.json and course/course.json into the learning app (seanryanhoffman/logic) and adjust their shape to whatever it needs. The formats are documented inside each file and checked by tests, but no app has read them yet.
-4. A linter that reads any Lojprob text and flags the recorded traps: an indicator after the last word, `zo` inside a number, a `ja'o'o` or `ku'a'o` whose later places are swallowed for lack of `kei`, two numbers on one claim, a rough word that misses its number. Most of these can be read off the parse tree, so this would catch for learners what tree-reading caught here.
+4. Done 19 Dec: `tools/lint.py` flags the recorded traps (an indicator after the last word, a dropped `'o`, `zo` inside a number, a place swallowed for lack of `kei`, `sei` without `se'u`, `.e` in an overlap claim, two numbers or a mismatched rough word on one claim) and gives hints for sentences that don't parse. A learning app can run it on what a learner writes.
 5. A fluent Lojbanist reads the corpus for naturalness.
 6. Grow the translator: `sei` comments and descriptions made from probability words first, since both appear in the grammar cases.
 7. Export the formal meanings to ProbLog (the proposal's "later"), so the update examples can be run by a real probabilistic reasoner.

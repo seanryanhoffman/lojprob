@@ -16,7 +16,9 @@ Check everything: `bash scripts/check.sh` (needs Node.js and Python 3).
 
 Parse a sentence: `bash scripts/build-parser.sh` once, then `node tools/parse.js "ci la'a'o ba carvi"` prints the tree and whether standard Lojban agrees. Translate one: `python3 semantics/translate.py "ci la'a'o ba carvi"`.
 
-Check a word: `python3 tools/check_words.py` checks the Lojprob words in the lexicon against a dictionary snapshot; add `--live` to ask the live dictionary, or pass candidates with `--slot MOI`.
+Check a sentence for traps (parses, but probably not as meant): `python3 tools/lint.py "la .bob. ba klama ci la'a'o"`.
+
+Check a word: `python3 tools/check_words.py` checks the Lojprob words in the lexicon against a dictionary snapshot; add `--live` to ask the live dictionary, or pass candidates with `--slot MOI`. `python3 tools/dictionary_entries.py` prints the four words as dictionary entries ready to paste.
 
 The four new words: `la'a'o` (I give this n decibans), `cu'o'o` (has log-odds n dB), `ja'o'o` (is n dB of evidence), `ku'a'o` (two clues overlap by n dB). Each is an existing Lojban word plus `'o`.
 

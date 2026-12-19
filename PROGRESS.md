@@ -105,10 +105,18 @@
 
 *Verified (verify skill, M5 to M7):* check.sh passes; tools/parse.js gives the same trees as run_camxes; every corpus tree, including the six added in M6, was read against its gloss; the known traps tried on the new decimal and count sentences (dropped `'o`, indicator at the end) behave like the recorded traps, with no new kind; every deciban and percent figure in the corpus English, course/intro.md, course/course.json and OPEN-QUESTIONS.md was recomputed and matches. The surprises were the two slips already noted under M5 and M6 (a missing tense, and `sozo`). The `zo` trap is recorded in corpus/corpus.json rather than tests/grammar/cases.json; both are sentence sources and ids are unique across them.
 
+## After M7 (19 Dec 2026, Claude Code, same session)
+
+*Sean's answer:* go with the recommended option on everything. The seven delegated decisions are kept (SPEC.md section 8 now says so), and the corpus spot-check and course read are waived.
+
+*Delivered:*
+- tools/lint.py: the trap checker from OPEN-QUESTIONS.md's next steps. It flags every recorded trap: an indicator after the last word, a dropped `'o`, `zo` inside a number, a place swallowed for lack of `kei` (read off the parse tree), `sei` without `se'u`, `.e` in an overlap claim, a fraction of a deciban where a probability was meant, and the translator's slips. For sentences that don't parse it hints at a missing number, a draft word, a one-letter misspelling, or a word in the wrong role. tests/tools/test_lint.py: silent on every good sentence in the project (168), each of the 18 traps triggers its own rule, every bad sentence is reported as not parsing.
+- tools/dictionary_entries.py: the four words as dictionary entries ready to paste, built from the lexicon (test: tests/tools/test_dictionary_entries.py). A live check on 19 Dec found all four still free.
+
 ## Next
 
-All seven milestones are done. What to do next is in OPEN-QUESTIONS.md, Next steps: first Sean's decisions and reads, then registering the words, then importing into the learning app.
+The plan is finished. Remaining next steps are in OPEN-QUESTIONS.md: importing into the learning app (another repository), a fluent Lojbanist's read, and optional growth (translator coverage, ProbLog export, anchor-table flashcards).
 
 ## Waiting on Sean
 
-Nothing blocking. When he has time, in this order: confirm or change the seven delegated decisions (OPEN-QUESTIONS.md, first section), spot-check the ten corpus sentences listed under M5, read course/intro.md, and decide whether to register the four words in the dictionary.
+One thing, when convenient: register the four words in the Lojban dictionary under his account, pasting from `python3 tools/dictionary_entries.py`. Nothing else.
